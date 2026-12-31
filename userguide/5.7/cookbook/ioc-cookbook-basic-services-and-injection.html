@@ -591,8 +591,8 @@ Thus, you might start with a module class <code>org.example.myapp.services.MyApp
 They are defined as services so that they can be shared.</p>
 </div>
 <div class="paragraph">
-<p>For example, the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/commons/services/PropertyAccess.html">PropertyAccess</a></code> service is used in multiple places around the framework to access properties of objects (it&#8217;s a wrapper around the Java Beans Introspector and a bit of reflection).
-This is defined in the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/modules/TapestryModule.html">TapestryModule</a></code> class.</p>
+<p>For example, the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/commons/services/PropertyAccess.html">PropertyAccess</a></code> service is used in multiple places around the framework to access properties of objects (it&#8217;s a wrapper around the Java Beans Introspector and a bit of reflection).
+This is defined in the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/modules/TapestryModule.html">TapestryModule</a></code> class.</p>
 </div>
 <div class="paragraph">
 <p>It&#8217;s useful to share <code>PropertyAccess</code>, because it does a lot of useful caching internally.</p>
@@ -612,7 +612,7 @@ This is defined in the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/
 </div>
 </div>
 <div class="paragraph">
-<p>This example includes <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ExceptionAnalyzer.html">ExceptionAnalyzer</a></code>, because it has a dependency on <code>PropertyAccess</code>:</p>
+<p>This example includes <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ExceptionAnalyzer.html">ExceptionAnalyzer</a></code>, because it has a dependency on <code>PropertyAccess</code>:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -664,14 +664,14 @@ This defines a service, and dependency injection occurs on the parameters of the
 <h3 id="_asset_factories_example"><a class="anchor" href="#_asset_factories_example"></a>Asset Factories Example</h3>
 <div class="paragraph">
 <p>The Tapestry web framework includes the concept of an "asset": a resource that may be inside a web application, or packaged inside a JAR.
-Assets are represented as the type <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code>.</p>
+Assets are represented as the type <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code>.</p>
 </div>
 <div class="paragraph">
 <p>In fact, there are different implementations of this class: one for context resources (part of the web application), the other for classpath resources (packaged inside a JAR).
-The <code>Asset</code> instances are created via <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/AssetFactory.html">AssetFactory</a></code> services.</p>
+The <code>Asset</code> instances are created via <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/AssetFactory.html">AssetFactory</a></code> services.</p>
 </div>
 <div class="paragraph">
-<p>Tapestry defines two such services, in the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/modules/TapestryModule.html">TapestryModule</a></code>:</p>
+<p>Tapestry defines two such services, in the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/modules/TapestryModule.html">TapestryModule</a></code>:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -713,7 +713,7 @@ public AssetFactory buildContextAssetFactory(ApplicationGlobals globals)
 <div class="sect2">
 <h3 id="_using_marker_annotations"><a class="anchor" href="#_using_marker_annotations"></a>Using Marker Annotations</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">Marker</a></code> annotation provides the discriminator.
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">Marker</a></code> annotation provides the discriminator.
 When the service type is supplemented with the <code>@ClasspathProvider</code> annotation, the <code>ClasspathAssetFactory</code> is injected.
 When the service type is supplemented with the <code>@ContextProvider</code> annotation, the <code>ContextAssetFactory</code> is injected.</p>
 </div>

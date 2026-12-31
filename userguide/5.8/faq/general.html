@@ -675,12 +675,12 @@ If you do make use of internal APIs, be sure to get a discussion going so that y
 <h2 id="_why_are_there_both_request_and_httpservletrequest"><a class="anchor" href="#_why_are_there_both_request_and_httpservletrequest"></a>Why are there both <code>Request</code> and <code>HttpServletRequest</code>?</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Tapestry&#8217;s <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/http/services/Request.html">Request</a></code> interface is very close to the standard <code>HttpServletRequest</code> interface.
+<p>Tapestry&#8217;s <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/http/services/Request.html">Request</a></code> interface is very close to the standard <code>HttpServletRequest</code> interface.
 It differs in a few ways, omitting some unneeded methods, and adding a couple of new methods (such as <code>isXHR()</code>), as well as changing how some existing methods operate.
 For example, <code>getParameterNames()</code> returns a sorted <code>List</code> of <code>String</code> s; <code>HttpServletRequest</code> returns an <code>Enumeration</code>, which is a very dated approach.</p>
 </div>
 <div class="paragraph">
-<p>However, the stronger reason for <code>Request</code> (and the related interfaces <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/http/services/Response.html">Response</a></code> and <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code>) is to enable the support for Portlets at some point in the future.
+<p>However, the stronger reason for <code>Request</code> (and the related interfaces <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/http/services/Response.html">Response</a></code> and <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code>) is to enable the support for Portlets at some point in the future.
 By writing code in terms of Tapestry&#8217;s <code>Request</code>, and not <code>HttpServletRequest</code>, you can be assured that the same code will operate in both Servlet Tapestry and Portlet Tapestry.</p>
 </div>
 </div>

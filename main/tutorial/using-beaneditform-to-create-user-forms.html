@@ -367,8 +367,8 @@ Tapestry users a smart convention to keep it all straight and generate short, to
 <div class="sectionbody">
 <div class="paragraph">
 <p>Time to start putting together the logic for this form.
-Tapestry has a specific component for client-side Forms: the <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component, as well as components for form controls, such as <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/Checkbox.html">Checkbox</a></code> and <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>.
-We&#8217;ll cover those in a bit more detail later .. instead, we&#8217;re again going to let Tapestry do the heavy lifting for us, via the <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component.</p>
+Tapestry has a specific component for client-side Forms: the <code><a href="https://tapestry.apache.org/docs/current/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component, as well as components for form controls, such as <code><a href="https://tapestry.apache.org/docs/current/apidocs/org/apache/tapestry5/corelib/components/Checkbox.html">Checkbox</a></code> and <code><a href="https://tapestry.apache.org/docs/current/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>.
+We&#8217;ll cover those in a bit more detail later .. instead, we&#8217;re again going to let Tapestry do the heavy lifting for us, via the <code><a href="https://tapestry.apache.org/docs/current/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component.</p>
 </div>
 <div class="paragraph">
 <p>Add the following to the <code>CreateAddress</code> template (replacing the "coming soon &#8230;&#8203;" message):</p>
@@ -599,7 +599,7 @@ In the long term, the latter approach will work better if you later chose to int
 For example, several of the fields should be required, and phone numbers and email address have specific formats.</p>
 </div>
 <div class="paragraph">
-<p>The <code>BeanEditForm</code> checks for a Tapestry-specific annotation, <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code>, on the field, the getter method, or the setter method of each property.</p>
+<p>The <code>BeanEditForm</code> checks for a Tapestry-specific annotation, <code><a href="https://tapestry.apache.org/docs/current/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code>, on the field, the getter method, or the setter method of each property.</p>
 </div>
 <div class="paragraph">
 <p>Edit the <code>Address</code> entity, and update the <code>lastName</code>, <code>firstName</code>, <code>street1</code>, <code>city</code>, <code>state</code> and <code>zip</code> fields, adding a <code>@Validate</code> annotation to each:</p>

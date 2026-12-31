@@ -680,10 +680,10 @@ If your project doesn&#8217;t work with this new Hibernate version, you should b
 <div class="ulist">
 <ul>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2664">TAP5-2664</a> - <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/ioc/services/PropertyShadowBuilder.html">PropertyShadowBuilder</a></code> fails when interface inherits same method more than once</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2664">TAP5-2664</a> - <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/services/PropertyShadowBuilder.html">PropertyShadowBuilder</a></code> fails when interface inherits same method more than once</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2663">TAP5-2663</a> - <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/internal/services/assets/ChecksumPath.html">ChecksumPath</a></code> should ignore slashes at the end of URLs</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2663">TAP5-2663</a> - <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/internal/services/assets/ChecksumPath.html">ChecksumPath</a></code> should ignore slashes at the end of URLs</p>
 </li>
 </ul>
 </div>
@@ -730,8 +730,8 @@ The migration tool mentioned above will take care of updating your code so it us
 </li>
 <li>
 <p>It&#8217;s not possible to use the Tapestry request handling framework, specially the RequestFilter, Dispatcher, Request, Response and HttpServletRequestFilter classes, without the page framework.
-These classes were moved to a new artifact, <code>tapestry-http</code>, which can be used in place of tapestry-core (which depends on tapestry-http). The <code>tapestry-http</code> Servlet filter class is <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/http/TapestryFilter.html">org.apache.tapestry5.<strong>http</strong>.TapestryFilter</a></code>.
-The original <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/TapestryFilter.html">org.apache.tapestry5.TapestryFilter</a></code> can be used in the same way as in past Tapestry versions.</p>
+These classes were moved to a new artifact, <code>tapestry-http</code>, which can be used in place of tapestry-core (which depends on tapestry-http). The <code>tapestry-http</code> Servlet filter class is <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/http/TapestryFilter.html">org.apache.tapestry5.<strong>http</strong>.TapestryFilter</a></code>.
+The original <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/TapestryFilter.html">org.apache.tapestry5.TapestryFilter</a></code> can be used in the same way as in past Tapestry versions.</p>
 </li>
 </ul>
 </div>
@@ -752,10 +752,10 @@ It will process all <code>.java</code> files found in the current folder and its
 </div>
 </div>
 <div class="sect3">
-<h4 id="_step_2_update_contributions_to_the_typecoercer_service_in_case_your_projects_has_any"><a class="anchor" href="#_step_2_update_contributions_to_the_typecoercer_service_in_case_your_projects_has_any"></a>Step 2: Update contributions to the <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service (in case your projects has any)</h4>
+<h4 id="_step_2_update_contributions_to_the_typecoercer_service_in_case_your_projects_has_any"><a class="anchor" href="#_step_2_update_contributions_to_the_typecoercer_service_in_case_your_projects_has_any"></a>Step 2: Update contributions to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service (in case your projects has any)</h4>
 <div class="paragraph">
 <p>Here&#8217;s a real example from Tapestry itself.
-It used to be done using <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code>, but now it&#8217;s <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code>.
+It used to be done using <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code>, but now it&#8217;s <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code>.
 If you had a contribution method like this:</p>
 </div>
 <div class="listingblock">
@@ -799,7 +799,7 @@ public static void provideCoercions(Configuration&lt;CoercionTuple&gt; configura
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2655">TAP5-2655</a> - Create annotation to disable validation in event handler methods</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2654">TAP5-2654</a> - Remove Asset2 by merging it into <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code></p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2654">TAP5-2654</a> - Remove Asset2 by merging it into <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code></p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2653">TAP5-2653</a> - Upgrade <code>tapestry-spring</code> 's spring-web version to 3.2.9</p>
@@ -808,10 +808,10 @@ public static void provideCoercions(Configuration&lt;CoercionTuple&gt; configura
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2652">TAP5-2652</a> - Upgrade EclipseLink version in <code>tapestry-jpa</code> to 2.7.7, the latest</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2651">TAP5-2651</a> - <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> should favor exact match coercions over intermediate ones</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2651">TAP5-2651</a> - <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> should favor exact match coercions over intermediate ones</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2650">TAP5-2650</a> - Change <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> configuration to MappedConfiguration</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2650">TAP5-2650</a> - Change <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> configuration to MappedConfiguration</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2649">TAP5-2649</a> - Configuration should have consistent ordering</p>
@@ -842,13 +842,13 @@ public static void provideCoercions(Configuration&lt;CoercionTuple&gt; configura
 <div class="ulist">
 <ul>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2661">TAP5-2661</a> - Allow options to be passed to <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/internal/webresources/GoogleClosureMinimizer.html">GoogleClosureMinimizer</a></code></p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2661">TAP5-2661</a> - Allow options to be passed to <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/internal/webresources/GoogleClosureMinimizer.html">GoogleClosureMinimizer</a></code></p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2660">TAP5-2660</a> - Empty string and <code>null</code> namespaces should be treated as the same in Element</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2659">TAP5-2659</a> - Direct instantiation of <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentResourceSelector.html">ComponentResourceSelector</a></code> should be replaced with delegation to <code><a href="https://tapestry.apache.org/5.8.7/apidocs/ComponentRequestSelectorAnalyzer/ComponentRequestSelectorAnalyzer.html">ComponentRequestSelectorAnalyzer</a></code></p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2659">TAP5-2659</a> - Direct instantiation of <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentResourceSelector.html">ComponentResourceSelector</a></code> should be replaced with delegation to <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentRequestSelectorAnalyzer.html">ComponentRequestSelectorAnalyzer</a></code></p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2658">TAP5-2658</a> - Tuple should implement <code>hashCode()</code> based on its values</p>

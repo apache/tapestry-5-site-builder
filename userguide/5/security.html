@@ -510,7 +510,7 @@ See <a href="https.html" class="xref page">HTTPS / SSL</a> for details.</p>
 <h2 id="_controlling_page_access"><a class="anchor" href="#_controlling_page_access"></a>Controlling Page Access</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>For simple access control needs, you can contribute a <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/ComponentRequestFilter.html">ComponentRequestFilter</a></code> with your custom logic that decides which pages should be accessed by which users.
+<p>For simple access control needs, you can contribute a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/ComponentRequestFilter.html">ComponentRequestFilter</a></code> with your custom logic that decides which pages should be accessed by which users.
 The Tapestry Hotel Booking app demonstrates this approach with an <code>@AnonymousAccess</code> annotation along with a <code>ComponentRequestFilter</code> named <code>AuthenticationFilter.java</code>.
 The filter enforces security by intercepting all requests to pages that don&#8217;t have that annotation, and it redirects those requests to the login page.
 <a href="https://tapestry-jumpstart.org/jumpstart/examples/infrastructure/protectingpages">JumpStart</a> has a similar demo.</p>

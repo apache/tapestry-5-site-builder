@@ -554,7 +554,7 @@ You can user either in Java code that refers to a page by name, or as the page p
 <p>Main Article: <a href="component-events.html" class="xref page">Component Events</a></p>
 </div>
 <div class="paragraph">
-<p>Component event requests may take the form of hyperlinks (<code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> or <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>) or form submissions (<code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>).</p>
+<p>Component event requests may take the form of hyperlinks (<code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> or <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>) or form submissions (<code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>).</p>
 </div>
 <div class="paragraph">
 <p>The value returned from an event handler method controls the response sent to the client web browser.</p>
@@ -633,7 +633,7 @@ Returning a page class from an event handler is safer for refactoring than retur
 <p>You may also return an instance of a page, rather than the name or class of a page.</p>
 </div>
 <div class="paragraph">
-<p>A page may be injected via the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/annotations/InjectPage.html">@InjectPage</a></code> annotation.</p>
+<p>A page may be injected via the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/InjectPage.html">@InjectPage</a></code> annotation.</p>
 </div>
 <div class="paragraph">
 <p>Often, you will configure the page in some way before returning the page (examples below).</p>
@@ -655,7 +655,7 @@ public Object onAction(){
 <div class="sect2">
 <h3 id="_http_error"><a class="anchor" href="#_http_error"></a>Http Error</h3>
 <div class="paragraph">
-<p>An event handler method may return an instance of <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/HttpError.html">HttpError</a></code> to send an error response to the client.</p>
+<p>An event handler method may return an instance of <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpError.html">HttpError</a></code> to send an error response to the client.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -668,20 +668,20 @@ public Object onAction(){
 <div class="sect2">
 <h3 id="_link_response"><a class="anchor" href="#_link_response"></a>Link Response</h3>
 <div class="paragraph">
-<p>An event handler method may return a <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/http/Link.html">Link</a></code> instance directly.
+<p>An event handler method may return a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/http/Link.html">Link</a></code> instance directly.
 The <code>Link</code> is converted into a URL and a client redirect to that URL is sent to the client.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> object that is injected into your pages (and components) has methods for creating component links.</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> object that is injected into your pages (and components) has methods for creating component links.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/PageRenderLinkSource.html">PageRenderLinkSource</a></code> service can be injected to allow links to other pages to be created (though that is rarely necessary, given the other options listed above).</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/PageRenderLinkSource.html">PageRenderLinkSource</a></code> service can be injected to allow links to other pages to be created (though that is rarely necessary, given the other options listed above).</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_stream_response"><a class="anchor" href="#_stream_response"></a>Stream Response</h3>
 <div class="paragraph">
-<p>An event handler can also return a <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code> object, which encapsulates a stream to be sent directly to the client browser.
+<p>An event handler can also return a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code> object, which encapsulates a stream to be sent directly to the client browser.
 This is useful for components that want to, say, generate an image or PDF and provide it to the client:</p>
 </div>
 <div class="listingblock">
@@ -739,7 +739,7 @@ For example, in <code><a href="http://www.example.com/myapp/foo/bar" class="bare
 <p>It is common for most pages to not have any activation context.</p>
 </div>
 <div class="paragraph">
-<p>The activation context may be explicitly set when the render request link is created (the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/corelib/components/PageLink.html">PageLink</a></code> component has a context parameter for this purpose).</p>
+<p>The activation context may be explicitly set when the render request link is created (the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/components/PageLink.html">PageLink</a></code> component has a context parameter for this purpose).</p>
 </div>
 <div class="paragraph">
 <p>When no explicit activation context is provided, the page itself is queried for its activation context.
@@ -820,7 +820,7 @@ This forms an unbroken chain of requests that include the same activation contex
 <p>You sometimes need to handle multiple page activation scenarios in one page class.
 You could create multiple activate event handler methods with different arguments (see the <a href="component-events.html#_multiple_method_matches" class="xref page">Multiple Method Matches</a> for details), but if you do so, you should generally return <code>true</code> from each to avoid having more than one activation event handler method from being called for each page request.
 However, a better approach is to create one method with an EventContext argument.
-Tapestry will populate the EventContext argument with all of the activation parameters, and the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/EventContext.html">EventContext</a></code>'s <code>get</code> method will retrieve and coerce each parameter to the desired type. For example:</p>
+Tapestry will populate the EventContext argument with all of the activation parameters, and the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/EventContext.html">EventContext</a></code>'s <code>get</code> method will retrieve and coerce each parameter to the desired type. For example:</p>
 </div>
 <div class="listingblock">
 <div class="content">

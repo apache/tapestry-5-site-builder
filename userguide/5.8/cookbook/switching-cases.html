@@ -568,12 +568,12 @@
 <article class="doc">
 <h1 class="page">Switching Cases</h1>
 <div class="paragraph">
-<p>With Tapestry&#8217;s <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/corelib/components/If.html">If</a></code> component you can only test one condition at a time.
+<p>With Tapestry&#8217;s <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/If.html">If</a></code> component you can only test one condition at a time.
 In order to distinguish multiple cases, you&#8217;d have to write complex nested if/else constructs in your page template and have a checker method for each test inside your page class.</p>
 </div>
 <div class="paragraph">
-<p>In cases where you have to distinguish multiple cases, the <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Delegate.html">Delegate</a></code> component comes in.
-It delegates rendering to some other component, for example a <code><a href="https://tapestry.apache.org/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Block.html">Block</a></code>.
+<p>In cases where you have to distinguish multiple cases, the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Delegate.html">Delegate</a></code> component comes in.
+It delegates rendering to some other component, for example a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/Block.html">Block</a></code>.
 For each case you have, you basically wrap the content inside a <code>Block</code> that doesn&#8217;t get rendered by default.
 You then place a <code>Delegate</code> component on your page and point it to a method inside your page class that will decide which of your <code>Block</code>s should be rendered.</p>
 </div>

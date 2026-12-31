@@ -648,7 +648,7 @@ When an Ajax request fails, Tapestry&#8217;s client-side code will create an <co
 <div class="paragraph">
 <p>In addition, Tapestry will write a text file for the exception with a similar level of detail.
 The default location for the detailed exception report files is a relative directory <code>build/exceptions</code>.
-You can <a href="configuration.html" class="xref page">configure</a> the location by setting <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants/EXCEPTION_REPORTS_DIR.html">EXCEPTION_REPORTS_DIR</a></code>.</p>
+You can <a href="configuration.html" class="xref page">configure</a> the location by setting <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#EXCEPTION_REPORTS_DIR">SymbolConstants.EXCEPTION_REPORTS_DIR</a></code>.</p>
 </div>
 <div class="paragraph">
 <p>If you want to turn off the writing of detailed exception reports files to the file system, you can add the following to your application module (usually <code>AppModule.java</code>):</p>
@@ -700,7 +700,7 @@ In addition to contributing handlers for specific types of exceptions, you may a
 </div>
 <div class="paragraph">
 <p>If a simple exception type to page mapping doesn&#8217;t do it for you, you can also contribute a custom handler for that particular exception type.
-An <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/ExceptionHandlerAssistant.html">ExceptionHandlerAssistant</a></code> can contain arbitrarily complex logic for handling a specific exception type and use other Tapestry services.
+An <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ExceptionHandlerAssistant.html">ExceptionHandlerAssistant</a></code> can contain arbitrarily complex logic for handling a specific exception type and use other Tapestry services.
 If <code>ExceptionHandlerAssistant.handleRequestException(Throwable exception, List&lt;Object&gt; exceptionContext)</code> returns an <code>Object</code> representing an URL the main handler will issue a redirect to that URL.
 It&#8217;s valid to return either a <code>String</code>, a <code>Link</code> or a <code>Class</code>; the last case implies a page class.
 If the <code>ExceptionHandlerAssistant</code> returns <code>null</code>, it&#8217;s assumed that the assistant has independently handled the exception.
@@ -746,7 +746,7 @@ In the latter case, the module will use Javascript to redirect to the error page
 If the exception thrown is not one of the contributed types, the exception is handled like any other exception, as explained above.</p>
 </div>
 <div class="paragraph">
-<p>If your custom-handled exception implements the interface <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/ContextAwareException.html">ContextAwareException</a></code> you can fully specify the context for the error page.
+<p>If your custom-handled exception implements the interface <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ContextAwareException.html">ContextAwareException</a></code> you can fully specify the context for the error page.
 For example, you could implement a following Exception class:</p>
 </div>
 <div class="listingblock">

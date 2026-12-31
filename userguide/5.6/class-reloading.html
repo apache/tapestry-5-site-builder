@@ -680,10 +680,10 @@ It should not be in the pages or components package, but instead be in another p
 <div class="sectionbody">
 <div class="paragraph">
 <p>On occasion, you may need to know when invalidations occur, to clear your own cache.
-For example, if you have a binding that creates new classes, the way <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/PropertyConduitSource.html">PropertyConduitSource</a></code> does, you need to discard any cached classes or instances when a change is detected in component classes.</p>
+For example, if you have a binding that creates new classes, the way <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/PropertyConduitSource.html">PropertyConduitSource</a></code> does, you need to discard any cached classes or instances when a change is detected in component classes.</p>
 </div>
 <div class="paragraph">
-<p>You do this by registering a listener with the correct <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/internal/event/InvalidationEventHub.html">InvalidationEventHub</a></code> service.</p>
+<p>You do this by registering a listener with the correct <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/InvalidationEventHub.html">InvalidationEventHub</a></code> service.</p>
 </div>
 <div class="paragraph">
 <p>For example, your service may be in the business of creating new classes based on component classes, and keep a cache of those classes:</p>
@@ -726,7 +726,7 @@ For example, if you have a binding that creates new classes, the way <code><a hr
 <div class="sectionbody">
 <div class="paragraph">
 <p>The built-in InvalidationEventHub services provide notifications of changes to component classes, to component templates, and to component message catalogs.
-If you wish to check some other resources (for example, files in a directory of the file system or rows in a database table), you should register as an <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/internal/events/UpdateListener.html">UpdateListener</a></code> with the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/internal/services/UpdateListenerHub.html">UpdateListenerHub</a></code> service.</p>
+If you wish to check some other resources (for example, files in a directory of the file system or rows in a database table), you should register as an <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/UpdateListener.html">UpdateListener</a></code> with the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/UpdateListenerHub.html">UpdateListenerHub</a></code> service.</p>
 </div>
 <div class="paragraph">
 <p>Periodically (the frequency is configurable), `UpdateListener`s are notified that they should check for updates.

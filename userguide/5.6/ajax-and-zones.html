@@ -567,7 +567,7 @@ With Tapestry, you can do simple Ajax updates without having to write any JavaSc
 </div>
 <div class="paragraph">
 <p>Ajax support is included in many <a href="component-reference.html" class="xref page">built-in components</a> and <a href="component-mixins.html" class="xref page">component mixins</a> via the <code>async</code> parameter and the <code>zone</code> parameter.
-Here we use an <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> component to trigger an Ajax update of another area of the page:</p>
+Here we use an <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> component to trigger an Ajax update of another area of the page:</p>
 </div>
 <div class="listingblock">
 <div class="title">Page or component template (partial)</div>
@@ -603,10 +603,10 @@ void onUpdateTime()
 </div>
 </div>
 <div class="paragraph">
-<p>That <code>onUpdateTime</code> method is just an ordinary Tapestry event handler, except that it uses an injected <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> to tell Tapestry what zone to update when the link is clicked.</p>
+<p>That <code>onUpdateTime</code> method is just an ordinary Tapestry event handler, except that it uses an injected <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> to tell Tapestry what zone to update when the link is clicked.</p>
 </div>
 <div class="paragraph">
-<p>You can also easily invoke server-side event handlers using the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation and the <code>t5/core/ajax</code> JavaScript function, as explained in the <a href="#_invoking_server_side_event_handler_methods_from_javascript">Invoking server-side event handler methods from JavaScript</a> section below.</p>
+<p>You can also easily invoke server-side event handlers using the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation and the <code>t5/core/ajax</code> JavaScript function, as explained in the <a href="#_invoking_server_side_event_handler_methods_from_javascript">Invoking server-side event handler methods from JavaScript</a> section below.</p>
 </div>
 </div>
 </div>
@@ -615,7 +615,7 @@ void onUpdateTime()
 <div class="sectionbody">
 <div class="paragraph">
 <p>Zones are Tapestry&#8217;s approach to performing partial page updates.
-A <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component renders as an HTML element, typically a <code>&lt;div&gt;</code>, and serves as a marker for where dynamically-updated content should be replaced.
+A <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component renders as an HTML element, typically a <code>&lt;div&gt;</code>, and serves as a marker for where dynamically-updated content should be replaced.
 A zone is recognizable in the DOM because it will have the attribute <code>data-container-type=zone</code>.
 The client-side support for Zones is keyed off of this attribute and value.</p>
 </div>
@@ -623,7 +623,7 @@ The client-side support for Zones is keyed off of this attribute and value.</p>
 <p>You can use any HTML element in your template as a zone marker, by passing its client-side id to the two-argument version of the <code>addRender</code> method.</p>
 </div>
 <div class="paragraph">
-<p>A Zone update can be triggered by an <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>, <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> or <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component, or by a <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>.
+<p>A Zone update can be triggered by an <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> or <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component, or by a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>.
 All of these components support the <code>async</code> or <code>zone</code> parameter.
 Clicking such a link will invoke an event handler method on the server as normal &#8230;&#8203; except that a <em>partial page response</em> is sent to the client, and the content of that response is used to update the Zone&#8217;s <code>&lt;div&gt;</code> in place.</p>
 </div>
@@ -673,13 +673,13 @@ This is the basis for updates with the Zone component.</p>
 <p><code>null</code> (to redraw the current page)</p>
 </li>
 <li>
-<p>A <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> or  <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code>, which will be sent as the response.</p>
+<p>A <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> or  <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code>, which will be sent as the response.</p>
 </li>
 <li>
-<p>A <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code>, which will be sent as the response.</p>
+<p>A <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code>, which will be sent as the response.</p>
 </li>
 <li>
-<p>A <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/Link.html">Link</a></code>, which will send a redirect to the client.</p>
+<p>A <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/Link.html">Link</a></code>, which will send a redirect to the client.</p>
 </li>
 <li>
 <p>A page name (as a String), or a page class, or a page instance, which will send a redirect to the indicated page.</p>
@@ -692,7 +692,7 @@ This is the basis for updates with the Zone component.</p>
 <div class="sect2">
 <h3 id="_graceful_degradation"><a class="anchor" href="#_graceful_degradation"></a>Graceful Degradation</h3>
 <div class="paragraph">
-<p>Users who do not have JavaScript enabled may click <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>s (or <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>s, or <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>s) that are configured to update a <code>Zone</code>.
+<p>Users who do not have JavaScript enabled may click <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>s (or <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>s, or <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>s) that are configured to update a <code>Zone</code>.
 When that occurs, the request will still be sent to the server, but Tapestry will handle it as a traditional request.</p>
 </div>
 <div class="paragraph">
@@ -700,7 +700,7 @@ When that occurs, the request will still be sent to the server, but Tapestry wil
 </div>
 <div class="paragraph">
 <p>However, to support graceful degradation when your event handler method has a non-void return type, you should detect non-Ajax requests and return a traditional response, typically <code>null</code> to redraw the whole page.
-This is accomplished by injecting the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/http/services/Request.html">Request</a></code> object, and invoking the <code>isXHR()</code> method.
+This is accomplished by injecting the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/http/services/Request.html">Request</a></code> object, and invoking the <code>isXHR()</code> method.
 This value will be <code>true</code> for Ajax requests, and <code>false</code> for traditional requests.</p>
 </div>
 <div class="listingblock">
@@ -723,11 +723,11 @@ Object onActionFromSomeLink()
 <h3 id="_multiple_zone_updates"><a class="anchor" href="#_multiple_zone_updates"></a>Multiple Zone Updates</h3>
 <div class="paragraph">
 <p>An event handler often needs to update multiple zones on the client side.
-To accomplish this, use an <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code>, indicating the zones to update.
+To accomplish this, use an <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code>, indicating the zones to update.
 You must know the client-side id for each zone to update (the best way for this is to lock down the zone&#8217;s id using the id parameter of the Zone component).</p>
 </div>
 <div class="paragraph">
-<p>The renderer for each zone can be the zone itself, a block, a component, a <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/Renderable.html">Renderable</a></code> or a <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/runtime/RenderCommand.html">RenderCommand</a></code> &#8230;&#8203; or an object, such as String, that can be coerced to either of these.</p>
+<p>The renderer for each zone can be the zone itself, a block, a component, a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/Renderable.html">Renderable</a></code> or a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/runtime/RenderCommand.html">RenderCommand</a></code> &#8230;&#8203; or an object, such as String, that can be coerced to either of these.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -766,7 +766,7 @@ If they were dynamically allocated ids, as is typical in most other elements, it
 <h2 id="_zone_component_id_vs_zone_element_id"><a class="anchor" href="#_zone_component_id_vs_zone_element_id"></a>Zone Component Id vs. Zone Element Id</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Like all Tapestry components, <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code>s have a component id, specified using the <code>t:id</code> attribute.
+<p>Like all Tapestry components, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code>s have a component id, specified using the <code>t:id</code> attribute.
 If you do not assign a component id, a unique id is assigned by Tapestry.</p>
 </div>
 <div class="paragraph">
@@ -838,7 +838,7 @@ For 5.4, there are client-side events that are triggered before and after change
 </table>
 </div>
 <div class="paragraph">
-<p>A <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> may be initially visible or invisible.
+<p>A <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> may be initially visible or invisible.
 When a <code>Zone</code> is updated, it is made visible if not currently so.
 This is accomplished via a function on the <code>Tapestry.ElementEffect</code> client-side object.
 By default, the <code>show()</code> function is used for this purpose.
@@ -905,11 +905,11 @@ Alternatively, you can specify a different effect function with the <code>Zone</
 <div class="sect2">
 <h3 id="_zone_limitations"><a class="anchor" href="#_zone_limitations"></a>Zone Limitations</h3>
 <div class="paragraph">
-<p>Unlike many other situations, Tapestry relies on you to specify useful and unique ids to <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> components, then reference those ids inside <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> (or <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>, or <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>) components.
+<p>Unlike many other situations, Tapestry relies on you to specify useful and unique ids to <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> components, then reference those ids inside <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> (or <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>, or <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>) components.
 Using <code>Zone</code> components inside any kind of loop may cause additional problems, as Tapestry will uniqueify the client id you specify (appending an index number).</p>
 </div>
 <div class="paragraph">
-<p>If you create a component that contains a Zone, and you use that component in a <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code>, you&#8217;ll likely need to set the client-side id like this:</p>
+<p>If you create a component that contains a Zone, and you use that component in a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code>, you&#8217;ll likely need to set the client-side id like this:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -938,7 +938,7 @@ Using <code>Zone</code> components inside any kind of loop may cause additional 
 <h2 id="_autocomplete_mixin"><a class="anchor" href="#_autocomplete_mixin"></a>Autocomplete Mixin</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code> mixin exists to allow a text field to query the server for completions for a partially entered phrase.
+<p>The <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code> mixin exists to allow a text field to query the server for completions for a partially entered phrase.
 It is often used in situations where the field exists to select a single value from a large set, too large to successfully download to the client as a drop down list.
 For example, when the number of values to select from is numbered in the thousands.</p>
 </div>
@@ -996,13 +996,13 @@ You may return objects instead of strings &#8230;&#8203; and <code>toString()</c
 <div class="sectionbody">
 <div class="paragraph">
 <p>Tapestry 5.4.2 introduced an API which makes it easy for server-side events to be invoked from JavaScript.
-On the server-side, you first need to annotate the event handler methods you want to expose with the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation.
+On the server-side, you first need to annotate the event handler methods you want to expose with the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation.
 Then, in JavaScript, all you need to do is to call the existing <code>t5/core/ajax</code> function, but with slightly different parameters.</p>
 </div>
 <div class="paragraph">
 <p>The <code>t5/core/ajax</code> function has two parameters: <code>url</code> and <code>options</code>.
 Prior to Tapestry 5.4.2, the first one was difficult to get when doing AJAX requests to event handler methods.
-You needed to inject <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> in your component class, call <code>componentResources.createEventLink()</code> for each event handler method, then pass all this information back to the browser through one of the JavaScriptSupport methods.
+You needed to inject <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> in your component class, call <code>componentResources.createEventLink()</code> for each event handler method, then pass all this information back to the browser through one of the JavaScriptSupport methods.
 For Tapestry 5.4.2 and later, your JavaScript code only needs to know the event name (also called event type) and optionally indicate a DOM element to be used as a starting point for finding the event URL.</p>
 </div>
 <div class="paragraph">

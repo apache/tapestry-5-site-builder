@@ -592,7 +592,7 @@ public class AppModule {
 <div class="paragraph">
 <p>Tapestry 5.5.0 and later also allows you to have Tapestry not provide any CSS at all.
 To do that, just add <code>@ImportModule(NoBootstrapModule.class)</code> to your module class.
-In this case, you&#8217;ll need to set the <code>tapestry.default-stylesheet</code> (<code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#DEFAULT_STYLESHEET">SymbolConstants.DEFAULT_STYLESHEET</a></code>) <a href="configuration.html" class="xref page">configuration symbol</a> to tell Tapestry what&#8217;s your main CSS file.
+In this case, you&#8217;ll need to set the <code>tapestry.default-stylesheet</code> (<code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#DEFAULT_STYLESHEET">SymbolConstants.DEFAULT_STYLESHEET</a></code>) <a href="configuration.html" class="xref page">configuration symbol</a> to tell Tapestry what&#8217;s your main CSS file.
 Otherwise, an exception will be thrown and the webapp won&#8217;t start.</p>
 </div>
 </div>
@@ -630,7 +630,7 @@ By contrast, the <code>asset:</code> prefix tells Tapestry to look in the classp
 <h2 id="_using_the_import_annotation"><a class="anchor" href="#_using_the_import_annotation"></a>Using the @Import annotation</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Another approach to adding a style sheet is to include an <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation on your component class:</p>
+<p>Another approach to adding a style sheet is to include an <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation on your component class:</p>
 </div>
 <div class="listingblock">
 <div class="title">MyComponent.java</div>
@@ -690,7 +690,7 @@ void afterRender() {
 <h2 id="_overriding_bootstrap"><a class="anchor" href="#_overriding_bootstrap"></a>Overriding Bootstrap</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#BOOTSTRAP_ROOT">SymbolConstants.BOOTSTRAP_ROOT</a></code> (<code>tapestry.bootstrap-root</code>) symbol tells Tapestry where the Bootstrap CSS file is.
+<p>The <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#BOOTSTRAP_ROOT">SymbolConstants.BOOTSTRAP_ROOT</a></code> (<code>tapestry.bootstrap-root</code>) symbol tells Tapestry where the Bootstrap CSS file is.
 You can override that symbol to have it point to your own version of Bootstrap (or even to an empty file if you want to eliminate Bootstrap entirely).</p>
 </div>
 </div>

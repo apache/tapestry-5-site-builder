@@ -567,7 +567,7 @@
 <div class="sect2">
 <h3 id="_javascriptsupport"><a class="anchor" href="#_javascriptsupport"></a>JavaScriptSupport</h3>
 <div class="paragraph">
-<p>Some existing methods of <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> were changed from returning void, to returning the <code>JavaScriptSupport</code> instance, to allow for chaining of calls.
+<p>Some existing methods of <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> were changed from returning void, to returning the <code>JavaScriptSupport</code> instance, to allow for chaining of calls.
 This interface is consumed by end-user code, but not generally implemented by end-user code.</p>
 </div>
 </div>
@@ -579,14 +579,14 @@ This interface is consumed by end-user code, but not generally implemented by en
 <div class="sect2">
 <h3 id="_classfactory_removed"><a class="anchor" href="#_classfactory_removed"></a>ClassFactory Removed</h3>
 <div class="paragraph">
-<p>Tapestry&#8217;s use of the <a href="http://www.csg.is.titech.ac.jp/~chiba/javassist/">Javassist</a> bytecode library has been completely removed, along with many related services, such as <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ClassFactory.html">ClassFactory</a></code>, that were deprecated in 5.3. Use <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/services/PlasticProxyFactory.html">PlasticProxyFactory</a></code> instead.
+<p>Tapestry&#8217;s use of the <a href="http://www.csg.is.titech.ac.jp/~chiba/javassist/">Javassist</a> bytecode library has been completely removed, along with many related services, such as <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ClassFactory.html">ClassFactory</a></code>, that were deprecated in 5.3. Use <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/PlasticProxyFactory.html">PlasticProxyFactory</a></code> instead.
 Most users will not be affected by this unless they relied on Tapestry&#8217;s dependency on Javassist.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_clientbehaviorsupport_functionality_removed"><a class="anchor" href="#_clientbehaviorsupport_functionality_removed"></a>ClientBehaviorSupport Functionality Removed</h3>
 <div class="paragraph">
-<p>This service collected details about zone usage, including the client-side behavior associated with <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/FormFragments.html">FormFragments</a></code>.
+<p>This service collected details about zone usage, including the client-side behavior associated with <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/FormFragment.html">FormFragment</a></code>.
 This interface is only kept for binary compatibility in Tapestry 5.4; the implementation no longer does anything but throw exceptions and will be removed in 5.5 or later.</p>
 </div>
 </div>
@@ -600,14 +600,14 @@ This interface is only kept for binary compatibility in Tapestry 5.4; the implem
 <h3 id="_markupwriterfactory_api_changed"><a class="anchor" href="#_markupwriterfactory_api_changed"></a>MarkupWriterFactory API Changed</h3>
 <div class="paragraph">
 <p>The MarkupWriterFactory interface has 3 new methods, added to support the HTML5 rules for element endings.
-If you have any classes that <em>implement</em> <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/MarkupWriterFactory.html">MarkupWriterFactory</a></code> (which is rare), they&#8217;ll need to be modified to implement the new methods.
-As noted in the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/ClientBehaviorSupport.html">Javadocs</a></code>, use <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> directly instead.</p>
+If you have any classes that <em>implement</em> <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/MarkupWriterFactory.html">MarkupWriterFactory</a></code> (which is rare), they&#8217;ll need to be modified to implement the new methods.
+As noted in the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ClientBehaviorSupport.html">Javadocs</a></code>, use <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> directly instead.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_injected_scripts_at_bottom"><a class="anchor" href="#_injected_scripts_at_bottom"></a>Injected Scripts at Bottom</h3>
 <div class="paragraph">
-<p>In prior versions of Tapestry, JavaScript libraries injected into the page (via the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation, or via <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code>), were injected into the <code>&lt;head&gt;</code> element of the HTML page, either at the end of the element, or before any existing <code>&lt;script&gt;</code> element.</p>
+<p>In prior versions of Tapestry, JavaScript libraries injected into the page (via the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation, or via <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code>), were injected into the <code>&lt;head&gt;</code> element of the HTML page, either at the end of the element, or before any existing <code>&lt;script&gt;</code> element.</p>
 </div>
 <div class="paragraph">
 <p>With this release, the Tapestry integrates with <a href="http://requirejs.org/">RequireJS</a> to dynamically load libraries.
@@ -617,7 +617,7 @@ This may affect a small number of JavaScript libraries, such as <a href="http://
 <div class="sect2">
 <h3 id="_no_redirect_on_form_validation_errors"><a class="anchor" href="#_no_redirect_on_form_validation_errors"></a>No Redirect On Form Validation Errors</h3>
 <div class="paragraph">
-<p>In prior releases of Tapestry, when a client-side form was submitted and there were server-side validation errors, Tapestry would perform a redirect-after-post to re-render the page; this meant that the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValidationTracker.html">ValidationTracker</a></code> object that stores validation errors would, itself, need to persist to the new render request, causing a server-side session to be created.
+<p>In prior releases of Tapestry, when a client-side form was submitted and there were server-side validation errors, Tapestry would perform a redirect-after-post to re-render the page; this meant that the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValidationTracker.html">ValidationTracker</a></code> object that stores validation errors would, itself, need to persist to the new render request, causing a server-side session to be created.
 Starting in 5.4, the default behavior for server-side validation exceptions is to re-render the page content immediately, within the same request; this obviates the need to use a persistent field to store the tracker.</p>
 </div>
 </div>
@@ -632,7 +632,7 @@ Starting in 5.4, the default behavior for server-side validation exceptions is t
 <p>In prior versions of Tapestry, all instance fields of components had to be visibility <code>private</code>.
 Starting with versions 5.3.2 and 5.4, this has been relaxed.
 Component fields may be <code>protected</code>, or package private (that is, no visibility modifier).
-Fields that are <code>final</code>, or annotated with <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Retain.html">@Retain</a></code> may even be <code>public</code>.
+Fields that are <code>final</code>, or annotated with <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Retain.html">@Retain</a></code> may even be <code>public</code>.
 In any case, this makes it easier for pages to work with other pages in the same package, and for subclasses to more easily access the fields (including parameter fields, or injections) provided by base classes.
 This feature should be used with care, as it can lead to designs that are more difficult to maintain.</p>
 </div>
@@ -653,7 +653,7 @@ Tapestry 5.4 introduces a parallel mechanism, based on <a href="http://requirejs
 <h3 id="_client_side_api_for_invoking_server_side_events"><a class="anchor" href="#_client_side_api_for_invoking_server_side_events"></a>Client-side API for invoking server-side events</h3>
 <div class="paragraph">
 <p>Tapestry 5.4.2 adds an API which makes it easy for server-side events to be invoked from JavaScript.
-In the server-side, you first need to annotate the event handler methods you want exposed with the new <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation.
+In the server-side, you first need to annotate the event handler methods you want exposed with the new <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/PublishEvent.html">@PublishEvent</a></code> annotation.
 Then, in JS, all you need to do is to call the <code>t5/core/ajax</code> function with the server-side event name/type in the <code>url</code> parameter and with an <code>options</code> parameter containing an <code>element</code>  property, be it <code>null</code> or specifying an DOM element to be used as the starting point for finding the event information.
 More details in the <a href="ajax-and-zones.html" class="xref page">AJAX and Zones</a> page.</p>
 </div>

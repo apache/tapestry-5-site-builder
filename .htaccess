@@ -268,7 +268,8 @@ Redirect 301 /version-numbers.html /userguide/current/faq/general.html
 # patch releases of the same minor version redirect to it. The rest of the path is kept.
 
 # "current" moves with each release, so use a temporary redirect: update it on release.
-RedirectMatch 302 ^/current(/.*)?$ /docs/5.9.2$1
+# /docs/current is a stable URL for the latest docs, also used by the javadoc: macro as fallback.
+RedirectMatch 302 ^/(docs/)?current(/.*)?$ /docs/5.9.2$2
 
 # Legacy aliases of 5.3.7
 RedirectMatch 301 ^/(stable|tapestry5)(/.*)?$ /docs/5.3.7$2

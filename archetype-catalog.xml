@@ -2,12 +2,12 @@
 <archetype-catalog> 
 	<archetypes>
 
-		<!-- Manually editted 02 Feb 2025 -->
+		<!-- Manually editted 02 Nov 2026 -->
 
 		<archetype> 
 			<groupId>org.apache.tapestry</groupId> 
 			<artifactId>quickstart</artifactId> 
-			<version>5.9.1</version> 
+			<version>5.9.2</version> 
 			<description>Tapestry 5 Quickstart Project</description> 
 		</archetype>
 		<archetype> 

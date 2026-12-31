@@ -599,7 +599,7 @@ This would be <code>src/main/resources/META-INF/modules</code> and <code>src/mai
 <p>Assets of your <em>application</em> can be stored directly in <code>META-INF/modules</code> or <code>META-INF/assets</code>, respectively.</p>
 </div>
 <div class="paragraph">
-<p>For assets part of a re-usable <em>library</em>, Tapestry uses the library&#8217;s name (from its <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/services/LibraryMapping.html">LibraryMapping</a></code> - such as <code>core</code> for the Tapestry core library).
+<p>For assets part of a re-usable <em>library</em>, Tapestry uses the library&#8217;s name (from its <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/services/LibraryMapping.html">LibraryMapping</a></code> - such as <code>core</code> for the Tapestry core library).
 The library name becomes a folder under <code>META-INF/assets</code>.
 For example, Tapestry stores its component-related assets under <code>META-INF/assets/core</code>.
 Likewise, assets of your <code>foo</code> library are in <code>META-INF/assets/foo</code>.</p>
@@ -608,7 +608,7 @@ Likewise, assets of your <code>foo</code> library are in <code>META-INF/assets/f
 <div class="sect2">
 <h3 id="_additional_asset_domains"><a class="anchor" href="#_additional_asset_domains"></a>Additional Asset Domains</h3>
 <div class="paragraph">
-<p>If you wish to create additional domains for assets, for example, to allow assets to be stored on the file system or in a database, you may define a new <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/services/AssetFactory.html">AssetFactory</a></code> and contribute it to the <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/services/AssetSource.html">AssetSource</a></code> service configuration.</p>
+<p>If you wish to create additional domains for assets, for example, to allow assets to be stored on the file system or in a database, you may define a new <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/services/AssetFactory.html">AssetFactory</a></code> and contribute it to the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/services/AssetSource.html">AssetSource</a></code> service configuration.</p>
 </div>
 </div>
 </div>
@@ -627,11 +627,11 @@ Be aware that some <em>operating systems</em> (such as Windows) are case insensi
 <div class="sect2">
 <h3 id="_referencing_assets_in_component_classes"><a class="anchor" href="#_referencing_assets_in_component_classes"></a>Referencing Assets in Component Classes</h3>
 <div class="paragraph">
-<p>Assets are available to your code as instances of the <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code> interface.</p>
+<p>Assets are available to your code as instances of the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code> interface.</p>
 </div>
 <div class="paragraph">
 <p>Components access assets via <a href="injection.html" class="xref page">Injection</a>, using the <code>@Inject</code> annotation, which allows <code>Assets</code> to be injected into components as read-only properties.
-The path to the resource is specified using the <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation:</p>
+The path to the resource is specified using the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -797,7 +797,7 @@ This allows Tapestry to perform some important performance optimizations.</p>
 <h2 id="_minimizing_assets"><a class="anchor" href="#_minimizing_assets"></a>Minimizing Assets</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Since version 5.3, Tapestry provides a service, <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/services/assets/ResourceMinimizer.html">ResourceMinimizer</a></code>, which will help to minimize all your static resources (principally CSS and JavaScript files).</p>
+<p>Since version 5.3, Tapestry provides a service, <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/services/assets/ResourceMinimizer.html">ResourceMinimizer</a></code>, which will help to minimize all your static resources (principally CSS and JavaScript files).</p>
 </div>
 <div class="paragraph">
 <p>Minimization takes place before GZip compression.
@@ -818,7 +818,7 @@ You should include <code>tapestry-webresources</code>, which makes it possible t
 </div>
 <div class="paragraph">
 <p>By adding this dependency, all your JavaScript and CSS files will be minimized when <a href="configuration.html" class="xref page">Production Mode</a> is true.
-You can force the minimization of these files, by changing the value of the constant <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/SymbolConstants.html#MINIFICATION_ENABLED">SymbolConstants.MINIFICATION_ENABLED</a></code> in your module class (usually <code>AppModule.java</code>):</p>
+You can force the minimization of these files, by changing the value of the constant <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/SymbolConstants.html#MINIFICATION_ENABLED">SymbolConstants.MINIFICATION_ENABLED</a></code> in your module class (usually <code>AppModule.java</code>):</p>
 </div>
 <div class="listingblock">
 <div class="title">AppModule.java (partial)</div>
@@ -832,7 +832,7 @@ public static void contributeApplicationDefaults(MappedConfiguration&lt;String, 
 </div>
 </div>
 <div class="paragraph">
-<p>If you want to add your own minimizer for particular types of assets, you can contribute to the <code><a href="https://tapestry.apache.org/5.4.5/apidocs/org/apache/tapestry5/services/assets/ResourceMinimizer.html">ResourceMinimizer</a></code> service.
+<p>If you want to add your own minimizer for particular types of assets, you can contribute to the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/services/assets/ResourceMinimizer.html">ResourceMinimizer</a></code> service.
 The service configuration maps the MIME-TYPE of your resource to an implementation of the <code>ResourceMinimizer</code> interface.</p>
 </div>
 <div class="listingblock">

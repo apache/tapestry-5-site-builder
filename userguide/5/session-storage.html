@@ -510,7 +510,7 @@ With the default storage strategy, it is stored in the session.
 Such a value is global to all pages for the same user, but is stored separately for different users.</p>
 </div>
 <div class="paragraph">
-<p>A field holding an ASO is marked with the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/annotations/ApplicationState.html">@ApplicationState</a></code> annotation.</p>
+<p>A field holding an ASO is marked with the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/ApplicationState.html">@ApplicationState</a></code> annotation.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -655,11 +655,11 @@ The session is created as needed.</p>
 <div class="paragraph">
 <p>Alternately, you can configure a Application State Object in order to control how it is instantiated.
 You may need to inject some values into the ASO when it is first created, or otherwise initialize it.
-In this case, you may provide an <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateCreator.html">ApplicationStateCreator</a></code> object, which will be called upon to create the ASO as necessary.
+In this case, you may provide an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateCreator.html">ApplicationStateCreator</a></code> object, which will be called upon to create the ASO as necessary.
 This is also the technique to use when you want your ASO to be represented by an interface rather than a class: you need to provide a creator that knows about the class that implements the interface.</p>
 </div>
 <div class="paragraph">
-<p>A Application State Object is configured using contributions to the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateManager.html">ApplicationStateManager</a></code> service.
+<p>A Application State Object is configured using contributions to the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateManager.html">ApplicationStateManager</a></code> service.
 From your application&#8217;s module:</p>
 </div>
 <div class="listingblock">
@@ -687,7 +687,7 @@ We&#8217;ve dolled the creator up with some generic types, but that isn&#8217;t 
 Again, just an example.</p>
 </div>
 <div class="paragraph">
-<p>Finally, we create an <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateContribution.html">ApplicationStateContribution</a></code> identifying the strategy name and the creator, and give that to the configuration.</p>
+<p>Finally, we create an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/ApplicationStateContribution.html">ApplicationStateContribution</a></code> identifying the strategy name and the creator, and give that to the configuration.</p>
 </div>
 </div>
 </div>

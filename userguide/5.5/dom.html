@@ -567,7 +567,7 @@ This is a tree of nodes representing elements, attributes and text within a docu
 <p>Once all rendering is complete, the DOM tree is streamed to the client.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/MarkupWriter.html">MarkupWriter</a></code> interface allows the majority of component code to treat the generation of output as a stream.
+<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/MarkupWriter.html">MarkupWriter</a></code> interface allows the majority of component code to treat the generation of output as a stream.
 In reality, <code>MarkupWriter</code> is more like a cursor into the DOM tree, and the DOM may ultimately be operated upon in a random access manner (rather than the serial, or buffered, approach used in Tapestry 4).</p>
 </div>
 </div>
@@ -587,7 +587,7 @@ This primarily applies to the <code>Element</code> class, which can be a contain
 <div class="sect2">
 <h3 id="_document"><a class="anchor" href="#_document"></a>Document</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/dom/Document.html">Document</a></code> object represents the an entire document, which is to say, an entire response to be sent to the client.</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/dom/Document.html">Document</a></code> object represents the an entire document, which is to say, an entire response to be sent to the client.</p>
 </div>
 <div class="paragraph">
 <p><code>Document</code>s will have a single root element.
@@ -600,7 +600,7 @@ The <code>newRootElement()</code> method is used to create the root element for 
 <div class="sect2">
 <h3 id="_element"><a class="anchor" href="#_element"></a>Element</h3>
 <div class="paragraph">
-<p>An <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code> object represents an element of the document.
+<p>An <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code> object represents an element of the document.
 Elements may have attributes, and they may themselves contain other elements, as well as text and comments.</p>
 </div>
 <div class="paragraph">
@@ -620,7 +620,7 @@ For example, this can be used to alter the output of a component that may otherw
 <p>DOM manipulation is surprisingly fast, too.</p>
 </div>
 <div class="paragraph">
-<p>Methods on <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/dom/Node.html">Node</a></code> (and <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code>, which is a subclass of <code>Node</code>) allow an existing node to be moved relative to an <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code>.
+<p>Methods on <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/dom/Node.html">Node</a></code> (and <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code>, which is a subclass of <code>Node</code>) allow an existing node to be moved relative to an <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/dom/Element.html">Element</a></code>.
 Nodes may be moved before or after the <code>Element</code>, or may be moved inside an <code>Element</code> at the top (the first child) or the bottom (the last child).</p>
 </div>
 <div class="paragraph">
@@ -642,7 +642,7 @@ Conversely, the <code>forceAttributes()</code> method can be used to update or r
 <h2 id="_markupwriter"><a class="anchor" href="#_markupwriter"></a>MarkupWriter</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.5.0/apidocs/org/apache/tapestry5/MarkupWriter.html">MarkupWriter</a></code> interface allows the structure of the document to be built while maintaining a streaming metaphor.</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/MarkupWriter.html">MarkupWriter</a></code> interface allows the structure of the document to be built while maintaining a streaming metaphor.</p>
 </div>
 <div class="sect2">
 <h3 id="_element_and_end_methods"><a class="anchor" href="#_element_and_end_methods"></a><code>element()</code> and <code>end()</code> methods</h3>

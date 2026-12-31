@@ -601,7 +601,7 @@ See <a href="jakarta-ee-migration.html" class="xref page">Migrating to Jakarta E
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2814">TAP5-2814</a> - Upgrade ASM to 9.9</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2758">TAP5-2758</a> - Constructor/Builder injection should support <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> for <code>List</code>/<code>Collection</code>/<code>Map</code> even without <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code></p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2758">TAP5-2758</a> - Constructor/Builder injection should support <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> for <code>List</code>/<code>Collection</code>/<code>Map</code> even without <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code></p>
 </li>
 </ul>
 </div>
@@ -611,7 +611,7 @@ See <a href="jakarta-ee-migration.html" class="xref page">Migrating to Jakarta E
 <div class="ulist">
 <ul>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2813">TAP5-2813</a> - NPE when <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/annotations/Cached.html">@Cached</a></code> applied to method returning a generic type in multiple classloader mode</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2813">TAP5-2813</a> - NPE when <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/Cached.html">@Cached</a></code> applied to method returning a generic type in multiple classloader mode</p>
 </li>
 </ul>
 </div>
@@ -640,14 +640,14 @@ The Jakarta build publishes <code>tapestry-core-jakarta</code>, <code>tapestry-i
 This lets both live side by side in Maven Central at the same version, so projects that cannot move to Jakarta yet can still pick up 5.9.</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2793">TAP5-2793</a> - <strong>New <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/Recursive.html">Recursive</a></code> component.</strong>
-A <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code>-like component that renders its body recursively over parent/child data such as trees and menus, with <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/corelib/components/RecursiveBody.html">RecursiveBody</a></code> marking the insertion point for the children.
-Objects are adapted to the component through <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/commons/RecursiveValueProvider.html">RecursiveValueProvider</a></code> implementations.
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2793">TAP5-2793</a> - <strong>New <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/Recursive.html">Recursive</a></code> component.</strong>
+A <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code>-like component that renders its body recursively over parent/child data such as trees and menus, with <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/RecursiveBody.html">RecursiveBody</a></code> marking the insertion point for the children.
+Objects are adapted to the component through <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/RecursiveValueProvider.html">RecursiveValueProvider</a></code> implementations.
 This was contributed by <a href="https://www.pubfactory.com">KGL PubFactory</a>.</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2799">TAP5-2799</a> - <strong>Session locking is now explicit.</strong>
-Reading from a <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code> could lock up a thread.
+Reading from a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code> could lock up a thread.
 The fix introduces <code>Session.LockMode</code> (<code>NONE</code>, <code>READ</code>, <code>WRITE</code>) together with <code>getAttributeNames(LockMode)</code> and <code>getAttributeNames(String, LockMode)</code> overloads, so the lock a call acquires is now something you can control.
 See <a href="session-storage.html#_session_locking" class="xref page">Session Locking</a>.</p>
 </li>
@@ -698,7 +698,7 @@ The rest of Tapestry still builds for Java 8 bytecode and is tested on Java 11 a
 <div class="ulist">
 <ul>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2800">TAP5-2800</a> - Stylesheets not imported when <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> also imports a library when in multiple classloader mode</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2800">TAP5-2800</a> - Stylesheets not imported when <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> also imports a library when in multiple classloader mode</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2796">TAP5-2796</a> - Upgrade some more dependencies: TestNG, EasyMock, commons-codec, ANTLR, HSQLDB, snakeyaml</p>
@@ -713,7 +713,7 @@ The rest of Tapestry still builds for Java 8 bytecode and is tested on Java 11 a
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2782">TAP5-2782</a> - <code>ajax.coffee</code> should support more options</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2780">TAP5-2780</a> - <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> does not conform to equals/hashCode contract</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2780">TAP5-2780</a> - <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> does not conform to equals/hashCode contract</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2778">TAP5-2778</a> - JUnit upgrade to support Eclipse 2023-09+</p>
@@ -757,7 +757,7 @@ The rest of Tapestry still builds for Java 8 bytecode and is tested on Java 11 a
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2791">TAP5-2791</a> - CssCompressor for CSS files produces wrong minification for the <code>url()</code> function, at least with data URLs</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2790">TAP5-2790</a> - Palette with option groups within the <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> does not work properly</p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2790">TAP5-2790</a> - Palette with option groups within the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> does not work properly</p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2787">TAP5-2787</a> - Infinite loop in <code>PageSourceImpl</code> with multiple classloader mode on</p>
@@ -781,7 +781,7 @@ The rest of Tapestry still builds for Java 8 bytecode and is tested on Java 11 a
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2772">TAP5-2772</a> - <code>ClassCastException</code> happening in some cases in production mode</p>
 </li>
 <li>
-<p><a href="https://issues.apache.org/jira/browse/TAP5-2770">TAP5-2770</a> - With multiple classloader mode on, <code>ClassCastException</code> when component and superclass both have <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code></p>
+<p><a href="https://issues.apache.org/jira/browse/TAP5-2770">TAP5-2770</a> - With multiple classloader mode on, <code>ClassCastException</code> when component and superclass both have <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code></p>
 </li>
 <li>
 <p><a href="https://issues.apache.org/jira/browse/TAP5-2605">TAP5-2605</a> - JS minimizer regression bug in 5.5.0-beta-1</p>

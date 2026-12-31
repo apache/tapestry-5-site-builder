@@ -571,7 +571,7 @@ public class MyAppModule
 <p>Tapestry IoC can also <em>autobuild</em> your service. Autobuilding is the preferred way to instantiate your services.</p>
 </div>
 <div class="paragraph">
-<p>Every module may have an optional, static <code>bind()</code> method which is passed a <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceBinder.html">ServiceBinder</a></code>.
+<p>Every module may have an optional, static <code>bind()</code> method which is passed a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceBinder.html">ServiceBinder</a></code>.
 Services may be registered with the container by "binding" a service interface to a service implementation:</p>
 </div>
 <div class="listingblock">
@@ -633,7 +633,7 @@ public class MyAppModule
 <div class="paragraph">
 <p>Every service will have a unique service id.
 When using a service builder method, the service id is the <em>simple name</em> of the service interface.
-This can be overridden by adding the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/ServiceId.html">@ServiceId</a></code> annotation to the service builder method:</p>
+This can be overridden by adding the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/ServiceId.html">@ServiceId</a></code> annotation to the service builder method:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -745,7 +745,7 @@ Again, this is done in a thread-safe manner.</p>
 <p>What happens if there is more than one service that implements the <code>JobScheduler</code> interface, or the <code>FileSystem</code> interface?
 You&#8217;ll see a runtime exception, because Tapestry is unable to resolve it down to a <em>single</em> service.
 At this point, it is necessary to <em>disambiguate</em> the link between the service interface and <em>one</em> service.
-One approach is to use the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation:</p>
+One approach is to use the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -859,7 +859,7 @@ Service ids can change, which can break your services.
 However, using an IDE to rename or move an annotation class or service interface will be able to update all the uses of the annotation or interface.</p>
 </div>
 <div class="paragraph">
-<p>With a service builder method, you use the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">@Marker</a></code> annotation:</p>
+<p>With a service builder method, you use the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">@Marker</a></code> annotation:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -883,7 +883,7 @@ Each marker annotation creates an increasingly narrow subset from the set of all
 <h2 id="_local_dependencies"><a class="anchor" href="#_local_dependencies"></a>Local Dependencies</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A special marker interface, <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code>, indicates a dependency that should only be resolved using services from within the same module.</p>
+<p>A special marker interface, <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code>, indicates a dependency that should only be resolved using services from within the same module.</p>
 </div>
 <div class="paragraph">
 <p><code>@Local</code> can also be combined with other marker annotations.</p>
@@ -1005,7 +1005,7 @@ public class IndexerImpl implements Indexer
 <p>Each service has a scope that controls when the service implementation is instantiated. There are two built in scopes: "singleton" and "perthread", but more can be added.</p>
 </div>
 <div class="paragraph">
-<p>Service scope is specified using the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Scope.html">@Scope</a></code> annotation, which is attached to a builder method, or to the service implementation class.
+<p>Service scope is specified using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Scope.html">@Scope</a></code> annotation, which is attached to a builder method, or to the service implementation class.
 When this annotation is not present, the default scope, "singleton" is used.</p>
 </div>
 <div class="sect2">
@@ -1013,7 +1013,7 @@ When this annotation is not present, the default scope, "singleton" is used.</p>
 <div class="paragraph">
 <p>Most services use the default scope, "singleton".
 With this scope a proxy is created when the service is first referenced.
-By reference, we mean any situation in which the service is requested by name, such as using the <code>@InjectService</code> annotation on a service builder method, or by using the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/Registry.html">Registry</a></code> API from outside the container.</p>
+By reference, we mean any situation in which the service is requested by name, such as using the <code>@InjectService</code> annotation on a service builder method, or by using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/Registry.html">Registry</a></code> API from outside the container.</p>
 </div>
 <div class="paragraph">
 <p>In any case, the service proxy will only create the service implementation when a method on the service interface is invoked.
@@ -1073,7 +1073,7 @@ For the most part, perthread services should be simple holders of data specific 
 <p>There are two options for defining the scope for an autobuilt service.</p>
 </div>
 <div class="paragraph">
-<p>The service implementation class may include the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Scope.html">@Scope</a></code> annotation.
+<p>The service implementation class may include the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Scope.html">@Scope</a></code> annotation.
 This is generally the preferred way to specify scope.</p>
 </div>
 <div class="paragraph">
@@ -1094,7 +1094,7 @@ This is generally the preferred way to specify scope.</p>
 <p>Services are normally created only as needed (per the scope discussion above).</p>
 </div>
 <div class="paragraph">
-<p>This can be tweaked slightly; by adding the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/EagerLoad.html">@EagerLoad</a></code> annotation to the service builder method, Tapestry will instantiate the service when the Registry is first created.</p>
+<p>This can be tweaked slightly; by adding the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/EagerLoad.html">@EagerLoad</a></code> annotation to the service builder method, Tapestry will instantiate the service when the Registry is first created.</p>
 </div>
 <div class="paragraph">
 <p>This will cause the service builder method to be invoked, as well as any service decorator methods.</p>
@@ -1146,7 +1146,7 @@ Another common example is a service that listens for events produced by a second
 <p><code>java.lang.Class</code>: service interface implemented by the service to be constructed</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code>: access to other services</p>
+<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code>: access to other services</p>
 </li>
 </ul>
 </div>
@@ -1180,7 +1180,7 @@ Another common example is a service that listens for events produced by a second
 They can come first or last or be interspersed however you like.</p>
 </div>
 <div class="paragraph">
-<p>Injecting in the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code> can be handy when you want to calculate the name of a service dependency on the fly.
+<p>Injecting in the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code> can be handy when you want to calculate the name of a service dependency on the fly.
 However, in the general case (where the id of service dependencies is known at build time), it is easier to use the <code>@InjectService</code> annotation.</p>
 </div>
 <div class="paragraph">
@@ -1260,7 +1260,7 @@ That&#8217;s what the <code>@Inject</code> annotation does:</p>
 <h2 id="_binding_servicebuilders"><a class="anchor" href="#_binding_servicebuilders"></a>Binding ServiceBuilders</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Yet another option is available: instead of binding an interface to a implemention class, you can bind a service to a <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceBuilder.html">ServiceBuilder</a></code>, a callback used to create the service implementation.
+<p>Yet another option is available: instead of binding an interface to a implemention class, you can bind a service to a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceBuilder.html">ServiceBuilder</a></code>, a callback used to create the service implementation.
 This is very useful in very rare circumstances.</p>
 </div>
 </div>
@@ -1269,7 +1269,7 @@ This is very useful in very rare circumstances.</p>
 <h2 id="_builtin_services"><a class="anchor" href="#_builtin_services"></a>Builtin Services</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A few services within the Tapestry IOC Module are "builtin"; there is no service builder method in the <code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/services/TapestryIOCModule.html">TapestryIOCModule</a></code> class.</p>
+<p>A few services within the Tapestry IOC Module are "builtin"; there is no service builder method in the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/TapestryIOCModule.html">TapestryIOCModule</a></code> class.</p>
 </div>
 <div class="paragraph">
 <p>Builtin services include:</p>
@@ -1277,16 +1277,16 @@ This is very useful in very rare circumstances.</p>
 <div class="ulist">
 <ul>
 <li>
-<p><code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ClassFactory.html">ClassFactory</a></code></p>
+<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ClassFactory.html">ClassFactory</a></code></p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/LoggerSource.html">LoggerSource</a></code></p>
+<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/LoggerSource.html">LoggerSource</a></code></p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/services/RegistryShutdownHub.html">RegistryShutdownHub</a></code></p>
+<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/RegistryShutdownHub.html">RegistryShutdownHub</a></code></p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/5.3.7/apidocs/org/apache/tapestry5/ioc/services/PerthreadManager.html">PerthreadManager</a></code></p>
+<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/PerthreadManager.html">PerthreadManager</a></code></p>
 </li>
 </ul>
 </div>

@@ -788,10 +788,10 @@ It then becomes possible to reference components within the happy virtual folder
 <h3 id="_step_4_configure_the_virtual_folder"><a class="anchor" href="#_step_4_configure_the_virtual_folder"></a>Step 4: Configure the virtual folder</h3>
 <div class="paragraph">
 <p>Tapestry needs to know where to search for your component class.
-This is accomplished in your library&#8217;s IoC module class, by making a <em>contribution</em> to the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service configuration.</p>
+This is accomplished in your library&#8217;s IoC module class, by making a <em>contribution</em> to the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service configuration.</p>
 </div>
 <div class="paragraph">
-<p>At application startup, Tapestry will read the library module along with all other modules and configure the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service using information in the module:</p>
+<p>At application startup, Tapestry will read the library module along with all other modules and configure the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service using information in the module:</p>
 </div>
 <div class="listingblock">
 <div class="title">HappyModule.java</div>
@@ -811,8 +811,8 @@ public class HappyModule
 </div>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service is responsible for mapping libraries to packages; it takes as a contribution a collection of these LibraryMapping objects.
-Every module may make its own contribution to the <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service, mapping its own package ("org.example.happylib") to its own folder ("happy").</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service is responsible for mapping libraries to packages; it takes as a contribution a collection of these LibraryMapping objects.
+Every module may make its own contribution to the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentClassResolver.html">ComponentClassResolver</a></code> service, mapping its own package ("org.example.happylib") to its own folder ("happy").</p>
 </div>
 <div class="paragraph">
 <p>This module class is also where you would define new services that can be accessed by your components (or other parts of the application).</p>
@@ -825,7 +825,7 @@ Every module may make its own contribution to the <code><a href="https://tapestr
 </td>
 <td class="content">
 <div class="paragraph">
-<p>It is possible to add a mapping for "core", the core library for Tapestry components; all the built-in Tapestry components (<code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>, <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code>, <code><a href="https://tapestry.apache.org/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code>, etc.) are actually in the core library.
+<p>It is possible to add a mapping for "core", the core library for Tapestry components; all the built-in Tapestry components (<code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code>, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code>, etc.) are actually in the core library.
 When Tapestry doesn&#8217;t find a component in your application, it next searches inside the "core" library.
 Contributing an additional package as "core" simply extends the number of packages searched for core components (it doesn&#8217;t replace Tapestry&#8217;s default package, org.apache.tapestry5.corelib).
 Adding to "core" is sometimes reasonable, if you ensure that there is virtually no chance of a naming conflict (via different modules contributing packages to core with conflicting class names).</p>

@@ -585,7 +585,7 @@ This is important, as it pertains to how Tapestry pages are shared, over time, b
 (To store values across multiple pages, see <a href="session-storage.html" class="xref page">Session Storage</a>.)</p>
 </div>
 <div class="paragraph">
-<p>Making page data persist across requests to a single page is accomplished with the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation.
+<p>Making page data persist across requests to a single page is accomplished with the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation.
 This annotation is applied to private instance fields of components:</p>
 </div>
 <div class="listingblock">
@@ -721,12 +721,12 @@ private Account account;</code></pre>
 <div class="sect2">
 <h3 id="_persistence_strategy_inheritance"><a class="anchor" href="#_persistence_strategy_inheritance"></a>Persistence Strategy Inheritance</h3>
 <div class="paragraph">
-<p>By default the value for the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation is the empty string.
+<p>By default the value for the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation is the empty string.
 When this is true, then the actual strategy to be used is determined by a search up the component hierarchy.</p>
 </div>
 <div class="paragraph">
 <p>For each component, the meta-data property <code>tapestry.persistence-strategy</code> is checked.
-This can be specified using the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Meta.html">@Meta</a></code> annotation.</p>
+This can be specified using the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Meta.html">@Meta</a></code> annotation.</p>
 </div>
 <div class="paragraph">
 <p>If the value is non-blank, then that strategy is used.
@@ -742,7 +742,7 @@ This allows a component to control the persistence strategy used inside any sub-
 <h2 id="_default_values"><a class="anchor" href="#_default_values"></a>Default Values</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Fields marked with <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> may not have default values (whether set inline, or inside a constructor).</p>
+<p>Fields marked with <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> may not have default values (whether set inline, or inside a constructor).</p>
 </div>
 </div>
 </div>
@@ -753,7 +753,7 @@ This allows a component to control the persistence strategy used inside any sub-
 <p>If you reach a point where you know that all data for a page can be discarded, you can do exactly that.</p>
 </div>
 <div class="paragraph">
-<p>The method <code>discardPersistentFieldChanges()</code> of <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> will discard all persistent fields for the page, regardless of which strategy is used to store the property.
+<p>The method <code>discardPersistentFieldChanges()</code> of <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> will discard all persistent fields for the page, regardless of which strategy is used to store the property.
 This will not affect the page in memory, but takes effect for subsequent requests.</p>
 </div>
 </div>
@@ -789,21 +789,21 @@ This ensures that changed internal state of those mutable objects is properly re
 Immutable objects do not require a re-store into the session.</p>
 </div>
 <div class="paragraph">
-<p>You can mark your own session objects as immutable (and thus not requiring session replication) using the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/http/annotations/ImmutableSessionPersistedObject.html">@ImmutableSessionPersistedObject</a></code> annotation.</p>
+<p>You can mark your own session objects as immutable (and thus not requiring session replication) using the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/http/annotations/ImmutableSessionPersistedObject.html">@ImmutableSessionPersistedObject</a></code> annotation.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_optimizedsessionpersistedobject_interface"><a class="anchor" href="#_optimizedsessionpersistedobject_interface"></a><code>OptimizedSessionPersistedObject</code> Interface</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/http/OptimizedSessionPersistedObject.html">OptimizedSessionPersistedObject</a></code> interface allows an object to control this behavior.
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/http/OptimizedSessionPersistedObject.html">OptimizedSessionPersistedObject</a></code> interface allows an object to control this behavior.
 An object with this interface can track when its mutable state changes.
-Typically, you should extend from the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/BaseOptimizedSessionPersistedObject.html">BaseOptimizedSessionPersistedObject</a></code> base class.</p>
+Typically, you should extend from the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/BaseOptimizedSessionPersistedObject.html">BaseOptimizedSessionPersistedObject</a></code> base class.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_sessionpersistedobjectanalyzer_service"><a class="anchor" href="#_sessionpersistedobjectanalyzer_service"></a><code>SessionPersistedObjectAnalyzer</code> Service</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/http/services/SessionPersistedObjectAnalyzer.html">SessionPersistedObjectAnalyzer</a></code> service is ultimately responsible for determining whether a session persisted object is dirty or not (dirty meaning in need of a restore into the session).
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/http/services/SessionPersistedObjectAnalyzer.html">SessionPersistedObjectAnalyzer</a></code> service is ultimately responsible for determining whether a session persisted object is dirty or not (dirty meaning in need of a restore into the session).
 This is an extensible service where new strategies, for new classes, can be introduced.</p>
 </div>
 </div>

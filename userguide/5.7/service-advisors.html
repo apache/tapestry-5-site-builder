@@ -600,13 +600,13 @@
 </div>
 <div class="paragraph">
 <p>This is a method that is placed in a module class. Note the terminology: <em>advise</em> is the verb ("to advise a method") and <em>advice</em> is the noun ("with this advice").
-The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/MethodAdviceReceiver.html">MethodAdviceReceiver</a></code> is a wrapper around the service being advised: you can add advice to some or all methods of the service, and also obtain the interface of the service. It is automatically passed into service advisor methods.</p>
+The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/MethodAdviceReceiver.html">MethodAdviceReceiver</a></code> is a wrapper around the service being advised: you can add advice to some or all methods of the service, and also obtain the interface of the service. It is automatically passed into service advisor methods.</p>
 </div>
 <div class="paragraph">
 <p>See <a href="injection-in-detail.html" class="xref page">Injection in Detail</a> for what can be injected into a service advisor method.</p>
 </div>
 <div class="paragraph">
-<p>Service advisor methods must have a parameter of type <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/MethodAdviceReceiver.html">MethodAdviceReceiver</a></code>.</p>
+<p>Service advisor methods must have a parameter of type <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/MethodAdviceReceiver.html">MethodAdviceReceiver</a></code>.</p>
 </div>
 <div class="paragraph">
 <p>A service will often be advised multiple times; any method may have any number of advice objects applied to it.
@@ -617,14 +617,14 @@ All of this is acceptable.</p>
 <p>Service advisor methods are always void methods (this is different from service decorator methods).</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match("*")</a></code> annotation indicates that this advice applies to all services (both your own, and those defined by Tapestry).
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match("*")</a></code> annotation indicates that this advice applies to all services (both your own, and those defined by Tapestry).
 You will want to narrow down which services are actually targeted in most cases.</p>
 </div>
 <div class="paragraph">
 <p>Note that some services, especially those built into Tapestry IoC, are marked as not subject to decoration, this applies to service advice as well as service decoration.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/plastic/MethodAdvice.html">MethodAdvice</a></code> interface is very simple; it receives an <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/plastic/MethodInvocation.html">MethodInvocation</a></code> representing a method call. <code>MethodInvocation</code> has methods for inspecting the type and value of the parameters, and for overriding the values of the parameters.</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/plastic/MethodAdvice.html">MethodAdvice</a></code> interface is very simple; it receives an <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/plastic/MethodInvocation.html">MethodInvocation</a></code> representing a method call. <code>MethodInvocation</code> has methods for inspecting the type and value of the parameters, and for overriding the values of the parameters.</p>
 </div>
 <div class="paragraph">
 <p>The call to <code>proceed()</code> allows the invocation to continue; that is, the original method is invoked.
@@ -682,7 +682,7 @@ We can improve the service advisor method in our example to only advise methods 
 </div>
 </div>
 <div class="paragraph">
-<p><code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/services/LoggingAdvisor.html">LoggingAdvisor</a></code> is a built-in Tapestry IoC service.
+<p><code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/LoggingAdvisor.html">LoggingAdvisor</a></code> is a built-in Tapestry IoC service.
 This demonstrates how services can be injected into service advisor methods.
 The Logger parameter is the logger for the service being advised.</p>
 </div>
@@ -690,7 +690,7 @@ The Logger parameter is the logger for the service being advised.</p>
 <div class="sect2">
 <h3 id="_lazy_advice"><a class="anchor" href="#_lazy_advice"></a>Lazy Advice</h3>
 <div class="paragraph">
-<p><code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/services/LazyAdvisor.html">LazyAdvisor</a></code> makes method invocations lazy: methods that return an interface (rather than a value) will not execute immediately; instead, the method invocation is postponed until a method of the return value is invoked.</p>
+<p><code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/LazyAdvisor.html">LazyAdvisor</a></code> makes method invocations lazy: methods that return an interface (rather than a value) will not execute immediately; instead, the method invocation is postponed until a method of the return value is invoked.</p>
 </div>
 </div>
 </div>
@@ -702,11 +702,11 @@ The Logger parameter is the logger for the service being advised.</p>
 <p>Each service advice method gets a unique id, obtained by stripping the "advise" prefix from the method name. Advice ids must be unique across all modules.</p>
 </div>
 <div class="paragraph">
-<p>If the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> annotation is omitted, the advice will match against a service with the same id.</p>
+<p>If the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> annotation is omitted, the advice will match against a service with the same id.</p>
 </div>
 <div class="paragraph">
 <p>In many cases, the order in which the advice is given is very important; for example, you may want logging first, then transaction management, then security checks.
-The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Order.html">@Order</a></code> annotation allows you to explicitly set the order.</p>
+The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Order.html">@Order</a></code> annotation allows you to explicitly set the order.</p>
 </div>
 </div>
 </div>
@@ -716,7 +716,7 @@ The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry
 <div class="paragraph">
 <p>Added in 5.2<br>
 Starting from version 5.2, Tapestry supports annotation-driven advise methods.
-If the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Advise.html">@Advise</a></code> annotation is present, the advise method can be arbitrary named, as shown in the following example.</p>
+If the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Advise.html">@Advise</a></code> annotation is present, the advise method can be arbitrary named, as shown in the following example.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -748,7 +748,7 @@ If the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapes
 <p>The advice above is applied to any service that is marked by the <code>@Blue</code> annotation.</p>
 </div>
 <div class="paragraph">
-<p>By default, <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Advise.html">@Advise</a></code> annotation applies the advice to any service matched by the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> or marker annotations.
+<p>By default, <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Advise.html">@Advise</a></code> annotation applies the advice to any service matched by the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> or marker annotations.
 You can limit the matching to a single service interface, as shown in the following example.</p>
 </div>
 <div class="listingblock">

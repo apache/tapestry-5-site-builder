@@ -564,9 +564,9 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>The documentation for the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component and the Tapestry Tutorial provide simplistic examples of populating a drop-down menu (as the (X)HTML Select element) using comma-delimited strings and enums.
+<p>The documentation for the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component and the Tapestry Tutorial provide simplistic examples of populating a drop-down menu (as the (X)HTML Select element) using comma-delimited strings and enums.
 However, most real-world Tapestry applications need to populate such menus using values from a database, commonly in the form of <code>java.util.List</code> objects.
-Doing so generally requires a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> and a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> bound to the <code>Select</code> component with its <code>model</code> and <code>encoder</code> parameters:</p>
+Doing so generally requires a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> and a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> bound to the <code>Select</code> component with its <code>model</code> and <code>encoder</code> parameters:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -582,7 +582,7 @@ Doing so generally requires a <code><a href="https://tapestry.apache.org/5.7.3/a
 <h2 id="_selectmodel"><a class="anchor" href="#_selectmodel"></a><code>SelectModel</code></h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> is a collection of options (specifically <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/OptionModel.html">OptionModel</a></code> objects) for a drop-down menu.
+<p>A <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> is a collection of options (specifically <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/OptionModel.html">OptionModel</a></code> objects) for a drop-down menu.
 Basically, each option is a value (an object) and a label (presented to the user).</p>
 </div>
 <div class="imageblock sequence kroki-format-svg kroki">
@@ -597,7 +597,7 @@ For database-derrived lists this is rarely useful, however, since after form sub
 </div>
 <div class="paragraph">
 <p>If you provide a <code>Map</code>, Tapestry builds a <code>SelectModel</code> that uses each item&#8217;s key as the encoded value and its value as the user-visible label.
-This is more useful, but if you are going to build a copy of the list as a map just for this purpose, you may as well let Tapestry do it for you, using <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/SelectModelFactory.html">SelectModelFactory</a></code>.</p>
+This is more useful, but if you are going to build a copy of the list as a map just for this purpose, you may as well let Tapestry do it for you, using <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/SelectModelFactory.html">SelectModelFactory</a></code>.</p>
 </div>
 </div>
 </div>
@@ -605,7 +605,7 @@ This is more useful, but if you are going to build a copy of the list as a map j
 <h2 id="_selectmodelfactory"><a class="anchor" href="#_selectmodelfactory"></a><code>SelectModelFactory</code></h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>To have Tapestry create a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> for you, use the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/SelectModelFactory.html">SelectModelFactory</a></code> service.
+<p>To have Tapestry create a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code> for you, use the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/SelectModelFactory.html">SelectModelFactory</a></code> service.
 It creates a <code>SelectModel</code> from a <code>List</code> of objects (of whatever type) and a <code>label</code> property name that you choose:</p>
 </div>
 <div class="listingblock">
@@ -628,7 +628,7 @@ void setupRender() {
 </div>
 <div class="paragraph">
 <p>The resulting <code>SelectModel</code> has a selectable option (specifically, an <code>OptionModel</code>) for every object in the original <code>List</code>.
-The <code>label</code> property name (the <code>name</code> property, in this example) determines the user-visible text of each menu option, and your <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>'s <code>toClient()</code> method provides the encoded value (most commonly a simple number).
+The <code>label</code> property name (the <code>name</code> property, in this example) determines the user-visible text of each menu option, and your <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>'s <code>toClient()</code> method provides the encoded value (most commonly a simple number).
 If you don&#8217;t provide a <code>ValueEncoder</code>, the result of the objects' <code>toString()</code> method (<code>Color.toString()</code> in this example) is used.
 Although not a recommended practice, you could set your <code>toString()</code> to return the object&#8217;s ID for this purpose:</p>
 </div>
@@ -650,7 +650,7 @@ public String toString() {
 <h2 id="_valueencoder"><a class="anchor" href="#_valueencoder"></a>ValueEncoder</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>In addition to a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code>, your Select menu is likely to need a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>.
+<p>In addition to a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code>, your Select menu is likely to need a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>.
 While a <code>SelectModel</code> is concerned only with how to construct a Select menu, a <code>ValueEncoder</code> is used when constructing the Select menu and when interpreting the encoded value that is submitted back to the server.
 A <code>ValueEncoder</code> is a converter between the type of objects you want to represent as options in the menu and the client-side encoded values that uniquely identify them, and vice-versa.</p>
 </div>
@@ -724,7 +724,7 @@ public ValueEncoder&lt;Color&gt; getColorEncoder() {
 <div class="sect2">
 <h3 id="_applying_your_valueencoder_automatically"><a class="anchor" href="#_applying_your_valueencoder_automatically"></a>Applying your ValueEncoder Automatically</h3>
 <div class="paragraph">
-<p>If your <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> implements <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/services/ValueEncoderFactory.html">ValueEncoderFactory</a></code> (as the <code>ColorEncoder</code> top level class does, above), you can associate your custom <code>ValueEncoder</code> with your entity class so that Tapestry will automatically use it every time a <code>ValueEncoder</code> is needed for items of that type (such as with the <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code>, <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/RadioGroup.html">RadioGroup</a></code>, <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code>, <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Hidden.html">Hidden</a></code> and <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/AjaxFormLoop.html">AjaxFormLoop</a></code> components).</p>
+<p>If your <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> implements <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ValueEncoderFactory.html">ValueEncoderFactory</a></code> (as the <code>ColorEncoder</code> top level class does, above), you can associate your custom <code>ValueEncoder</code> with your entity class so that Tapestry will automatically use it every time a <code>ValueEncoder</code> is needed for items of that type (such as with the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code>, <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/RadioGroup.html">RadioGroup</a></code>, <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code>, <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Hidden.html">Hidden</a></code> and <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/AjaxFormLoop.html">AjaxFormLoop</a></code> components).</p>
 </div>
 <div class="paragraph">
 <p>Just add lines like the following to your module class (usually <code>AppModule.java</code>):</p>
@@ -756,8 +756,8 @@ public ValueEncoder&lt;Color&gt; getColorEncoder() {
 <div class="sect2">
 <h3 id="_what_if_i_omit_the_valueencoder"><a class="anchor" href="#_what_if_i_omit_the_valueencoder"></a>What if I omit the <code>ValueEncoder</code>?</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component&#8217;s <code>encoder</code> parameter is optional.
-However, if the value parameter is bound to a complex object (not a simple <code>String</code>, <code>Integer</code>, etc.) and you don’t provide a <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> with the <code>encoder</code> parameter (and one isn’t provided automatically by, for instance, the <a href="../hibernate.html" class="xref page">Tapestry Hibernate integration</a>), you’ll encounter a "Could not find a coercion“ exception when submitting the form. This occurs because Tapestry attempts to convert the encoded value of the selected option back to the object in the Select’s <code>value</code> parameter.</p>
+<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component&#8217;s <code>encoder</code> parameter is optional.
+However, if the value parameter is bound to a complex object (not a simple <code>String</code>, <code>Integer</code>, etc.) and you don’t provide a <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> with the <code>encoder</code> parameter (and one isn’t provided automatically by, for instance, the <a href="../hibernate.html" class="xref page">Tapestry Hibernate integration</a>), you’ll encounter a "Could not find a coercion“ exception when submitting the form. This occurs because Tapestry attempts to convert the encoded value of the selected option back to the object in the Select’s <code>value</code> parameter.</p>
 </div>
 <div class="paragraph">
 <p>To fix this, you&#8217;ll either have to (1) provide a <code>ValueEncoder</code>, (2) <a href="../type-coercion.html#_contributing_new_coercions" class="xref page">provide a Coercion</a>, or (3) use a simple value (<code>String</code>, <code>Integer</code>, etc.) for your <code>Select</code>'s <code>value</code> parameter, and then you&#8217;ll have to add logic in the corresponding <code>onSuccess</code> event listener method:</p>
@@ -786,8 +786,8 @@ However, if the value parameter is bound to a complex object (not a simple <code
 <h3 id="_why_is_this_so_hard"><a class="anchor" href="#_why_is_this_so_hard"></a>Why is this so hard?</h3>
 <div class="paragraph">
 <p>Actually, it&#8217;s really pretty easy if you follow the examples above.
-But why is Tapestry designed to use <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code>s and <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>s anyway?
-Well, in short, this design allows you to avoid storing (via <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code>, <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code> or <code><a href="https://tapestry.apache.org/5.7.3/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code>) the entire (potentially large) list of objects in the session or rebuilding the whole list of objects again (though only one is needed) when the form is submitted.
+But why is Tapestry designed to use <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/SelectModel.html">SelectModel</a></code>s and <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>s anyway?
+Well, in short, this design allows you to avoid storing (via <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code>, <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code> or <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code>) the entire (potentially large) list of objects in the session or rebuilding the whole list of objects again (though only one is needed) when the form is submitted.
 The chief benefits are reduced memory use and more scalable clustering due to having far less HTTP session data to replicate across the nodes of a cluster.</p>
 </div>
 </div>

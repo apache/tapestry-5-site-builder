@@ -760,7 +760,7 @@ A project must use either all <code>-jakarta</code> artifacts or all unsuffixed 
 &lt;dependency&gt;
   &lt;groupId&gt;org.apache.tapestry&lt;/groupId&gt;
   &lt;artifactId&gt;tapestry-core${tapestry-artifact-suffix}&lt;/artifactId&gt;
-  &lt;version&gt;5.9.1&lt;/version&gt;
+  &lt;version&gt;5.9.2&lt;/version&gt;
 &lt;/dependency&gt;
 
 &lt;dependency&gt;
@@ -777,7 +777,7 @@ A project must use either all <code>-jakarta</code> artifacts or all unsuffixed 
 <div class="listingblock">
 <div class="title">Gradle: a Jakarta project</div>
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-gradle hljs" data-lang="gradle">implementation 'org.apache.tapestry:tapestry-core-jakarta:5.9.1'
+<pre class="highlightjs highlight"><code class="language-gradle hljs" data-lang="gradle">implementation 'org.apache.tapestry:tapestry-core-jakarta:5.9.2'
 compileOnly 'jakarta.servlet:jakarta.servlet-api:5.0.0'</code></pre>
 </div>
 </div>
@@ -789,7 +789,7 @@ Run it from the root of your project:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre>java -jar tapestry-version-migrator-5.9.1.jar artifactSuffix -jakarta</pre>
+<pre>java -jar tapestry-version-migrator-5.9.2.jar artifactSuffix -jakarta</pre>
 </div>
 </div>
 <div class="paragraph">
@@ -798,7 +798,7 @@ Passing no suffix at all switches a project back to the javax artifacts:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre>java -jar tapestry-version-migrator-5.9.1.jar artifactSuffix</pre>
+<pre>java -jar tapestry-version-migrator-5.9.2.jar artifactSuffix</pre>
 </div>
 </div>
 <div class="admonitionblock note">
@@ -863,7 +863,7 @@ The tool rewrites <code>pom.xml</code> files in place through an XML transformer
 </tbody>
 </table>
 <div class="paragraph">
-<p>Tapestry&#8217;s own packages are unchanged: <code><a href="https://tapestry.apache.org/current/apidocs/org/apache/tapestry5/TapestryFilter.html">TapestryFilter</a></code> and everything else under <code>org.apache.tapestry5</code> keeps its name in both builds.</p>
+<p>Tapestry&#8217;s own packages are unchanged: <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/TapestryFilter.html">TapestryFilter</a></code> and everything else under <code>org.apache.tapestry5</code> keeps its name in both builds.</p>
 </div>
 </div>
 <div class="sect2">
@@ -992,7 +992,7 @@ If your application uses <code>tapestry-spring</code>, Java 17 becomes the minim
 <h2 id="_staying_on_javax"><a class="anchor" href="#_staying_on_javax"></a>Staying on javax</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>If you are not ready, you do not have to do anything: keep using the unsuffixed artifacts and upgrade the version to 5.9.1 as usual.
+<p>If you are not ready, you do not have to do anything: keep using the unsuffixed artifacts and upgrade the version to 5.9.2 as usual.
 You get every 5.9 fix and feature, and can move to the <code>-jakarta</code> artifacts later.</p>
 </div>
 </div>
