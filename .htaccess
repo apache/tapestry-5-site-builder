@@ -262,3 +262,21 @@ Redirect 301 /using-select-with-a-list.html /userguide/current/cookbook/using-se
 Redirect 301 /using-tapestry-with-hibernate.html /main/tutorial/using-tapestry-with-hibernate.html
 Redirect 301 /version-numbers.html /userguide/current/faq/general.html
 
+
+# Redirect the legacy versioned API docs (Javadoc and CoffeeScript docs) to /docs.
+# Only the latest patch release of each minor version is kept, so all other
+# patch releases of the same minor version redirect to it. The rest of the path is kept.
+
+# "current" moves with each release, so use a temporary redirect: update it on release.
+RedirectMatch 302 ^/current(/.*)?$ /docs/5.9.2$1
+
+# Legacy aliases of 5.3.7
+RedirectMatch 301 ^/(stable|tapestry5)(/.*)?$ /docs/5.3.7$2
+
+RedirectMatch 301 ^/5\.3(\.7)?(/.*)?$ /docs/5.3.7$2
+RedirectMatch 301 ^/5\.4(\.[2-5])?(/.*)?$ /docs/5.4.5$2
+RedirectMatch 301 ^/5\.5(\.0)?(/.*)?$ /docs/5.5.0$2
+RedirectMatch 301 ^/5\.6(\.[0-3])?(/.*)?$ /docs/5.6.3$2
+RedirectMatch 301 ^/5\.7(\.[0-3])?(/.*)?$ /docs/5.7.3$2
+RedirectMatch 301 ^/5\.8(\.[0-7])?(/.*)?$ /docs/5.8.7$2
+RedirectMatch 301 ^/5\.9(\.[0-2])?(/.*)?$ /docs/5.9.2$2
