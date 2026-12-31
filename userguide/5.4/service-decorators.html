@@ -704,7 +704,7 @@ public class AppModule
 <h2 id="_targeting_multiple_services"><a class="anchor" href="#_targeting_multiple_services"></a>Targeting Multiple Services</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>By using the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> annotation, you may identify which services are to be decorated.</p>
+<p>By using the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> annotation, you may identify which services are to be decorated.</p>
 </div>
 <div class="paragraph">
 <p>The value specified in the <code>@Match</code> annotation is one or more patterns.
@@ -750,7 +750,7 @@ As elsewhere, matching is case insensitive.</p>
 <i class="fa icon-note" title="Note"></i>
 </td>
 <td class="content">
-It is not possible to decorate the services of the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/modules/TapestryIOCModule.html">TapestryIOCModule</a></code>.
+It is not possible to decorate the services of the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/modules/TapestryIOCModule.html">TapestryIOCModule</a></code>.
 </td>
 </tr>
 </table>
@@ -776,7 +776,7 @@ None of this has been implemented yet, and can readily be accomplished inside th
 <h2 id="_ordering_of_decorators"><a class="anchor" href="#_ordering_of_decorators"></a>Ordering of Decorators</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>In cases where multiple decorators will apply to a single service, you can control the order in which decorators are applied using an additional annotation: <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Order.html">@Order</a></code>.</p>
+<p>In cases where multiple decorators will apply to a single service, you can control the order in which decorators are applied using an additional annotation: <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Order.html">@Order</a></code>.</p>
 </div>
 <div class="paragraph">
 <p>This annotation allows any number of <a href="ordering-by-constraints.html" class="xref page">ordering constraints</a> to be specified for the decorator, to order it relative to any other decorators.</p>
@@ -825,7 +825,7 @@ The interceptor created there is passed to the the next-to-last decorator method
 <div class="paragraph">
 <p>Added in 5.2<br>
 Starting from version 5.2, Tapestry supports annotation-driven decorator methods.
-If the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Decorate.html">@Decorate</a></code> annotation is present, the decorator method can be arbitrary named, as shown in the following example.</p>
+If the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Decorate.html">@Decorate</a></code> annotation is present, the decorator method can be arbitrary named, as shown in the following example.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -861,7 +861,7 @@ public static &lt;T&gt; T byMarkerAnnotation(Class&lt;T&gt; serviceInterface, T 
 <p>The decorator above is applied to any service that is marked by the <code>@Blue</code> annotation.</p>
 </div>
 <div class="paragraph">
-<p>By default, <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Decorate.html">@Decorate</a></code> annotation applies the decorator to any service matched by the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> or marker annotations.
+<p>By default, <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Decorate.html">@Decorate</a></code> annotation applies the decorator to any service matched by the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/annotations/Match.html">@Match</a></code> or marker annotations.
 You can limit the matching to a single service interface, as shown in the following example.</p>
 </div>
 <div class="listingblock">
@@ -908,8 +908,8 @@ The interceptor wraps around the service (because these interceptors can get cha
 </div>
 <div class="paragraph">
 <p>Each method of the interceptor will take <code>advice</code>.
-Advice is provided by a <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/plastic/MethodAdvice.html">MethodAdvice</a></code> instance.
-The sole method, <code>advise()</code>, receives an <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/plastic/MethodInvocation.html">MethodInvocation</a></code>.
+Advice is provided by a <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/plastic/MethodAdvice.html">MethodAdvice</a></code> instance.
+The sole method, <code>advise()</code>, receives an <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/plastic/MethodInvocation.html">MethodInvocation</a></code>.
 <code>MethodAdvice</code> gives you a chance to see what the method invocation <em>is</em>; you can query the name of the method, and the types and values of the parameters.</p>
 </div>
 <div class="paragraph">
@@ -933,10 +933,10 @@ You can then retrieve the exception or override it.</p>
 Your <code>MethodAdvice</code> can query or change parameters, decide whether it proceed into the original code, it can intercept exceptions that are thrown and replace them, and can query or even replace the return value.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/AspectDecorator.html">AspectDecorator</a></code> service is how you put your <code>MethodAdvice</code> into action.</p>
+<p>The <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/AspectDecorator.html">AspectDecorator</a></code> service is how you put your <code>MethodAdvice</code> into action.</p>
 </div>
 <div class="paragraph">
-<p>By way of an example, we&#8217;ll show an implementation of the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/LoggingDecorator.html">LoggingDecorator</a></code> service:</p>
+<p>By way of an example, we&#8217;ll show an implementation of the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/LoggingDecorator.html">LoggingDecorator</a></code> service:</p>
 </div>
 <div class="listingblock">
 <div class="title">LogginDecoratorImpl.java</div>

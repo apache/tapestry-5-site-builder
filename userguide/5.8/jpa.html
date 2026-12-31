@@ -667,7 +667,7 @@ The following example demonstrates a <code>persistence.xml</code> file.</p>
 </div>
 <div class="paragraph">
 <p>By default, the persistence descriptor is named <code>persistence.xml</code> and is expected to be located on the classpath in the <code>META-INF</code> directory.
-If you want to place the <code>persistence.xml</code> file in another directory or name it differently, you can make a contribution to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/services/SymbolProvider.html">SymbolProvider</a></code> service, as shown in the following example.
+If you want to place the <code>persistence.xml</code> file in another directory or name it differently, you can make a contribution to the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/services/SymbolProvider.html">SymbolProvider</a></code> service, as shown in the following example.
 This is a quite useful feature if you want to use a different persistence descriptor for tests.</p>
 </div>
 <div class="listingblock">
@@ -729,15 +729,15 @@ public static void configurePersistenceUnitInfos(MappedConfiguration&lt;String,P
 </div>
 </div>
 <div class="paragraph">
-<p>In the example above you can see a contribution to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/EntityManagerSource.html">EntityManagerSource</a></code> service.
+<p>In the example above you can see a contribution to the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/EntityManagerSource.html">EntityManagerSource</a></code> service.
 This service is responsible for creating the <code>EntityManagerFactory</code> to be used to create <code>EntityManager</code>.
 When the service is initialized, it parses the <code>persistence.xml</code> file, if available.
-For any persistence unit defined in the XML descriptor a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/TapestryPersistenceUnitInfo.html">TapestryPersistenceUnitInfo</a></code> object is created.
+For any persistence unit defined in the XML descriptor a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/TapestryPersistenceUnitInfo.html">TapestryPersistenceUnitInfo</a></code> object is created.
 The <code>TapestryPersistenceUnitInfo</code> interface is a mutable extension of the <code>javax.persistence.spi.PersistenceUnitInfo</code> interface (defined in the JPA specification) that allows you to configure a persistence unit programmatically.</p>
 </div>
 <div class="paragraph">
 <p>After parsing the persistence descriptor, the <code>EntityManagerSource</code> service applies its configuration to create further persistence units and/or update the existing ones.
-The service’s configuration is a map in which persistence unit names are associated with <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/PersistenceUnitConfigurer.html">PersistenceUnitConfigurer</a></code> instances.
+The service’s configuration is a map in which persistence unit names are associated with <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/PersistenceUnitConfigurer.html">PersistenceUnitConfigurer</a></code> instances.
 A <code>PersistenceUnitConfigurer</code> is used to configure a persistence unit programmatically that has been associated with it.
 In the example above you can see a contribution providing a <code>PersistenceUnitConfigurer</code> for the unit named <code>JTAUnit</code>.</p>
 </div>
@@ -767,7 +767,7 @@ In this case Tapestry assumes that you want to configure the persistence unit pr
 The classes in that package are automatically added as managed classes to the defined persistence unit.</p>
 </div>
 <div class="paragraph">
-<p>If you have additional packages containing entities, you may contribute them to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaEntityPackageManager.html">JpaEntityPackageManager</a></code> service configuration.</p>
+<p>If you have additional packages containing entities, you may contribute them to the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaEntityPackageManager.html">JpaEntityPackageManager</a></code> service configuration.</p>
 </div>
 <div class="listingblock">
 <div class="title">AppModule.java (partial)</div>
@@ -806,22 +806,22 @@ public static void providePackages(Configuration&lt;String&gt; configuration) {
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#PROVIDE_ENTITY_VALUE_ENCODERS">JpaSymbols.PROVIDE_ENTITY_VALUE_ENCODERS</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#PROVIDE_ENTITY_VALUE_ENCODERS">JpaSymbols.PROVIDE_ENTITY_VALUE_ENCODERS</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>"true"</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Whether entity value encoders will be provided automatically. See <a href="cookbook/using-select-with-a-list.html" class="xref page">Using Select With a List</a>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#EARLY_START_UP">JpaSymbols.EARLY_START_UP</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#EARLY_START_UP">JpaSymbols.EARLY_START_UP</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>"true"</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Whether JPA will be started up at application launch, rather than lazily.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#ENTITY_SESSION_STATE_PERSISTENCE_STRATEGY_ENABLED">JpaSymbols.ENTITY_SESSION_STATE_PERSISTENCE_STRATEGY_ENABLED</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#ENTITY_SESSION_STATE_PERSISTENCE_STRATEGY_ENABLED">JpaSymbols.ENTITY_SESSION_STATE_PERSISTENCE_STRATEGY_ENABLED</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>"true"</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Whether the "entity" persistence strategy is used to store JPA entities as <a href="session-storage.html#session-state-objects" class="xref page">Session State Objects</a>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#PERSISTENCE_DESCRIPTOR">JpaSymbols.PERSISTENCE_DESCRIPTOR</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/JpaSymbols.html#PERSISTENCE_DESCRIPTOR">JpaSymbols.PERSISTENCE_DESCRIPTOR</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><code>"/META-INF/persistence.xml"</code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">The location of the persistence configuration file, located on the classpath.</p></td>
 </tr>
@@ -976,7 +976,7 @@ See the <a href="hibernate.html" class="xref page">Hibernate User Guide</a> for 
 <div class="sectionbody">
 <div class="paragraph">
 <p>As you may already know from the Hibernate integration library, Tapestry automatically manages transactions for you.
-The JPA integration library defines the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/annotations/CommitAfter.html">@CommitAfter</a></code> annotation, which acts as the correspondent annotation from the Hibernate integration library.
+The JPA integration library defines the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/jpa/annotations/CommitAfter.html">@CommitAfter</a></code> annotation, which acts as the correspondent annotation from the Hibernate integration library.
 Let’s explore the <code>UserDao</code> interface to see the annotation in action.</p>
 </div>
 <div class="listingblock">

@@ -662,7 +662,7 @@ With no change to the <code>FileServicerDispatcher</code> service or its module 
 <h2 id="_naming_conventions_vs_annotations"><a class="anchor" href="#_naming_conventions_vs_annotations"></a>Naming conventions vs. Annotations</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>If you prefer annotations over naming conventions you can use the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Contribute.html">@Contribute</a></code> annotation.
+<p>If you prefer annotations over naming conventions you can use the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Contribute.html">@Contribute</a></code> annotation.
 As of version 5.2 this annotation that may be placed on a contributor method of a module instead of starting the methods name with "contribute".
 The value of the annotation is the type of the service to contribute into.
 The primary reasons to use <code>@Contribute</code> and marker annotations is twofold:</p>
@@ -709,10 +709,10 @@ public static void arbitraryMethodName(MappedConfiguration&lt;String,FileService
 </div>
 <div class="paragraph">
 <p>In this example, the method will only be invoked when constructing a service configuration where the service itself has both the <code>@Red</code> and <code>@Blue</code> marker annotations.
-Tapestry knows which annotations are marker annotations, and which marker annotations apply to the service, via the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">@Marker</a></code> annotation on the service implementation.</p>
+Tapestry knows which annotations are marker annotations, and which marker annotations apply to the service, via the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Marker.html">@Marker</a></code> annotation on the service implementation.</p>
 </div>
 <div class="paragraph">
-<p>If the special <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is present, then the contribution is made only to the configuration of a service being constructed in the same module.</p>
+<p>If the special <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is present, then the contribution is made only to the configuration of a service being constructed in the same module.</p>
 </div>
 <div class="paragraph">
 <p>Note that it <em>is</em> possible for the same contribution method to be invoked to contribute to the configuration of multiple different services.</p>
@@ -787,7 +787,7 @@ It doesn&#8217;t care what order the <code>Runnable</code> objects are executed 
 The point is, the configuration is provided to the builder method, which passes it along to the implementation of the service.</p>
 </div>
 <div class="paragraph">
-<p>On the contribution side, a service contribution method sees a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/Configuration.html">Configuration</a></code> object:</p>
+<p>On the contribution side, a service contribution method sees a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/Configuration.html">Configuration</a></code> object:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -850,7 +850,7 @@ It doesn&#8217;t have to know about IDs and pre- and post-requisites.
 By using a parameter type of List, we&#8217;ve triggered Tapestry to collect all the ordering information.</p>
 </div>
 <div class="paragraph">
-<p>For our service contribution methods, we must provide a parameter of type <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code>:</p>
+<p>For our service contribution methods, we must provide a parameter of type <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code>:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -893,7 +893,7 @@ When conflicts occur, Tapestry will log warnings (identifying the source of the 
 <p>Neither the key nor the value may be <code>null</code>.</p>
 </div>
 <div class="paragraph">
-<p>For mapped configurations where the key type is <code>String</code>, a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/util/CaseInsensitiveMap.html">CaseInsensitiveMap</a></code> will be automatically used (and passed to the service builder method), to help ensure that <a href="case-insensitivity.html" class="xref page">case insensitivity</a> is automatic and pervasive.</p>
+<p>For mapped configurations where the key type is <code>String</code>, a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/util/CaseInsensitiveMap.html">CaseInsensitiveMap</a></code> will be automatically used (and passed to the service builder method), to help ensure that <a href="case-insensitivity.html" class="xref page">case insensitivity</a> is automatic and pervasive.</p>
 </div>
 </div>
 </div>
@@ -918,7 +918,7 @@ If the constructor for the class takes dependencies, those are injected as well.
 <div class="ulist">
 <ul>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/ObjectLocator.html">ObjectLocator</a></code>: access to other services visible to the contributing module</p>
+<p><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/ObjectLocator.html">ObjectLocator</a></code>: access to other services visible to the contributing module</p>
 </li>
 <li>
 <p><code>org.slf4j.Logger</code>: the Logger for the service being contributed to</p>
@@ -935,7 +935,7 @@ If the constructor for the class takes dependencies, those are injected as well.
 <div class="sectionbody">
 <div class="paragraph">
 <p>Added in 5.1<br>
-The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code> and <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code> interfaces now support overrides.
+The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code> and <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code> interfaces now support overrides.
 An override is a replacement for a normally contributed object.
 An override must match a contributed object, and each contributed object may be overridden at most once.
 The new object replaces the original object; alternately, you may override the original object with <code>null</code>.</p>
@@ -945,7 +945,7 @@ The new object replaces the original object; alternately, you may override the o
 It is powerful and a bit dangerous.</p>
 </div>
 <div class="paragraph">
-<p>In Tapestry 5.0, services that wanted to support this kind of override behavior had to implement it on an ad-hoc basis, such as <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/services/ApplicationDefaults.html">ApplicationDefaults</a></code> overriding <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/services/FactoryDefaults.html">FactoryDefaults</a></code>.
+<p>In Tapestry 5.0, services that wanted to support this kind of override behavior had to implement it on an ad-hoc basis, such as <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/services/ApplicationDefaults.html">ApplicationDefaults</a></code> overriding <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/services/FactoryDefaults.html">FactoryDefaults</a></code>.
 In many cases, that is still useful.</p>
 </div>
 </div>

@@ -564,7 +564,7 @@
 <p>It&#8217;s not uncommon to create a component that has a bit of complex behavior that you want to be able to easily control, and an enumerated type (a Java enum) seems like the right approach.</p>
 </div>
 <div class="paragraph">
-<p>Our example comes from Tapestry&#8217;s <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component, which has a <code>blankOption</code> parameter that has an enum type.</p>
+<p>Our example comes from Tapestry&#8217;s <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Select.html">Select</a></code> component, which has a <code>blankOption</code> parameter that has an enum type.</p>
 </div>
 </div>
 </div>
@@ -637,7 +637,7 @@ private static &lt;T extends Enum&gt; void add(Configuration&lt;CoercionTuple&gt
 </div>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is ultimately responsible for converting the string to a <code>BlankOption</code>, but we have to tell it how, by contributing an appropriate <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/commons/services/CoercionTuple.html">CoercionTuple</a></code>. The <code>CoercionTuple</code> identifies the source and target types (String and BlankOption), and an object to perform the coercion (an instance of <code>StringToEnumCoercion</code>, via the <code>create()</code> static method).</p>
+<p>The <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is ultimately responsible for converting the string to a <code>BlankOption</code>, but we have to tell it how, by contributing an appropriate <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/commons/services/CoercionTuple.html">CoercionTuple</a></code>. The <code>CoercionTuple</code> identifies the source and target types (String and BlankOption), and an object to perform the coercion (an instance of <code>StringToEnumCoercion</code>, via the <code>create()</code> static method).</p>
 </div>
 </div>
 </div>

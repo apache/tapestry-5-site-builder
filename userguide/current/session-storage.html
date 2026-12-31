@@ -610,7 +610,7 @@ With the default storage strategy, it is stored in the session.
 Such a value is global to all pages for the same user, but is stored separately for different users.</p>
 </div>
 <div class="paragraph">
-<p>A field holding an SSO is marked with the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code> annotation.</p>
+<p>A field holding an SSO is marked with the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code> annotation.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -754,11 +754,11 @@ private ShoppingCart shoppingCart;</code></pre>
 <div class="paragraph">
 <p>Alternately, you can configure a Session State Object in order to control how it is instantiated.
 You may need to inject some values into the SSO when it is first created, or otherwise initialize it.
-In this case, you may provide an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateCreator.html">ApplicationStateCreator</a></code> object, which will be called upon to create the SSO as necessary.
+In this case, you may provide an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateCreator.html">ApplicationStateCreator</a></code> object, which will be called upon to create the SSO as necessary.
 This is also the technique to use when you want your SSO to be represented by an interface rather than a class: you need to provide a creator that knows about the class that implements the interface.</p>
 </div>
 <div class="paragraph">
-<p>A Session State Object is configured using contributions to the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateManager.html">ApplicationStateManager</a></code> service.
+<p>A Session State Object is configured using contributions to the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateManager.html">ApplicationStateManager</a></code> service.
 From your application&#8217;s module:</p>
 </div>
 <div class="listingblock">
@@ -786,7 +786,7 @@ We&#8217;ve dolled the creator up with some generic types, but that isn&#8217;t 
 Again, just an example.</p>
 </div>
 <div class="paragraph">
-<p>Finally, we create an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateContribution.html">ApplicationStateContribution</a></code> identifying the strategy name and the creator, and give that to the configuration.</p>
+<p>Finally, we create an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/ApplicationStateContribution.html">ApplicationStateContribution</a></code> identifying the strategy name and the creator, and give that to the configuration.</p>
 </div>
 <div class="admonitionblock note">
 <table>
@@ -826,7 +826,7 @@ It is particularly useful when integrating Tapestry with legacy applications tha
 </div>
 </div>
 <div class="paragraph">
-<p>Starting with Tapestry 5.2, this can be accomplished just by annotating a page or component property with <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code>.
+<p>Starting with Tapestry 5.2, this can be accomplished just by annotating a page or component property with <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code>.
 This annotation is used to map a property of a page or component to value stored in session.
 Unlike Session State Objects, the name (not the type) of the annotated property is used as the name of the session attribute to look for.</p>
 </div>
@@ -908,19 +908,19 @@ This ensures that changed internal state of those mutable objects is properly re
 Immutable objects do not require a re-store into the session.</p>
 </div>
 <div class="paragraph">
-<p>You can mark your own session objects as immutable (and thus not requiring session replication) using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/annotations/ImmutableSessionPersistedObject.html">@ImmutableSessionPersistedObject</a></code> annotation.</p>
+<p>You can mark your own session objects as immutable (and thus not requiring session replication) using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/annotations/ImmutableSessionPersistedObject.html">@ImmutableSessionPersistedObject</a></code> annotation.</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_optimizedsessionpersistedobject_interface"><a class="anchor" href="#_optimizedsessionpersistedobject_interface"></a><code>OptimizedSessionPersistedObject</code> Interface</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/OptimizedSessionPersistedObject.html">OptimizedSessionPersistedObject</a></code> interface allows an object to control this behavior.
+<p>The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/OptimizedSessionPersistedObject.html">OptimizedSessionPersistedObject</a></code> interface allows an object to control this behavior.
 An object with this interface can track when its mutable state changes.
-Typically, you should extend from the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/BaseOptimizedSessionPersistedObject.html">BaseOptimizedSessionPersistedObject</a></code> base class.</p>
+Typically, you should extend from the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/BaseOptimizedSessionPersistedObject.html">BaseOptimizedSessionPersistedObject</a></code> base class.</p>
 </div>
 <div class="paragraph">
 <p><code>SessionPersistedObjectAnalyzer</code> Service
-The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/SessionPersistedObjectAnalyzer.html">SessionPersistedObjectAnalyzer</a></code> service is ultimately responsible for determining whether a session persisted object is dirty or not (dirty meaning in need of a restore into the session).
+The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/SessionPersistedObjectAnalyzer.html">SessionPersistedObjectAnalyzer</a></code> service is ultimately responsible for determining whether a session persisted object is dirty or not (dirty meaning in need of a restore into the session).
 This is an extensible service where new strategies, for new classes, can be introduced.</p>
 </div>
 </div>
@@ -954,7 +954,7 @@ Setting it to <code>false</code> may speed up processing for more Ajax intensive
 <h3 id="_controlling_the_lock_per_call"><a class="anchor" href="#_controlling_the_lock_per_call"></a>Controlling the lock per call</h3>
 <div class="paragraph">
 <p>Locking used to be entirely implicit, which made it possible for a thread to lock up while reading from the session (<a href="https://issues.apache.org/jira/browse/TAP5-2799">TAP5-2799</a>).
-Since 5.9, <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code> exposes the lock it acquires through <code>Session.LockMode</code>:</p>
+Since 5.9, <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/Session.html">Session</a></code> exposes the lock it acquires through <code>Session.LockMode</code>:</p>
 </div>
 <div class="dlist">
 <dl>

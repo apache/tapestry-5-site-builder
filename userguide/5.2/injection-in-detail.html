@@ -633,16 +633,16 @@ Services are global values, but resources are specific to the service under cons
 <p><code>org.slf4j.Logger</code> – The Logger of the service being constructed (or the logger of the Module class being instantiated).</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/ObjectLocator.html">ObjectLocator</a></code> – For contribute methods, used to locate additional objects.</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/ObjectLocator.html">ObjectLocator</a></code> – For contribute methods, used to locate additional objects.</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code> – For service builder methods, an extended version of ObjectLocator.</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ServiceResources.html">ServiceResources</a></code> – For service builder methods, an extended version of ObjectLocator.</p>
 </li>
 <li>
 <p><code>Class</code> – The service interface type.</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OperationTracker.html">OperationTracker</a></code> – Used to track deeply nested operations so that errors can be reported sensibly.</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OperationTracker.html">OperationTracker</a></code> – Used to track deeply nested operations so that errors can be reported sensibly.</p>
 </li>
 <li>
 <p><code>Object</code>, or service interface type – Passed to decorator methods.</p>
@@ -651,7 +651,7 @@ Services are global values, but resources are specific to the service under cons
 <p><code>Collection</code>, <code>List</code>, <code>Map</code> – Assembled service configurations passed to service builder methods (or service class constructors).</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Configuration.html">Configuration</a></code>, <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code>, <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code> – Configuration passed to contribute methods, to build service configurations.</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Configuration.html">Configuration</a></code>, <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/OrderedConfiguration.html">OrderedConfiguration</a></code>, <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/MappedConfiguration.html">MappedConfiguration</a></code> – Configuration passed to contribute methods, to build service configurations.</p>
 </li>
 </ul>
 </div>
@@ -683,7 +683,7 @@ These rules are slightly tricky, which reflects a desire to avoid any annotation
 <p>First, it generates a set of services whose service interface is compatible with the injection type. This is based on assignability.</p>
 </div>
 <div class="paragraph">
-<p>If the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is present, then services not from the module containing the service being constructed will be eliminated.</p>
+<p>If the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is present, then services not from the module containing the service being constructed will be eliminated.</p>
 </div>
 <div class="paragraph">
 <p>Tapestry then works through the known marker annotations. For each marker annotation that is present at the point of injection, Tapestry eliminates services which <em>do not</em> have the marker.
@@ -709,7 +709,7 @@ Thus, if multiple marker annotations are present, the final service must have <e
 <div class="sect2">
 <h3 id="_masterobjectprovider_lookup"><a class="anchor" href="#_masterobjectprovider_lookup"></a>MasterObjectProvider Lookup</h3>
 <div class="paragraph">
-<p>This is the point at which Tapestry&#8217;s extensibility comes into play. <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> is a service, with a configuration of <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/ObjectProvider.html">ObjectProvider</a></code>s.</p>
+<p>This is the point at which Tapestry&#8217;s extensibility comes into play. <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> is a service, with a configuration of <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/ObjectProvider.html">ObjectProvider</a></code>s.</p>
 </div>
 <div class="paragraph">
 <p>The <code>MasterObjectProvider</code> is also the point at which Tapestry&#8217;s IoC layer injection, and Tapestry&#8217;s component injection, unite.</p>
@@ -725,10 +725,10 @@ Thus, if multiple marker annotations are present, the final service must have <e
 </td>
 <td class="content">
 <div class="paragraph">
-<p>A common problem when extending injection is that contributions into the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> configuration have to be handled carefully.
+<p>A common problem when extending injection is that contributions into the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> configuration have to be handled carefully.
 Any dependencies of the contributed objects should be resolvable using only the early stages of the injection process, otherwise <code>MasterObjectProvider</code> will have to be instantiated in order to handle its own injection:
 Tapestry will detect this impossibility and throw an exception.
-In addition, the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is used by several <code>ObjectProvider</code> implementations, so the same restrictions apply to <code>TypeCoercer</code> service contributions.</p>
+In addition, the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is used by several <code>ObjectProvider</code> implementations, so the same restrictions apply to <code>TypeCoercer</code> service contributions.</p>
 </div>
 </td>
 </tr>
@@ -737,26 +737,26 @@ In addition, the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/o
 <div class="sect3">
 <h4 id="_value_objectprovider"><a class="anchor" href="#_value_objectprovider"></a>Value ObjectProvider</h4>
 <div class="paragraph">
-<p>Checks for the presence of the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> annotation.
-If present, then the annotation&#8217;s value is evaluated (to expand any symbol references), and the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is used to convert the resulting String to the injection type (the field or parameter type).</p>
+<p>Checks for the presence of the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> annotation.
+If present, then the annotation&#8217;s value is evaluated (to expand any symbol references), and the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service is used to convert the resulting String to the injection type (the field or parameter type).</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_symbol_objectprovider"><a class="anchor" href="#_symbol_objectprovider"></a>Symbol ObjectProvider</h4>
 <div class="paragraph">
-<p>Similar to the Value ObjectProvider: the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> annotation&#8217;s value (if present) is looked up using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/SymbolSource.html">SymbolSource</a></code> service, and converted to the injection type via the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service.</p>
+<p>Similar to the Value ObjectProvider: the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> annotation&#8217;s value (if present) is looked up using the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/SymbolSource.html">SymbolSource</a></code> service, and converted to the injection type via the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> service.</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_autobuild_objectprovider"><a class="anchor" href="#_autobuild_objectprovider"></a>Autobuild ObjectProvider</h4>
 <div class="paragraph">
-<p>Checks to see if the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Autobuild.html">Autobuild</a></code> annotation is present and, if so, autobuilds the value for the parameter. Of course, the object being built will itself be configured via injection.</p>
+<p>Checks to see if the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Autobuild.html">Autobuild</a></code> annotation is present and, if so, autobuilds the value for the parameter. Of course, the object being built will itself be configured via injection.</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_serviceoverride_objectprovider"><a class="anchor" href="#_serviceoverride_objectprovider"></a>ServiceOverride ObjectProvider</h4>
 <div class="paragraph">
-<p>Checks any contributions to the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service.
+<p>Checks any contributions to the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service.
 Contributions map a type to an object of that type.
 Thus, ServiceOverrides will override injections of services that are not qualified with a marker annotation.</p>
 </div>
@@ -764,19 +764,19 @@ Thus, ServiceOverrides will override injections of services that are not qualifi
 <div class="sect3">
 <h4 id="_asset_objectprovider_tapestry_core"><a class="anchor" href="#_asset_objectprovider_tapestry_core"></a>Asset ObjectProvider (tapestry-core)</h4>
 <div class="paragraph">
-<p>Checks for the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation.</p>
+<p>Checks for the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation.</p>
 </div>
 <div class="paragraph">
-<p>If present, the annotation&#8217;s value has embedded symbols expanded, and is converted into an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code> (which must exist).</p>
+<p>If present, the annotation&#8217;s value has embedded symbols expanded, and is converted into an <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/Asset.html">Asset</a></code> (which must exist).</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> can then convert the <code>Asset</code> to the injection type, for example, as <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Resource.html">Resource</a></code>.</p>
+<p>The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/services/TypeCoercer.html">TypeCoercer</a></code> can then convert the <code>Asset</code> to the injection type, for example, as <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Resource.html">Resource</a></code>.</p>
 </div>
 </div>
 <div class="sect3">
 <h4 id="_service_objectprovider_tapestry_core"><a class="anchor" href="#_service_objectprovider_tapestry_core"></a>Service ObjectProvider (tapestry-core)</h4>
 <div class="paragraph">
-<p>Looks for the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Service.html">@Service</a></code> annotation;
+<p>Looks for the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Service.html">@Service</a></code> annotation;
 if present, the annotation&#8217;s value is the exact service id to inject.
 This is necessary because injections into <em>component</em> fields are always triggered by the <code>@Inject</code> annotation.</p>
 </div>
@@ -787,7 +787,7 @@ This is necessary because injections into <em>component</em> fields are always t
 <i class="fa icon-tip" title="Tip"></i>
 </td>
 <td class="content">
-This is supported but no longer necessary, as the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation is now also supported for component fields.
+This is supported but no longer necessary, as the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation is now also supported for component fields.
 </td>
 </tr>
 </table>
@@ -823,7 +823,7 @@ An exception will be thrown with the details, including a list of matching servi
 <p>Autobuilt objects (services and the like, but not components) may have post-injection methods.</p>
 </div>
 <div class="paragraph">
-<p>Any public method may have the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/PostInjection.html">@PostInjection</a></code> annotation.</p>
+<p>Any public method may have the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/PostInjection.html">@PostInjection</a></code> annotation.</p>
 </div>
 <div class="paragraph">
 <p>Such methods are invoked after constructor and/or field injection.
@@ -860,19 +860,19 @@ Any return value is ignored.</p>
 <p>Component field injection is very similar to IoC layer, but with a different set of injectable resources.</p>
 </div>
 <div class="paragraph">
-<p>Injection is the responsibility of the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/transform/InjectionProvider2.html">InjectionProvider2</a></code> service, which is a chain-of-command across a number of implementations.</p>
+<p>Injection is the responsibility of the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/transform/InjectionProvider2.html">InjectionProvider2</a></code> service, which is a chain-of-command across a number of implementations.</p>
 </div>
 <div class="sect2">
 <h3 id="_block_injectionprovider"><a class="anchor" href="#_block_injectionprovider"></a>Block InjectionProvider</h3>
 <div class="paragraph">
-<p>Checks if the field type is <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/Block.html">Block</a></code>.
-If so, determines the block id to inject (either from the field name, or from an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Id.html">@Id</a></code> annotation, if present).</p>
+<p>Checks if the field type is <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/Block.html">Block</a></code>.
+If so, determines the block id to inject (either from the field name, or from an <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Id.html">@Id</a></code> annotation, if present).</p>
 </div>
 </div>
 <div class="sect2">
 <h3 id="_default_injectionprovider"><a class="anchor" href="#_default_injectionprovider"></a>Default InjectionProvider</h3>
 <div class="paragraph">
-<p>Uses the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> service to provide the injectable value.
+<p>Uses the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> service to provide the injectable value.
 The Service Lookup stage is skipped.</p>
 </div>
 </div>
@@ -899,7 +899,7 @@ The Service Lookup stage is skipped.</p>
 <p><code>Locale</code>: locale for the containing page (page locale is immutable)</p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Messages.html">Messages</a></code>: Component&#8217;s message catalog</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/commons/Messages.html">Messages</a></code>: Component&#8217;s message catalog</p>
 </li>
 </ul>
 </div>
@@ -907,7 +907,7 @@ The Service Lookup stage is skipped.</p>
 <div class="sect2">
 <h3 id="_asset_injectionprovider"><a class="anchor" href="#_asset_injectionprovider"></a>Asset InjectionProvider</h3>
 <div class="paragraph">
-<p>Triggered by the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation: the Path value has symbols expanded, and is then converted to an Asset.</p>
+<p>Triggered by the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">@Path</a></code> annotation: the Path value has symbols expanded, and is then converted to an Asset.</p>
 </div>
 </div>
 <div class="sect2">
@@ -922,7 +922,7 @@ The Service Lookup stage is skipped.</p>
 <h2 id="_injectservice_in_components"><a class="anchor" href="#_injectservice_in_components"></a>@InjectService in Components</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>You may use the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation on component fields.</p>
+<p>You may use the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotation on component fields.</p>
 </div>
 </div>
 </div>

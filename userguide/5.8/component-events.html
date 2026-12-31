@@ -590,7 +590,7 @@ Here&#8217;s a portion of the template for a page (let&#8217;s call it "Review")
 </div>
 </div>
 <div class="paragraph">
-<p>Notice that <code>Review.tml</code> contains an <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component in a loop.
+<p>Notice that <code>Review.tml</code> contains an <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component in a loop.
 For each rendering within the loop, the <code>ActionLink</code> component creates a component event request URL, with the event type set to "action".
 In this case, each URL might look like:</p>
 </div>
@@ -622,7 +622,7 @@ For example, a form component may trigger an action event, which will then trigg
 <div class="sectionbody">
 <div class="paragraph">
 <p>When a component event occurs, Tapestry invokes any event handler methods that you have identified for that event.
-You can identify your event handler methods via a naming convention (see <a href="#_method_naming_convention">Method Naming Convention</a> below), or via the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/OnEvent.html">@OnEvent</a></code> annotation.</p>
+You can identify your event handler methods via a naming convention (see <a href="#_method_naming_convention">Method Naming Convention</a> below), or via the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/OnEvent.html">@OnEvent</a></code> annotation.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -650,7 +650,7 @@ void editDocument(int docId)
 <div class="paragraph">
 <p>Tapestry will throw an exception if the component identified for the event handler method doesn&#8217;t exist in the containing component&#8217;s template.
 This helps prevent typos.
-However, this behavior can be overridden using the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/DisableStrictChecks.html">@DisableStrictChecks</a></code> annotation.
+However, this behavior can be overridden using the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/DisableStrictChecks.html">@DisableStrictChecks</a></code> annotation.
 In the above example, the <code>editDocument()</code> method will be invoked when any event occurs in in the <code>edit</code> component (and has at least one context value).</p>
 </div>
 <div class="paragraph">
@@ -668,10 +668,10 @@ void editDocument(int docId)
 </div>
 <div class="paragraph">
 <p>For the OnEvent annotation, the <code>value</code> attribute identifies the name of the event to match.
-We specified <code>action</code> because the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component triggers the <code>action</code> event, as noted in the Component Events section of its javadocs.</p>
+We specified <code>action</code> because the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component triggers the <code>action</code> event, as noted in the Component Events section of its javadocs.</p>
 </div>
 <div class="paragraph">
-<p>Alternatively, we can use the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> component, in which case the name of the event is determined by us – either through the <code>event</code> parameter or the element&#8217;s ID:</p>
+<p>Alternatively, we can use the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> component, in which case the name of the event is determined by us – either through the <code>event</code> parameter or the element&#8217;s ID:</p>
 </div>
 <div class="listingblock">
 <div class="title">An EventLink that emits the "delete" event</div>
@@ -761,7 +761,7 @@ Many people prefer the naming convention approach, reserving the annotation just
 <p>Main Article: <a href="page-navigation.html" class="xref page">Page Navigation</a></p>
 </div>
 <div class="paragraph">
-<p>For page navigation events (originating in components such as <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>, <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> and <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>), the value returned from an event handler method determines how Tapestry will render a response.</p>
+<p>For page navigation events (originating in components such as <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code>, <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> and <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>), the value returned from an event handler method determines how Tapestry will render a response.</p>
 </div>
 <div class="ulist">
 <ul>
@@ -829,7 +829,7 @@ The subclass can change the <em>implementation</em> of the base class method via
 <h2 id="_event_context"><a class="anchor" href="#_event_context"></a>Event Context</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The context values (the context parameter to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> or <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component) can be any object.
+<p>The context values (the context parameter to the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/EventLink.html">EventLink</a></code> or <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code> component) can be any object.
 However, only a simple conversion to string occurs.
 (This is in contrast to Tapestry 4, which had an elaborate type mechanism with the odd name "DataSqueezer".)</p>
 </div>
@@ -843,8 +843,8 @@ then each one, in order, will be added to the URL.</p>
 </div>
 <div class="paragraph">
 <p>When an event handler method is invoked, the strings are converted back into values, or even objects.
-A <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> is used to convert between client-side strings and server-side objects.
-The <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/ValueEncoderSource.html">ValueEncoderSource</a></code> service provides the necessary value encoders.</p>
+A <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> is used to convert between client-side strings and server-side objects.
+The <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/ValueEncoderSource.html">ValueEncoderSource</a></code> service provides the necessary value encoders.</p>
 </div>
 <div class="paragraph">
 <p>As shown in the example above, most of the parameters passed to the event handler method are derived from the values provided in the event context.
@@ -857,7 +857,7 @@ The context values may be passed to an event handler method as parameter of the 
 <div class="ulist">
 <ul>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/EventContext.html">EventContext</a></code></p>
+<p><code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/EventContext.html">EventContext</a></code></p>
 </li>
 <li>
 <p><code>Object[]</code></p>
@@ -891,7 +891,7 @@ In all of these cases, the <code>EventContext</code> parameter acts as a freebie
 <h2 id="_accessing_request_query_parameters"><a class="anchor" href="#_accessing_request_query_parameters"></a>Accessing Request Query Parameters</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A parameter may be annotated with the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/RequestParameter.html">@RequestParameter</a></code> annotation.
+<p>A parameter may be annotated with the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/RequestParameter.html">@RequestParameter</a></code> annotation.
 This allows query parameters (<code>?name1=value1&amp;name2=value2</code>, etc) to be extracted from the request, converted to the correct type, and passed to the method.
 Again, this doesn&#8217;t count against the event context values.</p>
 </div>
@@ -911,7 +911,7 @@ Methods with too many parameters will be silently skipped.</p>
 <p>Tapestry will silently skip over a method if there are insufficient values in the context to satisfy the number of parameters requested.</p>
 </div>
 <div class="paragraph">
-<p>EventContext parameters, and parameters annotated with <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/RequestParameter.html">@RequestParameter</a></code>, do not count against this limit.</p>
+<p>EventContext parameters, and parameters annotated with <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/RequestParameter.html">@RequestParameter</a></code>, do not count against this limit.</p>
 </div>
 </div>
 </div>
@@ -944,7 +944,7 @@ Returning <code>true</code> will abort the event with no result; use this when t
 </div>
 <div class="paragraph">
 <p>When an event bubbles up from a component to its container, the origin of the event is changed to be the component.
-For example, a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component inside a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component may trigger a success event.
+For example, a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component inside a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component may trigger a success event.
 The page containing the <code>BeanEditForm</code> may listen for that event, but it will be from the <code>BeanEditForm</code> component (which makes sense, because the id of the <code>Form</code> inside the <code>BeanEditForm</code> is part of the <code>BeanEditForm</code> 's implementation, not its public interface).</p>
 </div>
 <div class="paragraph">
@@ -1002,7 +1002,7 @@ If an event method does throw an exception, Tapestry will catch the thrown excep
 </div>
 <div class="paragraph">
 <p>Tapestry triggers a new event, of type <code>exception</code>, passing the thrown exception as the context.
-In fact, the exception is wrapped inside a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/runtime/ComponentEventException.html">ComponentEventException</a></code>, from which you may extract the event type and context.</p>
+In fact, the exception is wrapped inside a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/runtime/ComponentEventException.html">ComponentEventException</a></code>, from which you may extract the event type and context.</p>
 </div>
 <div class="paragraph">
 <p>Thus:</p>
@@ -1028,7 +1028,7 @@ For the typical case (an exception thrown by an <code>activate or `action</code>
 <p>In the above example, the navigational response is the page itself.</p>
 </div>
 <div class="paragraph">
-<p>If there is no exception event handler, or the exception event handler returns null (or is <code>void</code>), then the exception will be passed to the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service, which (in the default configuration) will render the exception page.</p>
+<p>If there is no exception event handler, or the exception event handler returns null (or is <code>void</code>), then the exception will be passed to the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service, which (in the default configuration) will render the exception page.</p>
 </div>
 </div>
 </div>
@@ -1036,7 +1036,7 @@ For the typical case (an exception thrown by an <code>activate or `action</code>
 <h2 id="_triggering_events"><a class="anchor" href="#_triggering_events"></a>Triggering Events</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>If you want your own component to trigger events, just call the <code>triggerEvent</code> method of <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> from within your component class.</p>
+<p>If you want your own component to trigger events, just call the <code>triggerEvent</code> method of <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> from within your component class.</p>
 </div>
 <div class="paragraph">
 <p>For example, the following triggers an <code>updateAll</code> event.
@@ -1057,7 +1057,7 @@ private void timeToUpdate() {
 </div>
 </div>
 <div class="paragraph">
-<p>The third parameter to <code>triggerEvent</code> is a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentEventCallback.html">ComponentEventCallback</a></code>, which you&#8217;ll only need to implement if you want to get the return value of the handler method.
+<p>The third parameter to <code>triggerEvent</code> is a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentEventCallback.html">ComponentEventCallback</a></code>, which you&#8217;ll only need to implement if you want to get the return value of the handler method.
 The return value of <code>triggerEvent</code> says if the event was handled or not.</p>
 </div>
 </div>

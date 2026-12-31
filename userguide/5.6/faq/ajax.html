@@ -562,18 +562,18 @@
 <h2 id="_do_i_have_to_specify_both_id_and_tid_for_zone_components"><a class="anchor" href="#_do_i_have_to_specify_both_id_and_tid_for_zone_components"></a>Do I have to specify both <code>id</code> and <code>t:id</code> for <code>Zone</code> components?</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The examples for the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component consistently specify both <code>id</code> and <code>t:id</code> and this is probably a good idea.</p>
+<p>The examples for the <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component consistently specify both <code>id</code> and <code>t:id</code> and this is probably a good idea.</p>
 </div>
 <div class="paragraph">
 <p>Generally speaking, if you don&#8217;t specify the client-side id (the <code>id</code> attribute), it will be the same as the Tapestry component id (<code>t:id</code>).</p>
 </div>
 <div class="paragraph">
 <p>However, there are any number of exceptions to this rule.
-The <code>Zone</code> may be rendering inside a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code> (in which case, each rendering will have a unique client side id).
+The <code>Zone</code> may be rendering inside a <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code> (in which case, each rendering will have a unique client side id).
 The <code>Zone</code> may be rendering as part of a partial page render, in which case, a random unique id is inserted into the id. There are other examples where Tapestry component ids in nested components may also clash.</p>
 </div>
 <div class="paragraph">
-<p>The point is, to be sure, specify the exact client id. This will be the value for the <code>zone</code> parameter of the triggering component (such as a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/PageLink.html">PageLink</a></code>, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>, etc.).</p>
+<p>The point is, to be sure, specify the exact client id. This will be the value for the <code>zone</code> parameter of the triggering component (such as a <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>, <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/PageLink.html">PageLink</a></code>, <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/ActionLink.html">ActionLink</a></code>, etc.).</p>
 </div>
 </div>
 </div>
@@ -624,7 +624,7 @@ The form inside the client-side Zone <code>&lt;div&gt;</code> is replaced with t
 </div>
 <div class="paragraph">
 <p>In many cases, you just want to re-render the <code>Zone</code> itself, to display updated content.
-In that case, you don&#8217;t need a separate <code>&lt;t:block&gt;</code>, instead you can use <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/InjectComponent.html">@InjectComponent</a></code> to inject the <code>Zone</code> object itself, and return the <code>Zone</code>'s body:</p>
+In that case, you don&#8217;t need a separate <code>&lt;t:block&gt;</code>, instead you can use <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/InjectComponent.html">@InjectComponent</a></code> to inject the <code>Zone</code> object itself, and return the <code>Zone</code>'s body:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -671,7 +671,7 @@ void onSuccessFromSearchForm()
 </div>
 </div>
 <div class="paragraph">
-<p><code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> adds other useful commands as well.
+<p><code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> adds other useful commands as well.
 It also has the advantage that a simple return value can be returned to render content for the <code>Zone</code> that triggered the request.</p>
 </div>
 </div>
@@ -680,7 +680,7 @@ It also has the advantage that a simple return value can be returned to render c
 <h2 id="_whats_that_weird_number_in_the_middle_of_the_client_ids_after_a_zone_is_updated"><a class="anchor" href="#_whats_that_weird_number_in_the_middle_of_the_client_ids_after_a_zone_is_updated"></a>What&#8217;s that weird number in the middle of the client ids after a Zone is updated?</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>You might start with markup in your template for a component such as a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>:</p>
+<p>You might start with markup in your template for a component such as a <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>:</p>
 </div>
 <div class="listingblock">
 <div class="content">

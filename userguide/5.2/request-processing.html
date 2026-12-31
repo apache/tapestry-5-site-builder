@@ -545,13 +545,13 @@ A detailed description of each part is provided below.</p>
 <h2 id="_tapestry_filter"><a class="anchor" href="#_tapestry_filter"></a>Tapestry Filter</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>All incoming requests originate with the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/TapestryFilter.html">TapestryFilter</a></code>, which is a servlet filter configured inside your application&#8217;s <code>web.xml</code>.</p>
+<p>All incoming requests originate with the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/TapestryFilter.html">TapestryFilter</a></code>, which is a servlet filter configured inside your application&#8217;s <code>web.xml</code>.</p>
 </div>
 <div class="paragraph">
 <p>The <code>TapestryFilter</code> is responsible for a number of startup and initialization functions.</p>
 </div>
 <div class="paragraph">
-<p>When it receives a request, the <code>TapestryFilter</code> obtains the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestHandler.html">HttpServletRequestHandler</a></code> service, and invokes its <code>service()</code> method.</p>
+<p>When it receives a request, the <code>TapestryFilter</code> obtains the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestHandler.html">HttpServletRequestHandler</a></code> service, and invokes its <code>service()</code> method.</p>
 </div>
 </div>
 </div>
@@ -560,7 +560,7 @@ A detailed description of each part is provided below.</p>
 <div class="sectionbody">
 <div class="paragraph">
 <p>This <a href="pipelinebuilder-service.html" class="xref page">pipeline</a> performs initial processing of the request.
-It can be extended by contributing a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestFilter.html">HttpServletRequestFilter</a></code> into the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestHandler.html">HttpServletRequestHandler</a></code> service&#8217;s configuration.</p>
+It can be extended by contributing a <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestFilter.html">HttpServletRequestFilter</a></code> into the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/HttpServletRequestHandler.html">HttpServletRequestHandler</a></code> service&#8217;s configuration.</p>
 </div>
 <div class="paragraph">
 <p>Tapestry does not contribute any filters into this pipeline of its own.</p>
@@ -571,10 +571,10 @@ It can be extended by contributing a <code><a href="https://tapestry.apache.org/
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>It stores the request and response into the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> service. This is a per-thread scoped service that stores per-thread/per-request information.</p>
+<p>It stores the request and response into the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> service. This is a per-thread scoped service that stores per-thread/per-request information.</p>
 </li>
 <li>
-<p>It wraps the request and response as a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> and <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Response.html">Response</a></code>, and passes them into the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestHandler.html">RequestHandler</a></code> pipeline.</p>
+<p>It wraps the request and response as a <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> and <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Response.html">Response</a></code>, and passes them into the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestHandler.html">RequestHandler</a></code> pipeline.</p>
 </li>
 </ol>
 </div>
@@ -585,13 +585,13 @@ It can be extended by contributing a <code><a href="https://tapestry.apache.org/
 <div class="sectionbody">
 <div class="paragraph">
 <p>This <a href="pipelinebuilder-service.html" class="xref page">pipeline</a> is where most extensions related to requests take place.
-<code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> represents an abstraction on top of <code>HttpServletRequest</code>.
+<code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> represents an abstraction on top of <code>HttpServletRequest</code>.
 Primarily, this exists to bridge from the Servlet API objects to the corresponding Tapestry objects.
 This is to allow for a possible portlet integration for Tapestry.
 Where other code and services within Tapestry require access to information in the request, such as query parameters, that information is obtained from the <code>Request</code> (or <code>Response</code>) objects.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestHandler.html">RequestHandler</a></code> pipeline includes a number of built-in filters:</p>
+<p>The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestHandler.html">RequestHandler</a></code> pipeline includes a number of built-in filters:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -605,7 +605,7 @@ Where other code and services within Tapestry require access to information in t
 <p><code>StaticFiles</code> checks for URLs that are for static files (files that exist inside the web context) and aborts the request, so that the servlet container can handle the request normally.</p>
 </li>
 <li>
-<p><code>ErrorFilter</code> catches uncaught exceptions from the lower levels of Tapestry and presents the exception report page. This involves the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service, which is responsible for initializing and rendering the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/pages/ExceptionReport.html">core/ExceptionReport</a></code> page.</p>
+<p><code>ErrorFilter</code> catches uncaught exceptions from the lower levels of Tapestry and presents the exception report page. This involves the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service, which is responsible for initializing and rendering the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/corelib/pages/ExceptionReport.html">core/ExceptionReport</a></code> page.</p>
 </li>
 </ul>
 </div>
@@ -618,7 +618,7 @@ Where other code and services within Tapestry require access to information in t
 <h2 id="_master_dispatcher_service"><a class="anchor" href="#_master_dispatcher_service"></a>Master Dispatcher Service</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code>MasterDispatcher</code> service is a chain-of-command, aggregating together (in a specific order), several <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Dispatcher.html">Dispatcher</a></code> objects.
+<p>The <code>MasterDispatcher</code> service is a chain-of-command, aggregating together (in a specific order), several <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Dispatcher.html">Dispatcher</a></code> objects.
 Each Dispatcher is built to recognize and process a particular kind of URL.</p>
 </div>
 <div class="admonitionblock note">
@@ -695,7 +695,7 @@ This is detailed under <a href="page-navigation.html" class="xref page">Page Nav
 <h2 id="_requestglobals_service"><a class="anchor" href="#_requestglobals_service"></a>RequestGlobals Service</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> service has a life cycle of per-thread.
+<p>The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> service has a life cycle of per-thread.
 This means that a separate instance exists for every thread, and therefore, for every request.
 The terminators of the two handler pipelines store the request/response pairs into the <code>RequestGlobals</code> service.</p>
 </div>
@@ -705,7 +705,7 @@ The terminators of the two handler pipelines store the request/response pairs in
 <h2 id="_request_service"><a class="anchor" href="#_request_service"></a>Request Service</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> service is a <a href="shadowbuilder-service.html" class="xref page">shadow</a> of the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> services' request property.
+<p>The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Request.html">Request</a></code> service is a <a href="shadowbuilder-service.html" class="xref page">shadow</a> of the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/RequestGlobals.html">RequestGlobals</a></code> services' request property.
 That is, any methods invoked on this service are delegated to the request object stored inside the <code>RequestGlobals</code>.</p>
 </div>
 </div>

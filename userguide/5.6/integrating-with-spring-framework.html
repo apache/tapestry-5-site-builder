@@ -666,7 +666,7 @@ private UserDAO userDAO;</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>Searching for Spring beans is threaded into the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> service.
+<p>Searching for Spring beans is threaded into the <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/ioc/services/MasterObjectProvider.html">MasterObjectProvider</a></code> service.
 The Spring context becomes one more place that Tapestry searches when determining the injection for a injected field or method parameter.</p>
 </div>
 </div>
@@ -675,7 +675,7 @@ The Spring context becomes one more place that Tapestry searches when determinin
 <div class="paragraph">
 <p>If you have configured Spring to allow annotation-based injection, then you will be able to inject Tapestry services into your Spring Beans.
 This feature is only available when Spring ApplicationContext is not configured and loaded externally.
-Inside your Spring beans, you may use <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> and <a href="http://static.springsource.org/spring/docs/3.0.x/javadoc-api/org/springframework/beans/factory/annotation/Autowired.html">@Autowired</a> annotations.</p>
+Inside your Spring beans, you may use <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> and <a href="http://static.springsource.org/spring/docs/3.0.x/javadoc-api/org/springframework/beans/factory/annotation/Autowired.html">@Autowired</a> annotations.</p>
 </div>
 <div class="paragraph">
 <p>Simply add these two annotations on top the field you want to inject in your Spring bean.</p>
@@ -709,7 +709,7 @@ public UserDAOImpl(@Inject MyService myService)
 <div class="sectionbody">
 <div class="paragraph">
 <p>This is accomplished by a <code>BeanFactoryPostProcessors</code> that resolves the values of <code>placeholders</code> from symbol values.
-In the following example the value of the Bean&#8217;s property <code>productionMode</code> is the value of the Tapestry&#8217;s  symbol [tapestry.production-mode|https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE]</p>
+In the following example the value of the Bean&#8217;s property <code>productionMode</code> is the value of the Tapestry&#8217;s  symbol <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE">tapestry.production-mode</a></code></p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -724,7 +724,7 @@ In the following example the value of the Bean&#8217;s property <code>production
 <h2 id="_applicationcontextcustomizer"><a class="anchor" href="#_applicationcontextcustomizer"></a>ApplicationContextCustomizer</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A chain-of-command service, <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/spring/ApplicationContextCustomizer.html">ApplicationContextCustomizer</a></code> allows the application context, created by Tapestry, to be customized as it is created.
+<p>A chain-of-command service, <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/spring/ApplicationContextCustomizer.html">ApplicationContextCustomizer</a></code> allows the application context, created by Tapestry, to be customized as it is created.
 You may contribute your own <code>ApplicationContextCustomizer</code> instances as needed.</p>
 </div>
 </div>

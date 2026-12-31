@@ -627,7 +627,7 @@ It doesn&#8217;t care what order the <code>Runnable</code> objects are executed 
 The point is, the configuration is provided to the builder method, which passes it along to the implementation of the service.</p>
 </div>
 <div class="paragraph">
-<p>On the contribution side, a service contribution method sees a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code> object:</p>
+<p>On the contribution side, a service contribution method sees a <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code> object:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -690,7 +690,7 @@ It doesn&#8217;t have to know about IDs and pre- and post-requisites.
 By using a parameter type of List, we&#8217;ve triggered Tapestry to collect all the ordering information.</p>
 </div>
 <div class="paragraph">
-<p>For our service contribution methods, we must provide a parameter of type <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>:</p>
+<p>For our service contribution methods, we must provide a parameter of type <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -728,7 +728,7 @@ When conflicts occur, Tapestry will log warnings (identifying the source of the 
 <p>Neither the key nor the value may be <code>null</code>.</p>
 </div>
 <div class="paragraph">
-<p>For mapped configurations where the key type is <code>String</code>, a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/util/CaseInsensitiveMap.html">CaseInsensitiveMap</a></code> will be automatically used (and passed to the service builder method), to help ensure that <a href="case-insensitivity.html" class="xref page">case insensitivity</a> is automatic and pervasive.</p>
+<p>For mapped configurations where the key type is <code>String</code>, a <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/util/CaseInsensitiveMap.html">CaseInsensitiveMap</a></code> will be automatically used (and passed to the service builder method), to help ensure that <a href="case-insensitivity.html" class="xref page">case insensitivity</a> is automatic and pervasive.</p>
 </div>
 </div>
 </div>
@@ -753,7 +753,7 @@ If the constructor for the class takes dependencies, those are injected as well.
 <div class="ulist">
 <ul>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ObjectLocator.html">ObjectLocator</a></code>: access to other services visible to the contributing module</p>
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/ObjectLocator.html">ObjectLocator</a></code>: access to other services visible to the contributing module</p>
 </li>
 <li>
 <p><code>org.slf4j.Logger</code>: the Logger for the service being contributed to</p>

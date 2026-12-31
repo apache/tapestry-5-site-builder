@@ -577,8 +577,8 @@
 <div class="paragraph">
 <p>Since version 5.8.0, Tapestry provides out-of-the-box support for writing Representational State Transfer (REST) endpoints as regular event handler methods in page classes.
 They work in the same way the activate event (i.e. <code>onActivate()</code> methods) work, including how event handler method parameters work.
-The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code> annotation was created so event handler methods can access the request body.
-The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/StaticActivationContextValue.html">@StaticActivationContextValue</a></code> annotation was created so you can write event handler methods that are only called when one or more parts of the URL path match given values.
+The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code> annotation was created so event handler methods can access the request body.
+The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/StaticActivationContextValue.html">@StaticActivationContextValue</a></code> annotation was created so you can write event handler methods that are only called when one or more parts of the URL path match given values.
 Both annotations are not REST-specific and can be used in any event handler method.
 A new subproject/JAR, <code>tapestry-rest-jackson</code>, automates the use of Jackson Databind to make JSON conversions. tapestry-Swagger/OpenAPI 3.0 descriptions are generated automatically and can be easily customized.
 A new subproject/JAR, <code>tapestry-openapi-viewer</code>, provides an out-of-the-box viewer for the generated OpenAPI description using Swagger UI.
@@ -627,37 +627,37 @@ For a Tapestry REST support example project, check out <a href="https://github.c
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">GET</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpGet</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_GET">EventConstants.HTTP_GET</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_GET">EventConstants.HTTP_GET</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpGet</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">POST</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpPost</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_POST">EventConstants.HTTP_POST</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_POST">EventConstants.HTTP_POST</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpPost</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">DELETE</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpDelete</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_DELETE">EventConstants.HTTP_DELETE</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_DELETE">EventConstants.HTTP_DELETE</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpDelete</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">PUT</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpPut</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_PUT">EventConstants.HTTP_PUT</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_PUT">EventConstants.HTTP_PUT</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpPut</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">HEAD</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpHead</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_HEAD">EventConstants.HTTP_HEAD</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_HEAD">EventConstants.HTTP_HEAD</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpHead</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">PATCH</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">httpPatch</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_PATCH">EventConstants.HTTP_PATCH</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/EventConstants.html#HTTP_PATCH">EventConstants.HTTP_PATCH</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">onHttpPatch</p></td>
 </tr>
 </tbody>
@@ -699,7 +699,7 @@ There are only 2 small differences between <code>onActivate()</code> and REST en
 </div>
 </div>
 <div class="paragraph">
-<p>The example above could also be written using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/OnEvent.html">@OnEvent</a></code> annotation and would work the same:</p>
+<p>The example above could also be written using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/OnEvent.html">@OnEvent</a></code> annotation and would work the same:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -721,7 +721,7 @@ There are only 2 small differences between <code>onActivate()</code> and REST en
 <div class="sectionbody">
 <div class="paragraph">
 <p>Many times, specially with POST, PUT and PATCH requests, the data is sent through the request body.
-To get this data, the event handler method needs to add a parameter with the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code> annotation.
+To get this data, the event handler method needs to add a parameter with the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code> annotation.
 It has a single property, <code>allowEmpty</code>, with <code>false</code> as its default value, which defines whether an empty request body is empty. If not, an exception will be thrown.</p>
 </div>
 <div class="listingblock">
@@ -752,10 +752,10 @@ Object save(Long id, @RequestBody User user) {
 <p><code>InputStream</code></p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code></p>
+<p><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code></p>
 </li>
 <li>
-<p><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code></p>
+<p><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code></p>
 </li>
 <li>
 <p>Primitive types and their wrapper types</p>
@@ -763,7 +763,7 @@ Object save(Long id, @RequestBody User user) {
 </ul>
 </div>
 <div class="paragraph">
-<p>The actual conversion logic is implemented in the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/HttpRequestBodyConverter.html">HttpRequestBodyConverter</a></code> service, which is defined is an ordered configuration of <code>HttpRequestBodyConverter</code> instances.
+<p>The actual conversion logic is implemented in the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/HttpRequestBodyConverter.html">HttpRequestBodyConverter</a></code> service, which is defined is an ordered configuration of <code>HttpRequestBodyConverter</code> instances.
 The service calls all contributed instances until one of them returns a non-null value.
 If none of them returns a non-null value, it falls back to trying to find a coercion, direct or indirect, from <code>HttpServletRequest</code> to the desired type.</p>
 </div>
@@ -805,7 +805,7 @@ public class UserHttpRequestBodyConverter implements HttpRequestBodyConverter {
 </div>
 </div>
 <div class="paragraph">
-<p>Then the code added to <code>AppModule</code> or any other Tapestry-IoC module class to have it used by <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code>:</p>
+<p>Then the code added to <code>AppModule</code> or any other Tapestry-IoC module class to have it used by <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RequestBody.html">@RequestBody</a></code>:</p>
 </div>
 <div class="listingblock">
 <div class="title">AppModule.java (partial)</div>
@@ -825,7 +825,7 @@ public class UserHttpRequestBodyConverter implements HttpRequestBodyConverter {
 <div class="sectionbody">
 <div class="paragraph">
 <p>Just like any other Tapestry event handler method, the returned value defines what gets to be sent to the user agent making the request.
-This logic is written in <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/ComponentEventResultProcessor.html">ComponentEventResultProcessor</a></code> implementations, usually but not necessarily one per return type/class, which are contributed to the <code>ComponentEventResultProcessor</code> service.
+This logic is written in <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/ComponentEventResultProcessor.html">ComponentEventResultProcessor</a></code> implementations, usually but not necessarily one per return type/class, which are contributed to the <code>ComponentEventResultProcessor</code> service.
 These implementations can also set additional HTTP headers and set the HTTP status code.</p>
 </div>
 <div class="paragraph">
@@ -834,7 +834,7 @@ These implementations can also set additional HTTP headers and set the HTTP stat
 <div class="sect2">
 <h3 id="_content_responses"><a class="anchor" href="#_content_responses"></a>Content responses</h3>
 <div class="paragraph">
-<p>For content responses, Tapestry has out-of-the-box support for <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code> (mostly binary content),  <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/util/TextStreamResponse.html">TextStreamResponse</a></code> (simple text content), <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code> (since Tapestry 5.8.0) and <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> (since 5.8.0).
+<p>For content responses, Tapestry has out-of-the-box support for <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/StreamResponse.html">StreamResponse</a></code> (mostly binary content),  <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/util/TextStreamResponse.html">TextStreamResponse</a></code> (simple text content), <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONArray.html">JSONArray</a></code> (since Tapestry 5.8.0) and <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> (since 5.8.0).
 Here&#8217;s one example for adding support for a class, <code>User</code>, converting it to the JSON format:</p>
 </div>
 <div class="listingblock">
@@ -883,10 +883,10 @@ final public class UserComponentEventResultProcessor
 <div class="sect2">
 <h3 id="_non_content_responses"><a class="anchor" href="#_non_content_responses"></a>Non-content responses</h3>
 <div class="paragraph">
-<p>For responses without content, just HTTP status and headers, and also for simple String responses, Tapestry 5.8.0 introduced the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> class.
+<p>For responses without content, just HTTP status and headers, and also for simple String responses, Tapestry 5.8.0 introduced the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> class.
 You can create instances of it by either using its utility static methods that match HTTP status names like <code>ok()</code>, <code>created()</code>, <code>accepted()</code>, <code>notFound()</code> and <code>forbidden()</code> or using one of its constructors.
 In both cases, you can customize the response further by using a fluent interface with methods for header-specific methods like <code>withLocation(url)</code> and <code>withContentLocation(url)</code> or the generic <code>withHttpHeader(String name, String value)</code>.
-Check the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> JavaDoc for the full list of methods.</p>
+Check the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> JavaDoc for the full list of methods.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -932,7 +932,7 @@ The <code>[root package].rest.entities</code> package is automatically contribut
 <div class="sectionbody">
 <div class="paragraph">
 <p>JSON has been widely used as a data interchange format in REST endpoints, while Jackson Databind is maybe the mostly used Java library for JSON mapping.
-<code>tapestry-rest-jackson</code> automates the usage of Jackson Databind in Tapestry, defining an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/jacksondatabind/services/ObjectMapperSource.html">ObjectMapperSource</a></code> service, contributing <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/ComponentEventResultProcessor.html">ComponentEventResultProcessor</a></code> and <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/HttpRequestBodyConverter.html">HttpRequestBodyConverter</a></code> implementations for all mapped entity classes (as defined by the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/MappedEntityManager.html">MappedEntityManager</a></code> service) and implementing the generation of JSON schemas for OpenAPI descriptions of mapped entity classes using <a href="https://victools.github.io/jsonschema-generator/">victools/jsonschema-generator</a>.</p>
+<code>tapestry-rest-jackson</code> automates the usage of Jackson Databind in Tapestry, defining an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/jacksondatabind/services/ObjectMapperSource.html">ObjectMapperSource</a></code> service, contributing <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/ComponentEventResultProcessor.html">ComponentEventResultProcessor</a></code> and <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/http/services/HttpRequestBodyConverter.html">HttpRequestBodyConverter</a></code> implementations for all mapped entity classes (as defined by the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/MappedEntityManager.html">MappedEntityManager</a></code> service) and implementing the generation of JSON schemas for OpenAPI descriptions of mapped entity classes using <a href="https://victools.github.io/jsonschema-generator/">victools/jsonschema-generator</a>.</p>
 </div>
 <div class="paragraph">
 <p>The <code>ObjectMapperSource</code> service defines how <code>tapestry-rest-jackson</code> will get an <code>ObjectMapper</code> instance to use for a given entity class.
@@ -985,17 +985,17 @@ The description is in the JSON format.</p>
 </div>
 <div class="paragraph">
 <p>It&#8217;s disabled by default.
-It&#8217;s enabled by setting the <code>tapestry.publish-openapi-description</code> (<code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#PUBLISH_OPENAPI_DEFINITON">SymbolConstants.PUBLISH_OPENAPI_DEFINITON</a></code>) configuration symbol to true.
+It&#8217;s enabled by setting the <code>tapestry.publish-openapi-description</code> (<code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#PUBLISH_OPENAPI_DEFINITON">SymbolConstants.PUBLISH_OPENAPI_DEFINITON</a></code>) configuration symbol to true.
 If enabled, it will be available at the <code>/openapi.json</code> URL.
-This is configurable by using the <code>tapestry.openapi-description-path</code> (<code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#OPENAPI_DESCRIPTION_PATH">SymbolConstants.OPENAPI_DESCRIPTION_PATH</a></code>) configuration symbol.</p>
+This is configurable by using the <code>tapestry.openapi-description-path</code> (<code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#OPENAPI_DESCRIPTION_PATH">SymbolConstants.OPENAPI_DESCRIPTION_PATH</a></code>) configuration symbol.</p>
 </div>
 <div class="paragraph">
-<p>All the entity classes returned by <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/MappedEntityManager.html#getEntities">MappedEntityManager.getEntities</a></code> are automatically added to the schemas section of the generated description.</p>
+<p>All the entity classes returned by <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/MappedEntityManager.html#getEntities">MappedEntityManager.getEntities</a></code> are automatically added to the schemas section of the generated description.</p>
 </div>
 <div class="sect2">
 <h3 id="_customizing_names_summaries_and_descriptions_using_messages_and_configuration_symbols"><a class="anchor" href="#_customizing_names_summaries_and_descriptions_using_messages_and_configuration_symbols"></a>Customizing names, summaries and descriptions using messages and configuration symbols</h3>
 <div class="paragraph">
-<p>Summaries, names and descriptions and messages are taken from messages first, configuration symbol second, except for the OpenAPI version, which is only taken from the <code>tapestry.openapi-version</code> (<code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#OPENAPI_VERSION">SymbolConstants.OPENAPI_VERSION</a></code>) symbol and has a default value of 3.0.0. Given a message key, the corresponding configuration symbol is <code>tapestry.[message key]</code> format.</p>
+<p>Summaries, names and descriptions and messages are taken from messages first, configuration symbol second, except for the OpenAPI version, which is only taken from the <code>tapestry.openapi-version</code> (<code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/SymbolConstants.html#OPENAPI_VERSION">SymbolConstants.OPENAPI_VERSION</a></code>) symbol and has a default value of 3.0.0. Given a message key, the corresponding configuration symbol is <code>tapestry.[message key]</code> format.</p>
 </div>
 <div class="paragraph">
 <p>HTTP method names are lowercased.</p>
@@ -1011,8 +1011,8 @@ This is configurable by using the <code>tapestry.openapi-description-path</code>
 <div class="sect2">
 <h3 id="_customizing_the_consumed_and_produced_mime_content_types_of_an_endpoint_with_restinfo"><a class="anchor" href="#_customizing_the_consumed_and_produced_mime_content_types_of_an_endpoint_with_restinfo"></a>Customizing the consumed and produced MIME content types of an endpoint with @RestInfo</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RestInfo.html">@RestInfo</a></code> annotation allows you to define, just for OpenAPI description generation purposes, what are the accepted MIME content types accepted by a REST endpoint event handler method, the produced types and what&#8217;s the actual returned value type of the method when its execution succeeds.
-Many REST event handler methods usually have a return type of <code>Object</code> so it can return an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> instance of something goes wrong and a mapped entity class entity when the call is successful.</p>
+<p>The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/RestInfo.html">@RestInfo</a></code> annotation allows you to define, just for OpenAPI description generation purposes, what are the accepted MIME content types accepted by a REST endpoint event handler method, the produced types and what&#8217;s the actual returned value type of the method when its execution succeeds.
+Many REST event handler methods usually have a return type of <code>Object</code> so it can return an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/HttpStatus.html">HttpStatus</a></code> instance of something goes wrong and a mapped entity class entity when the call is successful.</p>
 </div>
 <div class="paragraph">
 <p>Here&#8217;s one example:</p>
@@ -1035,8 +1035,8 @@ Object onHttpGet(@RequestBody Long id) {
 <div class="sect2">
 <h3 id="_further_customizations"><a class="anchor" href="#_further_customizations"></a>Further customizations</h3>
 <div class="paragraph">
-<p>The generated description can be further customized by implementing the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/OpenApiDescriptionGenerator.html">OpenApiDescriptionGenerator</a></code> interface and contributing it to the OpenApiDescriptionGenerator service.
-The <code>JSONObject generate(JSONObject documentation)</code> method will receive the generated description and it can be changed by using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> methods.
+<p>The generated description can be further customized by implementing the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/rest/OpenApiDescriptionGenerator.html">OpenApiDescriptionGenerator</a></code> interface and contributing it to the OpenApiDescriptionGenerator service.
+The <code>JSONObject generate(JSONObject documentation)</code> method will receive the generated description and it can be changed by using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/json/JSONObject.html">JSONObject</a></code> methods.
 The return value should be the same object received as a parameter.</p>
 </div>
 </div>

@@ -530,7 +530,7 @@ The page parameter tells the pagelink component which page to go to when the use
 Each parameter has a specific name, a specific Java type (which may be a primitive value), and may be <em>optional</em> or <em>required</em>.</p>
 </div>
 <div class="paragraph">
-<p>Within a component class, parameters are declared by using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Parameter.html">@Parameter</a></code> annotation on a private field, as we&#8217;ll see below.</p>
+<p>Within a component class, parameters are declared by using the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Parameter.html">@Parameter</a></code> annotation on a private field, as we&#8217;ll see below.</p>
 </div>
 </div>
 </div>
@@ -631,8 +631,8 @@ Here, it is being bound to the string value "3", which is automatically coerced 
 <p>Any number of parameters may be bound this way.</p>
 </div>
 <div class="paragraph">
-<p>Component parameters may also be bound using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation inside the component class.
-(Where conflicts occur, the parameters bound using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation will take precedence over parameter bindings in the template.)</p>
+<p>Component parameters may also be bound using the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation inside the component class.
+(Where conflicts occur, the parameters bound using the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation will take precedence over parameter bindings in the template.)</p>
 </div>
 </div>
 </div>
@@ -679,7 +679,7 @@ Here, it is being bound to the string value "3", which is automatically coerced 
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">nullfieldstrategy:</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Used to locate a pre-defined <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/NullFieldStrategy.html">NullFieldStrategy</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Used to locate a pre-defined <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/NullFieldStrategy.html">NullFieldStrategy</a></code></p></td>
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">message:</p></td>
@@ -806,10 +806,10 @@ Such values are specified after an equals sign.</p>
 <h3 id="_translate_bindings"><a class="anchor" href="#_translate_bindings"></a><code>translate:</code> Bindings</h3>
 <div class="paragraph">
 <p>The <code>translate:</code> binding prefix is also related to input validation.
-It is the name of a configured <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/Translator.html">Translator</a></code>, responsible for converting between server-side and client-side representations of data (for instance, between client-side strings and server-side numeric values).</p>
+It is the name of a configured <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/Translator.html">Translator</a></code>, responsible for converting between server-side and client-side representations of data (for instance, between client-side strings and server-side numeric values).</p>
 </div>
 <div class="paragraph">
-<p>The list of available translators is configured by the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/TranslatorSource.html">TranslatorSource</a></code> service.</p>
+<p>The list of available translators is configured by the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/TranslatorSource.html">TranslatorSource</a></code> service.</p>
 </div>
 </div>
 <div class="sect2">
@@ -973,7 +973,7 @@ Informal parameters will be rendered into the output as additional attributes on
 Generally speaking, components that have a 1:1 relationship with a particular HTML tag (such as <code>&lt;TextField&gt;</code> and <code>&lt;input&gt;</code>) will support informal parameters.</p>
 </div>
 <div class="paragraph">
-<p>Only components whose class is annotated with <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SupportsInformalParameters.html">@SupportsInformalParameters</a></code> will support informal parameters.
+<p>Only components whose class is annotated with <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SupportsInformalParameters.html">@SupportsInformalParameters</a></code> will support informal parameters.
 Tapestry silently drops informal parameters that are specified for components that do not have this annotation.</p>
 </div>
 <div class="paragraph">
@@ -981,7 +981,7 @@ Tapestry silently drops informal parameters that are specified for components th
 </div>
 <div class="paragraph">
 <p>The default binding prefix for informal parameters depends on <em>where</em> the parameter binding is specified.
-If the parameter is bound inside a Java class, within the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation, then the default binding prefix is <code>prop:</code>.
+If the parameter is bound inside a Java class, within the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation, then the default binding prefix is <code>prop:</code>.
 If the parameter is bound inside the component template, then the default binding prefix is <code>literal:</code>.
 This reflects the fact that a parameter specified in the Java class, using the annotation, is most likely a computed value, whereas a value in the template should simply be copied, as is, into the result HTML stream.</p>
 </div>
@@ -990,7 +990,7 @@ This reflects the fact that a parameter specified in the Java class, using the a
 If the bound property is null then the parameter will <em>not</em> be present at all in the rendered output.</p>
 </div>
 <div class="paragraph">
-<p>If your component should render informal parameters, just inject the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> for your component and invoke the <code>renderInformalParameters()</code> method.
+<p>If your component should render informal parameters, just inject the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> for your component and invoke the <code>renderInformalParameters()</code> method.
 See <a href="cookbook/supporting-informal-parameters.html" class="xref page">Supporting Informal Parameters</a> for an example of how to do this.</p>
 </div>
 </div>
@@ -1088,7 +1088,7 @@ public class Title {
 <p>In <em>rare</em> cases, you may want to compute the binding to be used as a parameter default.
 In this case, you will provide a <em>default binding method</em>, a method that takes no parameters.
 The returned value is used to bind the parameter.
-The return value may be a <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/Binding.html">Binding</a></code> instance, or it may be a simple value (which is more often the case).</p>
+The return value may be a <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/Binding.html">Binding</a></code> instance, or it may be a simple value (which is more often the case).</p>
 </div>
 <div class="paragraph">
 <p>The method name is <code>default</code> plus the capitalized name of the parameter.</p>
@@ -1232,7 +1232,7 @@ This can be accomplished by querying the component&#8217;s resources, which can 
 Because the parameter type is a primitive type, <code>int</code>, it is hard to distinguish between no binding, and binding explicitly to the value 0.</p>
 </div>
 <div class="paragraph">
-<p>The <code>@Inject</code> annotation will inject the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> for the component.
+<p>The <code>@Inject</code> annotation will inject the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> for the component.
 These resources are the linkage between the Java class you provide, and the infrastructure Tapestry builds around your class.
 In any case, once the resources are injected, they can be queried.</p>
 </div>

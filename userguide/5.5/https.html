@@ -584,7 +584,7 @@ To do so, set the <code>tapestry.secure-enabled</code> <a href="configuration.ht
 <p>Many applications will need to have some of their pages secured: only accessible via HTTPS. This could be a login page, or a product ordering wizard, or administrative pages.</p>
 </div>
 <div class="paragraph">
-<p>All that is necessary to mark a page as secure is to add the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation to the page class:</p>
+<p>All that is necessary to mark a page as secure is to add the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation to the page class:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -618,11 +618,11 @@ In other words, Tapestry manages the transition from insecure to secure and back
 <h2 id="_securing_multiple_pages"><a class="anchor" href="#_securing_multiple_pages"></a>Securing Multiple Pages</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Rather than placing a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation on individual pages, it is possible to enable https URL redirecting for entire folders of pages.
+<p>Rather than placing a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation on individual pages, it is possible to enable https URL redirecting for entire folders of pages.
 All pages in or beneath the folder will be secured.</p>
 </div>
 <div class="paragraph">
-<p>This is accomplished by making a contribution to the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/MetaDataLocator.html">MetaDataLocator</a></code> service configuration.
+<p>This is accomplished by making a contribution to the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/MetaDataLocator.html">MetaDataLocator</a></code> service configuration.
 For example, to secure all pages in the <code>admin</code> folder:</p>
 </div>
 <div class="listingblock">
@@ -671,7 +671,7 @@ Instead it is the name of the internal server behind the firewall.
 The firewall server has the correct name from the web browser&#8217;s point of view.</p>
 </div>
 <div class="paragraph">
-<p>Because of this, Tapestry includes a hook to allow you to override how these default URLs are created: the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/BaseURLSource.html">BaseURLSource</a></code> service.</p>
+<p>Because of this, Tapestry includes a hook to allow you to override how these default URLs are created: the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/BaseURLSource.html">BaseURLSource</a></code> service.</p>
 </div>
 <div class="paragraph">
 <p>The default implementation is based on just the <code>getServerName()</code> method; it&#8217;s often not the correct choice even for development.</p>
@@ -710,7 +710,7 @@ Here&#8217;s an example of an override that uses the default port numbers that t
 <h2 id="_development_mode"><a class="anchor" href="#_development_mode"></a>Development Mode</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>When working in development mode, the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation is ignored.
+<p>When working in development mode, the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Secure.html">@Secure</a></code> annotation is ignored.
 This is controlled by the <code>tapestry.secure-enabled</code> configuration symbol.</p>
 </div>
 </div>

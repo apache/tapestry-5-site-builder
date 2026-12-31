@@ -680,7 +680,7 @@ It supplements this on the server-side with Tapestry services for even more flex
 </div>
 </div>
 <div class="paragraph">
-<p>The <code>confirm-click</code> module is used to raise a modal confirmation dialog when certain buttons are clicked; it is loaded by the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Confirm.html">Confirm</a></code> mixin.</p>
+<p>The <code>confirm-click</code> module is used to raise a modal confirmation dialog when certain buttons are clicked; it is loaded by the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Confirm.html">Confirm</a></code> mixin.</p>
 </div>
 <div class="paragraph">
 <p>This module depends on several other modules: <code>jquery</code>, <code>t5/core/events</code>, <code>t5/core/dom</code>, and <code>bootstrap/modal</code>.
@@ -731,7 +731,7 @@ Tapestry&#8217;s own modules are prefixed with <code>t5/core</code>.</p>
 ; Tapestry will take care of compiling them to JavaScript as necessary.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/ModuleManager.html">ModuleManager</a></code> service is the central piece of server-side support for modules.
+<p>The <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/ModuleManager.html">ModuleManager</a></code> service is the central piece of server-side support for modules.
 It supports <em>overriding</em> of existing modules by contributing overriding module definitions.
 This can be useful to <a href="http://en.wikipedia.org/wiki/Monkey_patch">monkey patch</a> an existing module supplied with Tapestry, or as part of a third-party library.</p>
 </div>
@@ -744,7 +744,7 @@ This can be useful to <a href="http://en.wikipedia.org/wiki/Monkey_patch">monkey
 <p>Often, you will have a Tapestry page or component that defines client-side behavior; such a component will need to load a module.</p>
 </div>
 <div class="paragraph">
-<p>The simplest approach is to use the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation:</p>
+<p>The simplest approach is to use the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code> annotation:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -760,7 +760,7 @@ public class Confirm
 </div>
 <div class="paragraph">
 <p>In many cases, you not only want to require the module, but invoke a function exported by the module.
-To do so you must use the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> environmental.</p>
+To do so you must use the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> environmental.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -863,7 +863,7 @@ Chrome has an option to disable the client-side cache when its developer tools a
 </table>
 </div>
 <div class="paragraph">
-<p>With JavaScript aggregation, the module can be included in the single virtual JavaScript library that represents a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptStack.html">JavaScriptStack</a></code> stack.
+<p>With JavaScript aggregation, the module can be included in the single virtual JavaScript library that represents a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptStack.html">JavaScriptStack</a></code> stack.
 This significantly cuts down on both the number of requests from the client to the server, and the overall number of bytes transferred.</p>
 </div>
 <div class="paragraph">
@@ -900,11 +900,11 @@ public static void addAppModules(OrderedConfiguration&lt;StackExtension&gt; conf
 <table>
 <tr>
 <td><i class="conum" data-value="1"></i><b>1</b></td>
-<td>Indicates we are contributing to a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptStack.html">JavaScriptStack</a></code> service.</td>
+<td>Indicates we are contributing to a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/JavaScriptStack.html">JavaScriptStack</a></code> service.</td>
 </tr>
 <tr>
 <td><i class="conum" data-value="2"></i><b>2</b></td>
-<td>Since there are (or at least, could be) multiple services that implement JavaScriptStack, we provide the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/Core.html">@Core</a></code> annotation to indicate which one we are contributing to (this is a marker annotation, which exists for this exact purpose).</td>
+<td>Since there are (or at least, could be) multiple services that implement JavaScriptStack, we provide the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/Core.html">@Core</a></code> annotation to indicate which one we are contributing to (this is a marker annotation, which exists for this exact purpose).</td>
 </tr>
 <tr>
 <td><i class="conum" data-value="3"></i><b>3</b></td>
@@ -912,7 +912,7 @@ public static void addAppModules(OrderedConfiguration&lt;StackExtension&gt; conf
 </tr>
 <tr>
 <td><i class="conum" data-value="4"></i><b>4</b></td>
-<td>It is possible to contribute, as <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/StackExtension.html">StackExtension</a></code> values, libraries, CSS files, other stacks, and modules; here we are contributing modules.</td>
+<td>It is possible to contribute, as <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/services/javascript/StackExtension.html">StackExtension</a></code> values, libraries, CSS files, other stacks, and modules; here we are contributing modules.</td>
 </tr>
 </table>
 </div>

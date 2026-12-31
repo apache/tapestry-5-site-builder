@@ -699,7 +699,7 @@ The ASM library is updated to a Java 8 compatible version (5.0), however, if you
 You should update your application&#8217;s configuration to set a unique, private value for the <code>tapestry.hmac-passphrase</code> <a href="configuration.html" class="xref page">configuration symbol</a>.</p>
 </div>
 <div class="paragraph">
-<p>And, as with any Tapestry upgrade, be sure to change your application&#8217;s version number by <a href="configuration.html" class="xref page">configuring</a> the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/SymbolConstants.html#APPLICATION_VERSION">SymbolConstants.APPLICATION_VERSION</a></code> symbol.</p>
+<p>And, as with any Tapestry upgrade, be sure to change your application&#8217;s version number by <a href="configuration.html" class="xref page">configuring</a> the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/SymbolConstants.html#APPLICATION_VERSION">SymbolConstants.APPLICATION_VERSION</a></code> symbol.</p>
 </div>
 </div>
 </div>
@@ -744,7 +744,7 @@ However, the prototype change may affect the functionality of the Tapestry DateF
 <p>In prior versions of Tapestry, all instance fields of components had to be visibility private.
 Starting with version 5.3.2, this has been relaxed.
 Component fields may be protected, or package private (that is, no visibility modifier).
-Fields that are final, or annotated with <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/Retain.html">@Retain</a></code> may even be public.
+Fields that are final, or annotated with <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/Retain.html">@Retain</a></code> may even be public.
 In any case, this makes it easier for pages to work with other pages in the same package, and for subclasses to more easily access the fields (including parameter fields, or injections) provided by base classes.
 This feature should be used with care, as it can lead to designs that are more difficult to maintain.</p>
 </dd>
@@ -771,7 +771,7 @@ This feature should be used with care, as it can lead to designs that are more d
 </div>
 <div class="paragraph">
 <p>Tapestry no longer supports the ability to inject the component id into a String field. This was rarely (if ever) used functionality that caused unwanted conflicts elsewhere.
-When a component needs to know its component id, it may inject the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> object, and invoke <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResourcesCommon.html#getCompleteId">ComponentResourcesCommon.getCompleteId</a></code>.</p>
+When a component needs to know its component id, it may inject the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResources.html">ComponentResources</a></code> object, and invoke <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ComponentResourcesCommon.html#getCompleteId">ComponentResourcesCommon.getCompleteId</a></code>.</p>
 </div>
 <div class="paragraph">
 <p>Tapestry templates without a <code>&lt;!DOCTYPE&gt;</code> are treated a bit differently in Tapestry 5.3; they are treated as if they have the HTML5 doctype (<code>&lt;!DOCTYPE html&gt;</code>).
@@ -784,10 +784,10 @@ As always, you should use your IDE to find and replace all deprecated items befo
 <div class="ulist">
 <ul>
 <li>
-<p><code>@IncludeJavaScriptLibrary</code> and <code>@IncludeStylesheet</code> annotations (replaced by <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code>)</p>
+<p><code>@IncludeJavaScriptLibrary</code> and <code>@IncludeStylesheet</code> annotations (replaced by <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/Import.html">@Import</a></code>)</p>
 </li>
 <li>
-<p><code>@ApplicationState</code> annotation (replaced with <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code>)</p>
+<p><code>@ApplicationState</code> annotation (replaced with <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code>)</p>
 </li>
 <li>
 <p><code>validateForm</code> event triggered by Form component (replaced with <code>validate</code> event)</p>
@@ -809,13 +809,13 @@ As always, you should use your IDE to find and replace all deprecated items befo
 <div class="ulist">
 <ul>
 <li>
-<p>The <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/RenderSupport.html">RenderSupport</a></code> environmental (replaced with the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> environmental)</p>
+<p>The <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/RenderSupport.html">RenderSupport</a></code> environmental (replaced with the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/javascript/JavaScriptSupport.html">JavaScriptSupport</a></code> environmental)</p>
 </li>
 <li>
-<p>The <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ajax/MultiZoneUpdate.html">MultiZoneUpdate</a></code> object, replaced with <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code></p>
+<p>The <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ajax/MultiZoneUpdate.html">MultiZoneUpdate</a></code> object, replaced with <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code></p>
 </li>
 <li>
-<p>ClassFactory service and ClassFab interface (replaced with the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/services/PlasticProxyFactory.html">PlasticProxyFactory</a></code> service and <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/plastic/PlasticClass.html">PlasticClass</a></code> interface)</p>
+<p>ClassFactory service and ClassFab interface (replaced with the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/services/PlasticProxyFactory.html">PlasticProxyFactory</a></code> service and <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/plastic/PlasticClass.html">PlasticClass</a></code> interface)</p>
 </li>
 <li>
 <p>The "suppress redirects" functionality, which allows component event requests to respond directly with HTML, as in Tapestry 4.</p>
@@ -872,14 +872,14 @@ This coercion is case insensitive. A contribution is still allowed, and will tak
 </dd>
 <dt class="hdlist1">ComponentClassTransformWorker Service</dt>
 <dd>
-<p>The type of this service has changed from <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/ComponentClassTransformWorker.html">ComponentClassTransformWorker</a></code> to <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/transform/ComponentClassTransformWorker2.html">ComponentClassTransformWorker2</a></code>.
+<p>The type of this service has changed from <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/ComponentClassTransformWorker.html">ComponentClassTransformWorker</a></code> to <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/transform/ComponentClassTransformWorker2.html">ComponentClassTransformWorker2</a></code>.
 Contributions of type ComponentClassTransformWorker will automatically be coerced to the new ComponentClassTransformWorker2 interface.
 However, if you use the <code>@Contribute</code> annotation to mark the method that makes contributions, you will need to update the annotation to indicate the new service interface.
 If you followed the naming convention, and named your method <code>contributeComponentClassTransformWorker()</code>, you don&#8217;t need to change anything.</p>
 </dd>
 <dt class="hdlist1">AjaxResponseRenderer</dt>
 <dd>
-<p>The <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> service makes it easier to customize the partial page response generated when updating a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component, replacing the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ajax/MultiZoneUpdate.html">MultiZoneUpdate</a></code> object as an event handler method return value.</p>
+<p>The <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/ajax/AjaxResponseRenderer.html">AjaxResponseRenderer</a></code> service makes it easier to customize the partial page response generated when updating a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> component, replacing the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ajax/MultiZoneUpdate.html">MultiZoneUpdate</a></code> object as an event handler method return value.</p>
 </dd>
 <dt class="hdlist1">Tapestry JavaDoc</dt>
 <dd>
@@ -887,18 +887,18 @@ If you followed the naming convention, and named your method <code>contributeCom
 </dd>
 <dt class="hdlist1">Skinning / Theming Support</dt>
 <dd>
-<p>Tapestry now adds the ability to skin and/or theme your pages and components. Its an extension of how Tapestry manages pages per locale, but adds new application-defined axes along with rules to find the resources. See <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentResourceSelector.html">ComponentResourceSelector</a></code> and <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentRequestSelectorAnalyzer.html">ComponentRequestSelectorAnalyzer</a></code>.</p>
+<p>Tapestry now adds the ability to skin and/or theme your pages and components. Its an extension of how Tapestry manages pages per locale, but adds new application-defined axes along with rules to find the resources. See <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentResourceSelector.html">ComponentResourceSelector</a></code> and <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/pageload/ComponentRequestSelectorAnalyzer.html">ComponentRequestSelectorAnalyzer</a></code>.</p>
 </dd>
 </dl>
 </div>
 <div class="paragraph">
-<p>There&#8217;s also a new <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Dynamic.html">Dynamic</a></code> component, which uses an external template, not a Tapestry template, which can be selected at runtime.</p>
+<p>There&#8217;s also a new <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Dynamic.html">Dynamic</a></code> component, which uses an external template, not a Tapestry template, which can be selected at runtime.</p>
 </div>
 <div class="dlist">
 <dl>
 <dt class="hdlist1">Tree Component</dt>
 <dd>
-<p>Tapestry finally has a proper <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Tree.html">Tree</a></code> component for navigating hierarchical data.
+<p>Tapestry finally has a proper <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Tree.html">Tree</a></code> component for navigating hierarchical data.
 It&#8217;s efficient and Ajax-enabled, and fully customizable.</p>
 </dd>
 <dt class="hdlist1">Form Cancelled Event</dt>
@@ -908,7 +908,7 @@ A new "cancelled" event is triggered early in the submission process, which allo
 </dd>
 <dt class="hdlist1">Implicit OrderedConfiguration Constraints</dt>
 <dd>
-<p>When using <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration.add()</a></code> with no constraints, Tapestry will now implicitly order the added element after the previously added element, within the same method.
+<p>When using <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration.add()</a></code> with no constraints, Tapestry will now implicitly order the added element after the previously added element, within the same method.
 In prior releases, such elements were added with no constraints.
 This makes it easier to contribute a group of related items with an implicit ordering.</p>
 </dd>
@@ -927,7 +927,7 @@ This check can be disabled with a configuration symbol, as existing 5.2 apps may
 </dd>
 <dt class="hdlist1">Whitelisted Pages</dt>
 <dd>
-<p>The new <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/WhitelistAccessOnly.html">@WhitelistAccessOnly</a></code> annotation marks a page as accessible only from white-listed clients; the rules for the whitelist are <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/services/security/ClientWhitelist.html">extensible</a></code>.
+<p>The new <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/annotations/WhitelistAccessOnly.html">@WhitelistAccessOnly</a></code> annotation marks a page as accessible only from white-listed clients; the rules for the whitelist are <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/services/security/ClientWhitelist.html">extensible</a></code>.
 The default rule is that only access from localhost is on the white-list.
 Use this annotation on pages that may expose sensitive data, such as built-in application dashboards and the like.</p>
 </dd>
@@ -948,7 +948,7 @@ These changes should make debugging client-side JavaScript much easier.</p>
 </div>
 <div class="paragraph">
 <p>In addition, Tapestry will now display a pop-up window containing the full exception report for a server-side error that occurs during an Ajax request, which makes debugging server-side problems that occur as part of an Ajax request <em>significantly</em> easier.
-Note that this logic is tied to performing a <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> update.</p>
+Note that this logic is tied to performing a <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> update.</p>
 </div>
 </div>
 </div>

@@ -552,14 +552,14 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>Informal parameters are any additional parameters (aka HTML attributes) beyond the those explicitly defined for a component using the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/annotations/Parameter.html">@Parameter</a></code> annotation.</p>
+<p>Informal parameters are any additional parameters (aka HTML attributes) beyond the those explicitly defined for a component using the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/annotations/Parameter.html">@Parameter</a></code> annotation.</p>
 </div>
 <div class="paragraph">
 <p>Any component that closely emulates a particular HTML element <em>should</em> support informal parameters, because it gives users of your component the ability to easily add HTML attributes to the HTML that your component emits.
-You&#8217;ll find that most of the built-in Tapestry components, such as <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>, <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/Label.html">Label</a></code> and <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>, do exactly that.</p>
+You&#8217;ll find that most of the built-in Tapestry components, such as <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code>, <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/Label.html">Label</a></code> and <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code>, do exactly that.</p>
 </div>
 <div class="paragraph">
-<p>To support informal parameters, a component class should use either the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/annotations/SupportsInformalParameters.html">@SupportsInformalParameters</a></code> annotation or the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code> mixin.
+<p>To support informal parameters, a component class should use either the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/annotations/SupportsInformalParameters.html">@SupportsInformalParameters</a></code> annotation or the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code> mixin.
 Otherwise, providing informal parameters to a component will do nothing: any additional parameters will be ignored.</p>
 </div>
 </div>
@@ -607,7 +607,7 @@ It should occur after your code has rendered attributes into the element (earlie
 <h2 id="_approach_2_renderinformals"><a class="anchor" href="#_approach_2_renderinformals"></a>Approach 2: RenderInformals</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Another, equivalent, approach is to use the <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code> mixin.</p>
+<p>Another, equivalent, approach is to use the <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code> mixin.</p>
 </div>
 <div class="listingblock">
 <div class="title">Img.java</div>

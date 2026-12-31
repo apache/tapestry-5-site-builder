@@ -581,7 +581,7 @@
 </div>
 <div class="paragraph">
 <p>Tapestry has always provided a powerful non-JSR 303 validation mechanism (see <a href="forms-and-validation.html" class="xref page">Forms and Validation</a>).
-Among other things this mechanism allows you to annotate your domain model classes with the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation.
+Among other things this mechanism allows you to annotate your domain model classes with the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation.
 However, this annotation is problematic if your domain model is used in non-Tapestry applications as well as in Tapestry applications.
 Your non-Tapestry application becomes dependent on <code>tapestry5-annotations</code> module.
 To make your domain model independent from Tapestry you can use the JSR 303: Bean Validation instead.
@@ -600,8 +600,8 @@ This library is not specific to any implementation of JSR-303 and will work with
 <div class="sect2">
 <h3 id="_bootstraping_the_bean_validator"><a class="anchor" href="#_bootstraping_the_bean_validator"></a>Bootstraping the Bean Validator</h3>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/BeanValidatorSource.html">BeanValidatorSource</a></code> service is responsible for bootstrapping the <code>jakarta.validation.Validator</code>.
-You can contribute a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/BeanValidatorConfigurer.html">BeanValidatorConfigurer</a></code> to the configuration of this service in order to participate on the configuration of <code>Validator</code>.</p>
+<p>The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/BeanValidatorSource.html">BeanValidatorSource</a></code> service is responsible for bootstrapping the <code>jakarta.validation.Validator</code>.
+You can contribute a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/BeanValidatorConfigurer.html">BeanValidatorConfigurer</a></code> to the configuration of this service in order to participate on the configuration of <code>Validator</code>.</p>
 </div>
 <div class="listingblock">
 <div class="title">Module Class</div>
@@ -662,7 +662,7 @@ You can tell Tapestry to pass more groups by contributing group classes into the
 </div>
 </div>
 <div class="paragraph">
-<p>You can even mix JSR-303 annotations and Tapestry&#8217;s <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation.</p>
+<p>You can even mix JSR-303 annotations and Tapestry&#8217;s <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation.</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -851,8 +851,8 @@ The function should contain exactly three parameters:</p>
 </div>
 <div class="paragraph">
 <p>Now you have to tell Tapestry to call the function <code>Tapestry.Validator.range</code> when client-side validation of <code>@Range</code> should be executed.
-This is accomplished by a contribution to the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/ClientConstraintDescriptorSource.html">ClientConstraintDescriptorSource</a></code> service.
-The configuration of this service is a collection of <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/ClientConstraintDescriptor.html">ClientConstraintDescriptor</a></code>.
+This is accomplished by a contribution to the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/ClientConstraintDescriptorSource.html">ClientConstraintDescriptorSource</a></code> service.
+The configuration of this service is a collection of <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beanvalidator/ClientConstraintDescriptor.html">ClientConstraintDescriptor</a></code>.
 Each <code>ClientConstraintDescriptor</code> represents a client-side validation constraint.
 The constructor of <code>ClientConstraintDescriptor</code> has three parameters:</p>
 </div>

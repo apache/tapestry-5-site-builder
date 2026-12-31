@@ -596,7 +596,7 @@ By convention, the symbol name is segmented with periods (for example, <code>tap
 <h2 id="_using_symbols_in_your_services"><a class="anchor" href="#_using_symbols_in_your_services"></a>Using Symbols in your Services</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Symbols are used inside the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> and <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotations.</p>
+<p>Symbols are used inside the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> and <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">@InjectService</a></code> annotations.</p>
 </div>
 <div class="paragraph">
 <p>For example:</p>
@@ -640,7 +640,7 @@ For example, if you are interested in whether the application is in production m
 <p>Here Tapestry has <a href="type-coercion.html" class="xref page">coered</a> the <code>tapestry.production-mode</code> symbol to a boolean to be injected.</p>
 </div>
 <div class="paragraph">
-<p>As an alternative, the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> annotation may be used:</p>
+<p>As an alternative, the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Symbol.html">@Symbol</a></code> annotation may be used:</p>
 </div>
 <div class="listingblock">
 <div class="title">Example service implementation (partial) using @Symbol</div>
@@ -707,7 +707,7 @@ void setupRender() {
 <h2 id="_symbol_resolution"><a class="anchor" href="#_symbol_resolution"></a>Symbol Resolution</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Symbols are resolved by the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/SymbolSource.html">SymbolSource</a></code> service. The <code>SymbolSource</code> service checks against an ordered list of <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/SymbolProvider.html">SymbolProvider</a></code> objects.</p>
+<p>Symbols are resolved by the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/SymbolSource.html">SymbolSource</a></code> service. The <code>SymbolSource</code> service checks against an ordered list of <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/SymbolProvider.html">SymbolProvider</a></code> objects.</p>
 </div>
 <div class="paragraph">
 <p>You may employ additional symbol providers by contributing to the <code>SymbolSource</code> service configuration, which is an ordered list of <code>SymbolProviders</code>.</p>

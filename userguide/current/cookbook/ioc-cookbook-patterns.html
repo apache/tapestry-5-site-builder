@@ -593,7 +593,7 @@ In fact, the IoC container itself is a pumped up version of the Factory pattern.
 </div>
 <div class="paragraph">
 <p>Let&#8217;s look at an example from the Tapestry code base.
-The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/transform/InjectionProvider2.html">InjectionProvider2</a></code> interface is used to process the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> annotation on the fields of a Tapestry page or component.
+The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/transform/InjectionProvider2.html">InjectionProvider2</a></code> interface is used to process the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> annotation on the fields of a Tapestry page or component.
 Many different instances are combined together to form a <em>chain of command</em>.</p>
 </div>
 <div class="paragraph">
@@ -609,12 +609,12 @@ Many different instances are combined together to form a <em>chain of command</e
 </div>
 </div>
 <div class="paragraph">
-<p>Note: <code>InjectionProvider2</code> replaced <code>InjectionProvider</code> in Tapestry 5.3, using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/plastic/PlasticField.html">PlasticField</a></code> API for more direct field manipulation.
+<p>Note: <code>InjectionProvider2</code> replaced <code>InjectionProvider</code> in Tapestry 5.3, using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/plastic/PlasticField.html">PlasticField</a></code> API for more direct field manipulation.
 The provider calls <code>field.inject(value)</code> to perform injection, and the caller is responsible for invoking <code>field.claim(annotation)</code>.</p>
 </div>
 <div class="paragraph">
 <p>The return type indicates whether the provider was able to do something.
-For example, the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/internal/services/AssetInjectionProvider.html">AssetInjectionProvider</a></code> checks to see if there&#8217;s an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/Path.html">Path</a></code> annotation on the field, and if so, converts the path to an asset, calls <code>field.inject()</code> with the appropriate value, and returns <code>true</code> to indicate success.
+For example, the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/internal/services/AssetInjectionProvider.html">AssetInjectionProvider</a></code> checks to see if there&#8217;s an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/Path.html">Path</a></code> annotation on the field, and if so, converts the path to an asset, calls <code>field.inject()</code> with the appropriate value, and returns <code>true</code> to indicate success.
 Returning <code>true</code> terminates the chain early, and that <code>true</code> value is ultimately returned to the caller.</p>
 </div>
 <div class="paragraph">

@@ -577,7 +577,7 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p><code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> is a powerful Tapestry component capable of generating a complete create/edit user interface for a typical JavaBean.</p>
+<p><code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> is a powerful Tapestry component capable of generating a complete create/edit user interface for a typical JavaBean.</p>
 </div>
 <div class="paragraph">
 <p><code>BeanEditForm</code> analyzes the the properties of the bean, locating just those properties that are readable and writeable.
@@ -629,7 +629,7 @@ When a super-class defines editable properties, those are ordered before sub-cla
 <h2 id="_automatic_object_creation"><a class="anchor" href="#_automatic_object_creation"></a>Automatic Object Creation</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>When a page is rendered, the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component will read its object parameter as the JavaBean to edit (with the current properties of the JavaBean becoming the defaults for the various fields).
+<p>When a page is rendered, the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/BeanEditForm.html">BeanEditForm</a></code> component will read its object parameter as the JavaBean to edit (with the current properties of the JavaBean becoming the defaults for the various fields).
 Likewise, when the form is submitted by the user, the object parameter is read and its properties populated from the request.</p>
 </div>
 <div class="paragraph">
@@ -665,7 +665,7 @@ Thus you may typically give the <code>BeanEditForm</code> component an id (that 
 <div class="paragraph">
 <p>In some cases, a property may be updatable and of a supported type for editing, but should not be presented to the user for editing:
 for example, a property that holds the primary key of a database entity.
-In such a case, the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/NonVisual.html">@NonVisual</a></code> annotation may be applied to the property (either the getter or the setter method).</p>
+In such a case, the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/NonVisual.html">@NonVisual</a></code> annotation may be applied to the property (either the getter or the setter method).</p>
 </div>
 </div>
 </div>
@@ -676,7 +676,7 @@ In such a case, the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidoc
 <p>Default validation for fields is primary determined by property type.</p>
 </div>
 <div class="paragraph">
-<p>If desired, additional validation may be specified using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation. See <a href="forms-and-validation.html" class="xref page">Forms and Validation</a>.</p>
+<p>If desired, additional validation may be specified using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/Validate.html">@Validate</a></code> annotation. See <a href="forms-and-validation.html" class="xref page">Forms and Validation</a>.</p>
 </div>
 </div>
 </div>
@@ -685,7 +685,7 @@ In such a case, the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidoc
 <div class="sectionbody">
 <div class="paragraph">
 <p>By default, the order in which properties are presented is as defined above (order of the getter method).
-This can be overridden using the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/ReorderProperties.html">@ReorderProperties</a></code> class annotation.</p>
+This can be overridden using the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/ReorderProperties.html">@ReorderProperties</a></code> class annotation.</p>
 </div>
 </div>
 </div>
@@ -710,10 +710,10 @@ If such a label is found, it takes precedence.</p>
 <p>You may override the editor for any particular property, using the a block parameter to the <code>BeanEditForm</code> component.</p>
 </div>
 <div class="paragraph">
-<p>An editor normally consists of a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/Label.html">Label</a></code> component and some form of field component (such as <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> or <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/TextArea.html">TextArea</a></code>).</p>
+<p>An editor normally consists of a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/Label.html">Label</a></code> component and some form of field component (such as <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> or <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/TextArea.html">TextArea</a></code>).</p>
 </div>
 <div class="paragraph">
-<p>For example, you may want to selectively use a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/PasswordField.html">PasswordField</a></code> component:</p>
+<p>For example, you may want to selectively use a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/corelib/components/PasswordField.html">PasswordField</a></code> component:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -734,7 +734,7 @@ If such a label is found, it takes precedence.</p>
 <h2 id="_providing_the_beanmodel"><a class="anchor" href="#_providing_the_beanmodel"></a>Providing the BeanModel</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code>BeanEditForm</code> component operates in terms of a <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/BeanModel.html">BeanModel</a></code>, which describes the properties, their presentation order, labels and so forth.</p>
+<p>The <code>BeanEditForm</code> component operates in terms of a <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/BeanModel.html">BeanModel</a></code>, which describes the properties, their presentation order, labels and so forth.</p>
 </div>
 <div class="paragraph">
 <p>Normally, the <code>BeanEditForm</code> automatically creates the <code>BeanModel</code> as needed, based on the type of object bound to its object parameter.</p>
@@ -789,7 +789,7 @@ For example, if the the type of the property being edited is an interface type, 
 <h2 id="_customizing_the_beanmodel"><a class="anchor" href="#_customizing_the_beanmodel"></a>Customizing the BeanModel</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>You may want to customize the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/BeanModel.html">BeanModel</a></code> further, to remove from the form properties that should not be editable by the user, and to change the order in which properties are presented within the form.</p>
+<p>You may want to customize the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/beaneditor/BeanModel.html">BeanModel</a></code> further, to remove from the form properties that should not be editable by the user, and to change the order in which properties are presented within the form.</p>
 </div>
 <div class="paragraph">
 <p>The <code>BeanEditForm</code> component has several parameters for this purpose:</p>
@@ -830,7 +830,7 @@ Cells for added properties will render blank unless an override is provided.</p>
 <p>First, decide on a logical name for the data type. For example, you may decide that the <code>BigDecimal</code> type will represent currency in your application, so name the data type <code>currency</code>.</p>
 </div>
 <div class="paragraph">
-<p>Next, you must make contributions to the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/DataTypeAnalyzer.html">DataTypeAnalyzer</a></code> or <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/internal/services/DefaultDataTypeAnalyzer.html">DefaultDataTypeAnalyzer</a></code> services to match properties to your new name.</p>
+<p>Next, you must make contributions to the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/DataTypeAnalyzer.html">DataTypeAnalyzer</a></code> or <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/internal/services/DefaultDataTypeAnalyzer.html">DefaultDataTypeAnalyzer</a></code> services to match properties to your new name.</p>
 </div>
 <div class="paragraph">
 <p><code>DataTypeAnalyzer</code> is a chain of command that can match properties to data types based on property type or annotations on the property.
@@ -895,7 +895,7 @@ An editor is a block of a page of the application; this page is not normally ren
 </div>
 </div>
 <div class="paragraph">
-<p>Finally, we tell the <code>BeanEditForm</code> component about the editor via a contribution to the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/services/BeanBlockSource.html">BeanBlockSource</a></code> service:</p>
+<p>Finally, we tell the <code>BeanEditForm</code> component about the editor via a contribution to the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/services/BeanBlockSource.html">BeanBlockSource</a></code> service:</p>
 </div>
 <div class="listingblock">
 <div class="content">

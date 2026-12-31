@@ -588,7 +588,7 @@
 <h2 id="_contributing_a_service_override"><a class="anchor" href="#_contributing_a_service_override"></a>Contributing a Service Override</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>In most cases, services are injected by matching just the type; there is no <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">InjectService</a></code> annotation, just a method or constructor parameter whose type matches the service&#8217;s interface.</p>
+<p>In most cases, services are injected by matching just the type; there is no <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/InjectService.html">InjectService</a></code> annotation, just a method or constructor parameter whose type matches the service&#8217;s interface.</p>
 </div>
 <div class="paragraph">
 <p>In this case, it is very easy to supply your own alternate implementation of a service, by contributing a <em>Service Override</em> in your module class (usually <code>AppModule.java</code>), like this:</p>
@@ -604,7 +604,7 @@ public static void setupApplicationServiceOverrides(MappedConfiguration&lt;Class
 </div>
 </div>
 <div class="paragraph">
-<p>The name of the method is not important, as long as the <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/Contribute.html">@Contribute</a></code> annotation is present on the method.</p>
+<p>The name of the method is not important, as long as the <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/Contribute.html">@Contribute</a></code> annotation is present on the method.</p>
 </div>
 <div class="paragraph">
 <p>In this example, we are using <code>addInstance()</code> which will instantiate the indicated class and handle dependency resolution.
@@ -635,7 +635,7 @@ public static void setupApplicationServiceOverrides(MappedConfiguration&lt;Class
 <p>Every service in the IoC container must have a unique id, that&#8217;s why we used the <code>withId()</code> method; if we hadn&#8217;t, the default service id would have been "SomeServiceType" which is a likely conflict with the very service we&#8217;re trying to override.</p>
 </div>
 <div class="paragraph">
-<p>We can inject our overriding implementation of <code>SomeServiceType</code> using the special <code><a href="https://tapestry.apache.org/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation, which indicates that a service within the same module only should be injected (that is, services of the indicated type in other modules are ignored).
+<p>We can inject our overriding implementation of <code>SomeServiceType</code> using the special <code><a href="/docs/5.8.7/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation, which indicates that a service within the same module only should be injected (that is, services of the indicated type in other modules are ignored).
 Without <code>@Local</code>, there would be a problem because the override parameter would need to be resolved using the <code>MasterObjectProvider</code> and, ultimately, the <code>ServiceOverride</code> service; this would cause Tapestry to throw an exception indicating that <code>ServiceOverride</code> depends on itself.
 We defuse that situation by using <code>@Local</code>, which prevents the <code>MasterObjectProvider</code> service from being used to resolve the override parameter.</p>
 </div>

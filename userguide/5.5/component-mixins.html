@@ -567,7 +567,7 @@ It combines the new behavior of the mixin with the existing behavior of the comp
 Mixins may be used to add specialized validation to user input fields, dynamically modify the HTML output of a component, or to add Ajax effects and behaviors of all sorts to components.</p>
 </div>
 <div class="paragraph">
-<p>Tapestry comes with several mixins, such as the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code> mixin which adds autocomplete behavior to an ordinary <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> component.
+<p>Tapestry comes with several mixins, such as the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code> mixin which adds autocomplete behavior to an ordinary <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> component.
 In addition, you can easily create your own.</p>
 </div>
 </div>
@@ -623,15 +623,15 @@ This is a comma-separated list of mixin names.</p>
 </div>
 </div>
 <div class="paragraph">
-<p>Alternately, when the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation is used to define the component type, you may specify the mixins in two ways:</p>
+<p>Alternately, when the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Component.html">@Component</a></code> annotation is used to define the component type, you may specify the mixins in two ways:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Mixins.html">@Mixins</a></code> annotation allows a list of mixin names to be specified.</p>
+<p>The <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/Mixins.html">@Mixins</a></code> annotation allows a list of mixin names to be specified.</p>
 </li>
 <li>
-<p>The <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/MixinClasses.html">@MixinClasses</a></code> annotation allows a set of mixin classes to be specified directly.</p>
+<p>The <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/MixinClasses.html">@MixinClasses</a></code> annotation allows a set of mixin classes to be specified directly.</p>
 </li>
 </ul>
 </div>
@@ -650,7 +650,7 @@ private TextField userId;</code></pre>
 </div>
 </div>
 <div class="paragraph">
-<p>This example defines a component of type <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> and mixes in the <em>hypothetical</em> <code>Autocomplete</code> and <code>DefaultFromCookie</code> mixins.</p>
+<p>This example defines a component of type <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/TextField.html">TextField</a></code> and mixes in the <em>hypothetical</em> <code>Autocomplete</code> and <code>DefaultFromCookie</code> mixins.</p>
 </div>
 <div class="sect3">
 <h4 id="_ordering_the_mixins"><a class="anchor" href="#_ordering_the_mixins"></a>Ordering the Mixins</h4>
@@ -757,8 +757,8 @@ They simply become available when the composite component (including the mixin) 
 <p>It is sometimes desirable to access the current value of a parameter defined in the component associated with the mixin.
 For example: normally, when the textfield component is marked disabled, it renders a text field with a disabled attribute, but you want it to output the (plaintext) value when disabled.
 A mixin for this purpose would need access to at least the <code>disabled</code>, and <code>value</code> parameters, and possibly the <code>translate</code> parameter (for a client-side representation).
-You can access the <code>disabled</code> parameter via <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/InjectContainer.html">@InjectContainer</a></code> and checking <code>isDisabled</code> on the field, but textfield currently provides no access to <code>value</code> or <code>translate</code>.
-In this case, you can bind the core-component parameter using the <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/BindParameter.html">@BindParameter</a></code> annotation:</p>
+You can access the <code>disabled</code> parameter via <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/InjectContainer.html">@InjectContainer</a></code> and checking <code>isDisabled</code> on the field, but textfield currently provides no access to <code>value</code> or <code>translate</code>.
+In this case, you can bind the core-component parameter using the <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/BindParameter.html">@BindParameter</a></code> annotation:</p>
 </div>
 <div class="listingblock">
 <div class="content">
@@ -806,7 +806,7 @@ private FieldTranslator translator;</code></pre>
 </div>
 <div class="paragraph">
 <p>In some cases, a mixin will be used on different components using different names for a similar parameter type.
-For instance, <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanEditor.html">BeanEditor</a></code> has an <code>object</code> parameter; most form fields have a <code>value</code> parameter, and <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code> has a <code>source</code> parameter.
+For instance, <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanEditor.html">BeanEditor</a></code> has an <code>object</code> parameter; most form fields have a <code>value</code> parameter, and <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code> has a <code>source</code> parameter.
 These parameters have different names, but each is the <code>principle</code> parameter on which the components are acting.
 A mixin useable by all three components can specify multiple potential parameter values to bind.
 The first value that matches a declared parameter of the associated component will be used:</p>
@@ -823,7 +823,7 @@ The first value that matches a declared parameter of the associated component wi
 </div>
 </div>
 <div class="paragraph">
-<p><code>MyMixin</code> can be used on a textfield (<code>principalObject</code> is bound to <code>value</code>), on <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanEditor.html">BeanEditor</a></code> or <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanDisplay.html">BeanDisplay</a></code> (<code>principalObject</code> is bound to <code>object</code>), or on <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code> or <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code> (<code>principalObject</code> is bound to <code>source</code>).</p>
+<p><code>MyMixin</code> can be used on a textfield (<code>principalObject</code> is bound to <code>value</code>), on <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanEditor.html">BeanEditor</a></code> or <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/BeanDisplay.html">BeanDisplay</a></code> (<code>principalObject</code> is bound to <code>object</code>), or on <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Grid.html">Grid</a></code> or <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Loop.html">Loop</a></code> (<code>principalObject</code> is bound to <code>source</code>).</p>
 </div>
 </div>
 <div class="sect2">
@@ -833,7 +833,7 @@ The first value that matches a declared parameter of the associated component wi
 However, in the later phases (<code>AfterRender</code>, <code>CleanupRender</code>) the order of executing is reversed.</p>
 </div>
 <div class="paragraph">
-<p>Exception: A mixins whose class is annotated with <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/MixinAfter.html">@MixinAfter</a></code> is ordered <em>after</em> the component, not before.</p>
+<p>Exception: A mixins whose class is annotated with <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/annotations/MixinAfter.html">@MixinAfter</a></code> is ordered <em>after</em> the component, not before.</p>
 </div>
 <div class="paragraph">
 <p>Withing a given phase and class (<code>@MixinAfter</code> vs. <code>mixin</code> before), mixin ordering is determined by the ordering constraints specified in the mixin definitions.
@@ -902,56 +902,56 @@ Mixins which have no associated ordering constraints will be ordered in a manner
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Autocomplete.html">Autocomplete</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Modifies a text field to provide for auto-completion of text using values retrieved from the server as the user types. <a href="ajax-and-zones.html#_autocomplete_mixin" class="xref page">See instructions</a>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Confirm.html">Confirm</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/Confirm.html">Confirm</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Attached to a Form or link component, runs a modal-dialog to force the user to confirm the behavior. New for Tapestry 5.4.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/DiscardBody.html">DiscardBody</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/DiscardBody.html">DiscardBody</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Discards a component&#8217;s body. Returns false from the <code>BeforeRenderBody</code> phase, which prevents the rendering of the body.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormFieldFocus.html">FormFieldFocus</a></code></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Instruments the outer Form on which component the focus should be activated. Replaced by <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/OverrideFieldFocus.html">OverrideFieldFocus</a></code> starting in Tapestry 5.4.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormFieldFocus.html">FormFieldFocus</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Instruments the outer Form on which component the focus should be activated. Replaced by <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/OverrideFieldFocus.html">OverrideFieldFocus</a></code> starting in Tapestry 5.4.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormGroup.html">FormGroup</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormGroup.html">FormGroup</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Attaches to a field to render an enclosing <code>&lt;div&gt;</code> element and label for proper Bootstrap markup of text fields, <code>select</code>s, and <code>textareas`</code>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/NotEmpty.html">NotEmpty</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/NotEmpty.html">NotEmpty</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Attaches to any component that renders an element. At the end of the render, if the element is empty, then a non-breaking space (<code>&amp;nbsp;</code>) is injected into the element.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/OverrideFieldFocus.html">OverrideFieldFocus</a></code></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">When attached to a form field, causes that field to gain focus. Starting in Tapestry 5.4, this supersedes <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormFieldFocus.html">FormFieldFocus</a></code>.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/OverrideFieldFocus.html">OverrideFieldFocus</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">When attached to a form field, causes that field to gain focus. Starting in Tapestry 5.4, this supersedes <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/FormFieldFocus.html">FormFieldFocus</a></code>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderClientId.html">RenderClientId</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderClientId.html">RenderClientId</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Forces a client element to render its client id by ensuring that <code>getClientId()</code> is called.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderDisabled.html">RenderDisabled</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderDisabled.html">RenderDisabled</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Renders a "disabled" attribute if the containing component is disabled.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderInformals.html">RenderInformals</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Renders out all informal parameters, at the end of the <code>BeginRender</code> phase. This mixin can be used with components that render a single tag inside the <code>BeginRender</code> phase.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderNotification.html">RenderNotification</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/RenderNotification.html">RenderNotification</a></code></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Triggers component event notifications when the attached component enters its <code>BeginRender</code> and <code>AfterRender</code> render phases.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/TriggerFragment.html">TriggerFragment</a></code></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">When applied to a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Checkbox.html">Checkbox</a></code> or <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Radio.html">Radio</a></code> component, links the input field and a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/FormFragment.html">FormFragment</a></code>, making the field control the client-side visibility of the <code>FormFragment</code>.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/TriggerFragment.html">TriggerFragment</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">When applied to a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Checkbox.html">Checkbox</a></code> or <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Radio.html">Radio</a></code> component, links the input field and a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/FormFragment.html">FormFragment</a></code>, making the field control the client-side visibility of the <code>FormFragment</code>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/ZoneRefresh.html">ZoneRefresh</a></code></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Periodically refreshes a <code><a href="https://tapestry.apache.org/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> by triggering an event on the server using ajax requests.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/mixins/ZoneRefresh.html">ZoneRefresh</a></code></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Periodically refreshes a <code><a href="/docs/5.5.0/apidocs/org/apache/tapestry5/corelib/components/Zone.html">Zone</a></code> by triggering an event on the server using ajax requests.</p></td>
 </tr>
 </tbody>
 </table>

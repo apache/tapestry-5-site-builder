@@ -565,7 +565,7 @@ For example, downloading a <code>.class</code> file is bad: a clever client migh
 The checksum is derived from the file contents; thus it can&#8217;t be spoofed from the client unless the client already has the file contents.</p>
 </div>
 <div class="paragraph">
-<p>This is controlled by the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/ResourceDigestGenerator.html">ResourceDigestGenerator</a></code> service, which uses its configuration to determine which file extensions require an MD5 digest.</p>
+<p>This is controlled by the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/ResourceDigestGenerator.html">ResourceDigestGenerator</a></code> service, which uses its configuration to determine which file extensions require an MD5 digest.</p>
 </div>
 </div>
 <div class="sect2">
@@ -587,7 +587,7 @@ The checksum is derived from the file contents; thus it can&#8217;t be spoofed f
 </div>
 <div class="paragraph">
 <p>This is a <em>service contribution method</em>, a method that is invoked to provide values for a configuration.
-The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code> object is how values are added to the service&#8217;s configuration.
+The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/Configuration.html">Configuration</a></code> object is how values are added to the service&#8217;s configuration.
 Other parameters to a service configuration method are injected much as with a service&#8217;s constructor, or a service builder method.</p>
 </div>
 <div class="paragraph">
@@ -657,7 +657,7 @@ This is used when the order of operations counts.
 Often these configurations are related to a design pattern such as <a href="../chainbuilder-service.html" class="xref page">Chain of Command</a> or <a href="../pipelinebuilder-service.html" class="xref page">Pipeline</a>.</p>
 </div>
 <div class="paragraph">
-<p>Here, the example is the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/Dispatcher.html">Dispatcher</a></code> interface; a <code>Dispatcher</code> inside Tapestry is roughly equivalent to a servlet, though a touch more active.
+<p>Here, the example is the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/Dispatcher.html">Dispatcher</a></code> interface; a <code>Dispatcher</code> inside Tapestry is roughly equivalent to a servlet, though a touch more active.
 It is passed a <code>Request</code> and decides if the URL for the <code>Request</code> is something it can handle; if so it will process the request, send a response, and return <code>true</code>.</p>
 </div>
 <div class="paragraph">
@@ -685,7 +685,7 @@ It is passed a <code>Request</code> and decides if the URL for the <code>Request
 </div>
 </div>
 <div class="paragraph">
-<p>With an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>, each contribution gets a name, which must be unique.
+<p>With an <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>, each contribution gets a name, which must be unique.
 Here the names are <code>RootPath</code>, <code>Asset</code>, <code>PageRender</code> and <code>ComponentAction</code>.</p>
 </div>
 <div class="paragraph">
@@ -718,7 +718,7 @@ Given that software is totally lacking in basic common-sense, we instead use car
 </div>
 </div>
 <div class="paragraph">
-<p><code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ChainBuilder.html">ChainBuilder</a></code> is a service that builds other services.
+<p><code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/ChainBuilder.html">ChainBuilder</a></code> is a service that builds other services.
 Here it creates an object of type <code>Dispatcher</code> in terms of the list of `Dispatcher`s.
 This is one of the most common uses of service builder methods &#8230;&#8203; for when the service implementation doesn&#8217;t exist, but can be constructed at runtime.</p>
 </div>
@@ -734,7 +734,7 @@ Here we relate a key, often a string, to some value.
 The contributions are ultimately combined to form a <code>Map</code>.</p>
 </div>
 <div class="paragraph">
-<p>Tapestry IoC&#8217;s <a href="../symbols.html" class="xref page">symbol</a> mechanism allows configuration values to be defined and perhaps overridden, then provided to services via injection, using the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> annotation.</p>
+<p>Tapestry IoC&#8217;s <a href="../symbols.html" class="xref page">symbol</a> mechanism allows configuration values to be defined and perhaps overridden, then provided to services via injection, using the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Value.html">@Value</a></code> annotation.</p>
 </div>
 <div class="paragraph">
 <p>The first step is to contribute values.</p>

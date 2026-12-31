@@ -548,13 +548,13 @@
 <h2 id="_required_configuration_settings"><a class="anchor" href="#_required_configuration_settings"></a>Required Configuration Settings</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Set <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE">SymbolConstants.PRODUCTION_MODE</a></code>(<code>tapestry.production-mode</code>) to true (to turn off live class reloading, among other things).</p>
+<p>Set <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/SymbolConstants.html#PRODUCTION_MODE">SymbolConstants.PRODUCTION_MODE</a></code>(<code>tapestry.production-mode</code>) to true (to turn off live class reloading, among other things).</p>
 </div>
 <div class="paragraph">
-<p>Set the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/SymbolConstants.html#RESTRICTIVE_ENVIRONMENT">SymbolConstants.RESTRICTIVE_ENVIRONMENT</a></code> (<code>tapestry.restrictive-environment</code>) configuration symbol to true (to prevent Tapestry from writing exception reports and cached resources to the file system).</p>
+<p>Set the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/SymbolConstants.html#RESTRICTIVE_ENVIRONMENT">SymbolConstants.RESTRICTIVE_ENVIRONMENT</a></code> (<code>tapestry.restrictive-environment</code>) configuration symbol to true (to prevent Tapestry from writing exception reports and cached resources to the file system).</p>
 </div>
 <div class="paragraph">
-<p>Set the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_ENABLED">IOCSymbols.THREAD_POOL_ENABLED</a></code> (<code>tapestry.thread-pool-enabled</code>) configuration symbol to false (to prevent Tapestry&#8217;s <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/cron/PeriodicExecutor.html">PeriodicExecutor</a></code> from attempting to spawn threads).</p>
+<p>Set the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_ENABLED">IOCSymbols.THREAD_POOL_ENABLED</a></code> (<code>tapestry.thread-pool-enabled</code>) configuration symbol to false (to prevent Tapestry&#8217;s <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/services/cron/PeriodicExecutor.html">PeriodicExecutor</a></code> from attempting to spawn threads).</p>
 </div>
 <div class="sect2">
 <h3 id="_example_configuration"><a class="anchor" href="#_example_configuration"></a>Example configuration</h3>
@@ -595,7 +595,7 @@ Setting production mode to <code>true</code> is generally only desirable in prod
 <h2 id="_serializable_objects"><a class="anchor" href="#_serializable_objects"></a>Serializable Objects</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Make sure all objects that you store in the servlet session&#8201;&#8212;&#8201;particularly those annotated with <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code> and <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code> – are actually serializable types.
+<p>Make sure all objects that you store in the servlet session&#8201;&#8212;&#8201;particularly those annotated with <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SessionState.html">@SessionState</a></code> and <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/SessionAttribute.html">@SessionAttribute</a></code> – are actually serializable types.
 Otherwise you may see strange behavior in which objects seem to lose their session values.</p>
 </div>
 </div>
@@ -606,7 +606,7 @@ Otherwise you may see strange behavior in which objects seem to lose their sessi
 <div class="paragraph">
 <p>If you use the Tapestry-upload module (or any file upload mechanism, for that matter), you&#8217;ll need to be sure that it is configured to not store temporary uploaded files on the file system.
 See <a href="../uploading-files.html" class="xref page">Uploading Files</a>
-Particularly the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/upload/services/UploadSymbols.html#REPOSITORY_THRESHOLD">UploadSymbols.REPOSITORY_THRESHOLD</a></code> (<code>upload.repository-threshold</code>) symbol, which should be set to a large value.</p>
+Particularly the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/upload/services/UploadSymbols.html#REPOSITORY_THRESHOLD">UploadSymbols.REPOSITORY_THRESHOLD</a></code> (<code>upload.repository-threshold</code>) symbol, which should be set to a large value.</p>
 </div>
 </div>
 </div>

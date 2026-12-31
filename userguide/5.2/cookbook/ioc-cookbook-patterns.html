@@ -542,7 +542,7 @@ In fact, the IoC container itself is a pumped up version of the Factory pattern.
 </div>
 <div class="paragraph">
 <p>Let&#8217;s look at an example from the Tapestry code base.
-The <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/services/InjectionProvider.html">InjectionProvider</a></code> interface is used to process the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> annotation on the fields of a Tapestry page or component.
+The <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/services/InjectionProvider.html">InjectionProvider</a></code> interface is used to process the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/ioc/annotations/Inject.html">@Inject</a></code> annotation on the fields of a Tapestry page or component.
 Many different instances are combined together to form a <em>chain of command</em>.</p>
 </div>
 <div class="paragraph">
@@ -559,7 +559,7 @@ Many different instances are combined together to form a <em>chain of command</e
 </div>
 <div class="paragraph">
 <p>The return type indicates whether the provider was able to do something.
-For example, the <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/internal/services/AssetInjectionProvider.html">AssetInjectionProvider</a></code> checks to see if there&#8217;s an <code><a href="https://tapestry.apache.org/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">Path</a></code> annotation on the field, and if so, converts the path to an asset, works with the <code>ClassTransformation</code> object to implement injection, and returns <code>true</code> to indicate success.
+For example, the <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/internal/services/AssetInjectionProvider.html">AssetInjectionProvider</a></code> checks to see if there&#8217;s an <code><a href="/docs/5.3.7/apidocs/org/apache/tapestry5/annotations/Path.html">Path</a></code> annotation on the field, and if so, converts the path to an asset, works with the <code>ClassTransformation</code> object to implement injection, and returns <code>true</code> to indicate success.
 Returning <code>true</code> terminates the chain early, and that <code>true</code> value is ultimately returned to the caller.</p>
 </div>
 <div class="paragraph">

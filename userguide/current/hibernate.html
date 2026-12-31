@@ -615,7 +615,7 @@ The <code>tapestry-hibernate-core</code> module allows non-web applications to a
 <h3 id="_using_pageactivationcontext"><a class="anchor" href="#_using_pageactivationcontext"></a>Using <code>@PageActivationContext</code></h3>
 <div class="paragraph">
 <p>If you prefer to use annotations, you may let Tapestry generate the page activation context handlers for you.
-Relying on an existing <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> for the corresponding property you can use the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/PageActivationContext.html">@PageActivationContext</a></code> annotation.
+Relying on an existing <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code> for the corresponding property you can use the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/annotations/PageActivationContext.html">@PageActivationContext</a></code> annotation.
 The disadvantage is that you can&#8217;t access the handlers in a unit test.</p>
 </div>
 </div>
@@ -635,7 +635,7 @@ Notice that no <code>onPassivate()</code> method is needed; when the page render
 <p>All Hibernate operations occur in a transaction, but that transaction is aborted at the end of each request; thus any changes you make will be <em>lost</em> unless the transaction is committed.</p>
 </div>
 <div class="paragraph">
-<p>The correct way to commit the transaction is via the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/annotations/CommitAfter.html">@CommitAfter</a></code> annotation:</p>
+<p>The correct way to commit the transaction is via the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/annotations/CommitAfter.html">@CommitAfter</a></code> annotation:</p>
 </div>
 <div class="paragraph">
 <p>In this example, the Person object may be updated by a form; the form&#8217;s success event handler method, <code>onSuccess()</code> has the <code>@CommitAfter</code> annotation.</p>
@@ -659,7 +659,7 @@ Notice that no <code>onPassivate()</code> method is needed; when the page render
 <p>As your application grows, you will likely create a Data Access Object layer between your pages and the Hibernate APIs.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/annotations/CommitAfter.html">@CommitAfter</a></code> annotation can be useful there as well.</p>
+<p>The <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/annotations/CommitAfter.html">@CommitAfter</a></code> annotation can be useful there as well.</p>
 </div>
 <div class="paragraph">
 <p>You may use <code>@CommitAfter</code> on method of your service interface, then use a decorator to provide the transaction management logic.</p>
@@ -701,7 +701,7 @@ Another way is to contribute objects that perform configuration (such as setting
 </div>
 </div>
 <div class="paragraph">
-<p>Note that the configuration is an <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>. The library contributes two configurers by default:</p>
+<p>Note that the configuration is an <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ioc/OrderedConfiguration.html">OrderedConfiguration</a></code>. The library contributes two configurers by default:</p>
 </div>
 <div class="ulist">
 <ul>
@@ -709,7 +709,7 @@ Another way is to contribute objects that perform configuration (such as setting
 <p><code>Default</code> - performs default hibernate configuration</p>
 </li>
 <li>
-<p><code>PackageName</code> - loads entities by package name as contributed to the <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/HibernateEntityPackageManager.html">HibernateEntityPackageManager</a></code> service</p>
+<p><code>PackageName</code> - loads entities by package name as contributed to the <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/hibernate/HibernateEntityPackageManager.html">HibernateEntityPackageManager</a></code> service</p>
 </li>
 </ul>
 </div>
@@ -758,7 +758,7 @@ This option is most often used when the entities themselves are contained in a l
 <dl>
 <dt class="hdlist1">tapestry.hibernate.provide-entity-value-encoders</dt>
 <dd>
-<p>If <code>true</code> (the default) then <code><a href="https://tapestry.apache.org/docs/5.9.2/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>s are automatically provided for all Hibernate entities.
+<p>If <code>true</code> (the default) then <code><a href="/docs/5.9.2/apidocs/org/apache/tapestry5/ValueEncoder.html">ValueEncoder</a></code>s are automatically provided for all Hibernate entities.
 (`ValueEncoder`s are used to encode the primary keys of entities as strings that can be included in URLs).
 Set to false if you want direct control over this feature.</p>
 </dd>

@@ -552,7 +552,7 @@
 <div id="preamble">
 <div class="sectionbody">
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/ParallelExecutor.html">ParallelExecutor</a></code> service allows a computation to occur in parallel.</p>
+<p>The <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/services/ParallelExecutor.html">ParallelExecutor</a></code> service allows a computation to occur in parallel.</p>
 </div>
 <div class="paragraph">
 <p>It can be used in two ways. First, with an explicit <code>java.util.concurrent.Future</code>:</p>
@@ -595,29 +595,29 @@ A proxy for the interface is created around the Future object; any invocation on
 <p>The behavior of the ParallelExecutor can be tuned with global configuration symbols.</p>
 </div>
 <div class="paragraph">
-<p>Java constants for the configuration symbols are defined in <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html">IOCSymbols</a></code>.</p>
+<p>Java constants for the configuration symbols are defined in <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html">IOCSymbols</a></code>.</p>
 </div>
 <div class="dlist">
 <dl>
-<dt class="hdlist1">tapestry.thread-pool-enabled | <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_ENABLED">IOCSymbols.THREAD_POOL_ENABLED</a></code></dt>
+<dt class="hdlist1">tapestry.thread-pool-enabled | <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_ENABLED">IOCSymbols.THREAD_POOL_ENABLED</a></code></dt>
 <dd>
 <p>If <code>true</code>, the default, then the thread pool will operate.
 If <code>false</code>, then <code>ParallelExecutor&#8217;s implementation changes to invoke the `Invokable</code> immediately, not in a pooled thread.
 This is useful in environments, such as Google App Engine, that do not support the creation of threads and thread pools.</p>
 </dd>
-<dt class="hdlist1">tapestry.thread-pool.core-pool-size | <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_CORE_SIZE">IOCSymbols.THREAD_POOL_CORE_SIZE</a></code></dt>
+<dt class="hdlist1">tapestry.thread-pool.core-pool-size | <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_CORE_SIZE">IOCSymbols.THREAD_POOL_CORE_SIZE</a></code></dt>
 <dd>
 <p>Minimum size of the thread pool. Defaults to 3.</p>
 </dd>
-<dt class="hdlist1">tapestry.thread-pool.max-pool-size | <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_MAX_SIZE">IOCSymbols.THREAD_POOL_MAX_SIZE</a></code></dt>
+<dt class="hdlist1">tapestry.thread-pool.max-pool-size | <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_MAX_SIZE">IOCSymbols.THREAD_POOL_MAX_SIZE</a></code></dt>
 <dd>
 <p>Maximum number of threads (active or inactive) in the thread pool. Defaults to 20.</p>
 </dd>
-<dt class="hdlist1">tapestry.thread-pool.keep-alive | <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_KEEP_ALIVE">IOCSymbols.THREAD_POOL_KEEP_ALIVE</a></code></dt>
+<dt class="hdlist1">tapestry.thread-pool.keep-alive | <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_KEEP_ALIVE">IOCSymbols.THREAD_POOL_KEEP_ALIVE</a></code></dt>
 <dd>
 <p>Time to keep waiting threads alive. Defaults to "1 m" (one minute).</p>
 </dd>
-<dt class="hdlist1">tapestry.thread-pool.queue-size | <code><a href="https://tapestry.apache.org/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_QUEUE_SIZE">IOCSymbols.THREAD_POOL_QUEUE_SIZE</a></code></dt>
+<dt class="hdlist1">tapestry.thread-pool.queue-size | <code><a href="/docs/5.4.5/apidocs/org/apache/tapestry5/ioc/IOCSymbols.html#THREAD_POOL_QUEUE_SIZE">IOCSymbols.THREAD_POOL_QUEUE_SIZE</a></code></dt>
 <dd>
 <p>Since 5.3<br>
 The size of the task queue.

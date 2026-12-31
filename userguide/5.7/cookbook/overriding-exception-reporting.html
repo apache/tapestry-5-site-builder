@@ -619,7 +619,7 @@ public class ActionFail {
 </div>
 <div class="paragraph">
 <p>This is as easy as providing a page named <code>ExceptionReport</code>.
-It must implement the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ExceptionReporter.html">ExceptionReporter</a></code> interface.</p>
+It must implement the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/ExceptionReporter.html">ExceptionReporter</a></code> interface.</p>
 </div>
 <div class="listingblock">
 <div class="title">ExceptionReport.tml</div>
@@ -682,14 +682,14 @@ Another alternative is to display the error <em>on</em> the Index page.
 This requires a different approach: overriding the service responsible for reporting request exceptions.</p>
 </div>
 <div class="paragraph">
-<p>The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service is responsible for this.</p>
+<p>The <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service is responsible for this.</p>
 </div>
 <div class="paragraph">
 <p>By replacing the default implementation of this service with our own implementation, we can take control over exactly what happens when a request exception occurs.</p>
 </div>
 <div class="paragraph">
 <p>We&#8217;ll do this in two steps.
-First, we&#8217;ll extend the <code>Index</code> page to serve as an <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ExceptionReporter.html">ExceptionReporter</a></code>.
+First, we&#8217;ll extend the <code>Index</code> page to serve as an <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/ExceptionReporter.html">ExceptionReporter</a></code>.
 Second, we&#8217;ll override the default <code>RequestExceptionHandler</code> to use the <code>Index</code> page instead of the <code>ExceptionReport</code> page.
 Of course, this is just one approach.</p>
 </div>
@@ -730,8 +730,8 @@ Of course, this is just one approach.</p>
 </div>
 <div class="paragraph">
 <p>The above defines a new property, <code>message</code>, on the <code>Index</code> page.
-The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation indicates that values assigned to the field will persist from one request to another.
-The use of <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/PersistenceConstants.html#FLASH">PersistenceConstants.FLASH</a></code> for the persistence strategy indicates that the value will be used until the next time the page renders, then the value will be discarded.</p>
+The <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/annotations/Persist.html">@Persist</a></code> annotation indicates that values assigned to the field will persist from one request to another.
+The use of <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/PersistenceConstants.html#FLASH">PersistenceConstants.FLASH</a></code> for the persistence strategy indicates that the value will be used until the next time the page renders, then the value will be discarded.</p>
 </div>
 <div class="paragraph">
 <p>The <code>message</code> property is set from the thrown runtime exception.</p>
@@ -780,20 +780,20 @@ A service builder method must return the service implementation, here implemente
 </div>
 <div class="paragraph">
 <p>The <code>Logger</code> resource that is passed into the builder method is the Logger appropriate for the service.
-<code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ResponseRenderer.html">ResponseRenderer</a></code> and <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/ComponentSource.html">ComponentSource</a></code> are two services defined by Tapestry.</p>
+<code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/ResponseRenderer.html">ResponseRenderer</a></code> and <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/ComponentSource.html">ComponentSource</a></code> are two services defined by Tapestry.</p>
 </div>
 <div class="paragraph">
-<p>With this in place, there are now two different services that implement the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code>:
+<p>With this in place, there are now two different services that implement the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code>:
 the default one built into Tapestry (whose service id is <code>RequestExceptionHandler</code>) and the new one defined in this module, <code>AppRequestExceptionHandler</code>.
 Without a little more work, Tapestry will be unable to determine which one to use when an exception does occur.</p>
 </div>
 <div class="paragraph">
-<p>Tapestry has a pipeline for resolving injected dependencies; the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service is one part of that pipeline.
+<p>Tapestry has a pipeline for resolving injected dependencies; the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service is one part of that pipeline.
 Contributions to it are used to override an existing service, when the injection is exclusively by type.</p>
 </div>
 <div class="paragraph">
 <p>Here we inject the <code>AppRequestExceptionHandler</code> service and contribute it as the override for type <code>RequestExceptionHandler</code>.
-The <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is used to select the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/http/services/RequestHandler.html">RequestHandler</a></code> service defined by this module, <code>AppModule</code>.
+The <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/annotations/Local.html">@Local</a></code> annotation is used to select the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/http/services/RequestHandler.html">RequestHandler</a></code> service defined by this module, <code>AppModule</code>.
 Once contributed into <code>ServiceOverride</code>, it becomes the default service injected throughout the Registry.</p>
 </div>
 <div class="paragraph">
@@ -808,8 +808,8 @@ Once contributed into <code>ServiceOverride</code>, it becomes the default servi
 <h2 id="_version_3_decorating_the_requestexceptionhandler"><a class="anchor" href="#_version_3_decorating_the_requestexceptionhandler"></a>Version 3: Decorating the <code>RequestExceptionHandler</code></h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>A third option is available: we don&#8217;t define a <em>new</em> service, but instead <em>decorate</em> the existing <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service.
-This approach means we don&#8217;t have to make a contribution to the <code><a href="https://tapestry.apache.org/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service.</p>
+<p>A third option is available: we don&#8217;t define a <em>new</em> service, but instead <em>decorate</em> the existing <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/services/RequestExceptionHandler.html">RequestExceptionHandler</a></code> service.
+This approach means we don&#8217;t have to make a contribution to the <code><a href="/docs/5.7.3/apidocs/org/apache/tapestry5/ioc/services/ServiceOverride.html">ServiceOverride</a></code> service.</p>
 </div>
 <div class="paragraph">
 <p>Service decoration is a powerful facility of Tapestry that is generally used to "wrap" an existing service with an interceptor that provides new functionality such as logging, security, transaction management or other cross-cutting concerns. The interceptor is an object that implements the same interface as the service being decorated, and usually delegates method invocations to it.</p>

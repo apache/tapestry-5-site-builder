@@ -582,7 +582,7 @@ See <a href="https.html" class="xref page">HTTPS / SSL</a> for details.</p>
 <h2 id="_controlling_page_access"><a class="anchor" href="#_controlling_page_access"></a>Controlling Page Access</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>For simple access control needs, you can contribute a <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentRequestFilter.html">ComponentRequestFilter</a></code> with your custom logic that decides which pages should be accessed by which users.
+<p>For simple access control needs, you can contribute a <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/services/ComponentRequestFilter.html">ComponentRequestFilter</a></code> with your custom logic that decides which pages should be accessed by which users.
 The Tapestry Hotel Booking app demonstrates this approach with an <code>@AnonymousAccess</code> annotation along with a <code>ComponentRequestFilter</code> named <code>AuthenticationFilter.java</code>.
 The filter enforces security by intercepting all requests to pages that don&#8217;t have that annotation, and it redirects those requests to the login page.
 <a href="https://tapestry-jumpstart.org/jumpstart/examples/infrastructure/protectingpages">JumpStart</a> has a similar demo.</p>
@@ -596,8 +596,8 @@ The filter enforces security by intercepting all requests to pages that don&#821
 <h2 id="_white_listed_pages"><a class="anchor" href="#_white_listed_pages"></a>White-listed Pages</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Pages whose component classes are annotated with <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/WhitelistAccessOnly.html">@WhitelistAccessOnly</a></code> will only be displayed to users (clients) that are on the <em>whitelist</em>.
-By default, the whitelist consists only of clients whose fully-qualified domain name is "localhost" (or the IP address equivalent, 127.0.0.1 or 0:0:0:0:0:0:0:1), but you can customize this by contributing to the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/services/security/ClientWhitelist.html">ClientWhitelist</a></code> service in your application&#8217;s module class (usually <code>AppModule.java</code>):</p>
+<p>Pages whose component classes are annotated with <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/annotations/WhitelistAccessOnly.html">@WhitelistAccessOnly</a></code> will only be displayed to users (clients) that are on the <em>whitelist</em>.
+By default, the whitelist consists only of clients whose fully-qualified domain name is "localhost" (or the IP address equivalent, 127.0.0.1 or 0:0:0:0:0:0:0:1), but you can customize this by contributing to the <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/services/security/ClientWhitelist.html">ClientWhitelist</a></code> service in your application&#8217;s module class (usually <code>AppModule.java</code>):</p>
 </div>
 <div class="listingblock">
 <div class="title">AppModule.java (partial) – simple inline example</div>
@@ -638,7 +638,7 @@ See <a href="assets.html" class="xref page">Assets</a> for more information.</p>
 <h2 id="_protecting_serialized_object_data_on_the_client"><a class="anchor" href="#_protecting_serialized_object_data_on_the_client"></a>Protecting Serialized Object Data on the Client</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>As of version 5.3.6, Tapestry integrates a <a href="http://en.wikipedia.org/wiki/HMAC">hash-based message authentication code (HMAC)</a> into serialized Java object data that it sends to the client (generally, this means the <code>t:formdata</code> hidden field used by the <code><a href="https://tapestry.apache.org/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component).
+<p>As of version 5.3.6, Tapestry integrates a <a href="http://en.wikipedia.org/wiki/HMAC">hash-based message authentication code (HMAC)</a> into serialized Java object data that it sends to the client (generally, this means the <code>t:formdata</code> hidden field used by the <code><a href="/docs/5.6.3/apidocs/org/apache/tapestry5/corelib/components/Form.html">Form</a></code> component).
 This ensures that the hidden binary object data is guaranteed to be unaltered when it returns to the server upon form (or AJAX) submission.
 The HMAC pass phrase is set using the <code>tapestry.hmac-passphrase</code> <a href="configuration.html" class="xref page">Configuration</a> symbol.
 If you don&#8217;t set that value, you&#8217;ll see a warning message in the browser, like this:</p>
